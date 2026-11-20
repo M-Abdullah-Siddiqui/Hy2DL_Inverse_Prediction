@@ -4,10 +4,11 @@ from hy2dl.utils.config import Config
 
 
 def get_model_registry():
+    from hy2dl.modelzoo.bilstm import BiLSTM
     from hy2dl.modelzoo.cudalstm import CudaLSTM
     from hy2dl.modelzoo.hybrid import Hybrid
 
-    return {"cudalstm": CudaLSTM, "hybrid": Hybrid}
+    return {"cudalstm": CudaLSTM, "bilstm": BiLSTM, "hybrid": Hybrid}
 
 
 def get_head_registry():

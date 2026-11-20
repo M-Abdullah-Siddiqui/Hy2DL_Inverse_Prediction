@@ -1,0 +1,31 @@
+experiment,feature,mean,min,max,n_seeds
+BiLSTM 48h window,precipitation_max,0.4394,0.4381,0.4406,3
+BiLSTM 48h window,precipitation_mean,0.4975,0.4945,0.4997,3
+BiLSTM 48h window,precipitation_stdev,0.3949,0.3935,0.3956,3
+BiLSTM 8 epochs,precipitation_max,0.4425,0.4425,0.4425,1
+BiLSTM 8 epochs,precipitation_mean,0.5034,0.5034,0.5034,1
+BiLSTM 8 epochs,precipitation_stdev,0.3971,0.3971,0.3971,1
+BiLSTM no discharge,precipitation_max,0.2775,0.2754,0.2804,3
+BiLSTM no discharge,precipitation_mean,0.3089,0.3032,0.3124,3
+BiLSTM no discharge,precipitation_stdev,0.2455,0.2443,0.2474,3
+LSTM 48h window,precipitation_max,0.4738,0.4711,0.478,3
+LSTM 48h window,precipitation_mean,0.5299,0.5266,0.536,3
+LSTM 48h window,precipitation_stdev,0.4284,0.4264,0.4321,3
+LSTM all 4 leads,precipitation_max,0.4323,0.4296,0.4346,3
+LSTM all 4 leads,precipitation_mean,0.4999,0.4989,0.5009,3
+LSTM all 4 leads,precipitation_stdev,0.3866,0.3841,0.3891,3
+LSTM 12h lead,precipitation_max,0.4344,0.4316,0.4378,3
+LSTM 12h lead,precipitation_mean,0.5055,0.503,0.5083,3
+LSTM 12h lead,precipitation_stdev,0.3898,0.3874,0.3929,3
+LSTM 24h lead,precipitation_max,0.428,0.4247,0.4306,3
+LSTM 24h lead,precipitation_mean,0.4927,0.4898,0.4956,3
+LSTM 24h lead,precipitation_stdev,0.3839,0.3825,0.3854,3
+LSTM 36h lead,precipitation_max,0.4195,0.4169,0.4242,3
+LSTM 36h lead,precipitation_mean,0.4825,0.4777,0.4887,3
+LSTM 36h lead,precipitation_stdev,0.3755,0.3734,0.3795,3
+LSTM 48h lead,precipitation_max,0.4262,0.4196,0.4325,3
+LSTM 48h lead,precipitation_mean,0.491,0.484,0.4953,3
+LSTM 48h lead,precipitation_stdev,0.3813,0.3754,0.3868,3
+LSTM no discharge,precipitation_max,0.2228,0.2186,0.2253,3
+LSTM no discharge,precipitation_mean,0.2537,0.2514,0.2576,3
+LSTM no discharge,precipitation_stdev,0.1973,0.1919,0.2002,3

@@ -1,0 +1,32 @@
+xd_mean:
+  discharge_spec_obs: 0.05611851438879967
+  air_temperature_mean: 8.777610778808594
+  global_radiation_mean: 135.21827697753906
+  air_pressure_surface_mean: 946.8446655273438
+  relative_humidity_mean: 78.61920166015625
+  wind_speed_mean: 3.1396005153656006
+  cloud_cover_mean: 66.1034164428711
+  precipitation_mean: 0.10088426619768143
+  precipitation_max: 0.33353349566459656
+  precipitation_stdev: 0.05664908513426781
+xd_std:
+  discharge_spec_obs: 0.10678892582654953
+  air_temperature_mean: 8.098223686218262
+  global_radiation_mean: 210.6800079345703
+  air_pressure_surface_mean: 21.778533935546875
+  relative_humidity_mean: 16.889036178588867
+  wind_speed_mean: 1.7296092510223389
+  cloud_cover_mean: 34.18830871582031
+  precipitation_mean: 0.46448245644569397
+  precipitation_max: 1.4283440113067627
+  precipitation_stdev: 0.24747687578201294
+xs_mean:
+  area: 332.88190045248894
+  elev_mean: 603.0537104072398
+  p_mean: 0.10325791855203617
+  frac_snow: 0.05674208144796376
+xs_std:
+  area: 537.2644356627957
+  elev_mean: 178.98082971940698
+  p_mean: 0.020298039341213162
+  frac_snow: 0.026521936506023934

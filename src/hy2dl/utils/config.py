@@ -610,6 +610,15 @@ class Config(object):
         return self._cfg.get("forecast_input", [])
 
     @property
+    def future_shift(self) -> int:
+        """Hours of future context inside the input window (inverse task only).
+
+        All dynamic inputs are shifted by -future_shift, so the window that ends at target time t covers
+        [t - (seq_length - future_shift) + 1, t + future_shift]. Default 0 = original behaviour.
+        """
+        return int(self._cfg.get("future_shift", 0))
+
+    @property
     def head(self) -> str:
         return self._cfg.get("head", "regression")
 

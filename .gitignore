@@ -177,3 +177,18 @@ logs/
 
 camels_data_link/
 results/*/model/
+logs/
+camels_data_link
+**/model/
+**/testing_results.zarr
+**/validation_results.zarr
+**/epoch_eval/*.zarr
+*.tar.gz
+.ipynb_checkpoints/
+
+# Thesis additions
+**/testing_results.zarr
+**/validation_results.zarr
+**/epoch_eval/*.zarr
+*.tar.gz
+!results/**/run.log

@@ -1,0 +1,74 @@
+2026-11-11 22:46:15 - Creating training dataset in memory...
+2026-11-11 22:46:52 - Dataset created successfully.
+2026-11-11 22:46:52 - Validating samples...
+2026-11-11 22:46:55 - Number of gauges with valid samples: 221
+2026-11-11 22:47:37 - Number of valid samples: 29 398 322
+2026-11-11 22:47:37 - Mapping ids, dates and features to their corresponding indexes
+2026-11-11 22:48:02 - Dataset was successfully standardized.
+2026-11-11 22:48:02 - Static attributes were successfully standardized.
+2026-11-11 22:48:04 - Time required to process the dataset: 0:01:49
+2026-11-11 22:48:18 - ----------------Details training dataloader-----------------
+2026-11-11 22:48:18 - Batch structure (number of batches: 114837)
+2026-11-11 22:48:18 -              Key              |            Shape             
+2026-11-11 22:48:20 - x_d_1h
+2026-11-11 22:48:20 -       discharge_spec_obs      |    torch.Size([256, 96])     
+2026-11-11 22:48:20 -       discharge_lead_12h      |    torch.Size([256, 96])     
+2026-11-11 22:48:20 -      air_temperature_mean     |    torch.Size([256, 96])     
+2026-11-11 22:48:20 -     global_radiation_mean     |    torch.Size([256, 96])     
+2026-11-11 22:48:20 -   air_pressure_surface_mean   |    torch.Size([256, 96])     
+2026-11-11 22:48:20 -     relative_humidity_mean    |    torch.Size([256, 96])     
+2026-11-11 22:48:20 -        wind_speed_mean        |    torch.Size([256, 96])     
+2026-11-11 22:48:20 -        cloud_cover_mean       |    torch.Size([256, 96])     
+2026-11-11 22:48:20 - x_s                           |     torch.Size([256, 4])     
+2026-11-11 22:48:20 - y_obs                         |   torch.Size([256, 1, 3])    
+2026-11-11 22:48:20 - gauge_id                      |            (256,)            
+2026-11-11 22:48:20 - date                          |           (256, 1)           
+2026-11-11 22:48:20 - std_basin                     |     torch.Size([256, 3])     
+2026-11-11 22:48:20 - 
+2026-11-11 22:48:20 - Creating validation dataset in memory...
+2026-11-11 22:48:49 - Dataset created successfully.
+2026-11-11 22:48:49 - Validating samples...
+2026-11-11 22:48:50 - Number of gauges with valid samples: 221
+2026-11-11 22:48:57 - Number of valid samples: 5 807 659
+2026-11-11 22:48:57 - Mapping ids, dates and features to their corresponding indexes
+2026-11-11 22:49:01 - Dataset was successfully standardized.
+2026-11-11 22:49:01 - Static attributes were successfully standardized.
+2026-11-11 22:49:02 - Time required to process the dataset: 0:00:41
+2026-11-11 22:49:04 - -----------------------Training model-----------------------
+2026-11-11 22:49:04 -                 |      Training       |     Validation      |
+2026-11-11 22:49:04 - Epoch|    LR    |   Loss   |   Time   |   nse    |   Time   |
+2026-11-11 23:00:49 -   1  | 0.00050  |  2.440   | 0:11:44  |          |          |
+2026-11-11 23:12:27 -   2  | 0.00050  |  2.251   | 0:11:37  |          |          |
+2026-11-11 23:24:06 -   3  | 0.00050  |  2.188   | 0:11:38  |          |          |
+2026-11-11 23:36:37 -   4  | 0.00050  |  2.142   | 0:11:38  |  0.437   | 0:00:52  |
+2026-11-11 23:48:17 -   5  | 0.00010  |  2.047   | 0:11:39  |          |          |
+2026-11-11 23:59:53 -   6  | 0.00010  |  2.025   | 0:11:36  |          |          |
+2026-11-12 00:11:28 -   7  | 0.00010  |  2.010   | 0:11:34  |          |          |
+2026-11-12 00:23:58 -   8  | 0.00005  |  1.989   | 0:11:38  |  0.438   | 0:00:51  |
+2026-11-12 00:35:40 -   9  | 0.00005  |  1.981   | 0:11:41  |          |          |
+2026-11-12 00:47:19 -  10  | 0.00005  |  1.975   | 0:11:39  |          |          |
+2026-11-12 00:58:50 -  11  | 0.00005  |  1.969   | 0:11:30  |          |          |
+2026-11-12 01:11:14 -  12  | 0.00005  |  1.962   | 0:11:33  |  0.432   | 0:00:50  |
+2026-11-12 01:22:44 -  13  | 0.00005  |  1.957   | 0:11:30  |          |          |
+2026-11-12 01:34:11 -  14  | 0.00005  |  1.955   | 0:11:27  |          |          |
+2026-11-12 01:45:42 -  15  | 0.00005  |  1.945   | 0:11:30  |          |          |
+2026-11-12 01:58:06 -  16  | 0.00005  |  1.943   | 0:11:30  |  0.434   | 0:00:52  |
+2026-11-12 02:09:39 -  17  | 0.00005  |  1.938   | 0:11:33  |          |          |
+2026-11-12 02:21:08 -  18  | 0.00005  |  1.933   | 0:11:28  |          |          |
+2026-11-12 02:32:39 -  19  | 0.00005  |  1.929   | 0:11:30  |          |          |
+2026-11-12 02:45:07 -  20  | 0.00005  |  1.925   | 0:11:36  |  0.431   | 0:00:51  |
+2026-11-12 02:45:07 - Total training time: 3:56:02
+
+2026-11-12 02:45:08 - Creating testing dataset in memory...
+2026-11-12 02:46:25 - Dataset created successfully.
+2026-11-12 02:46:25 - Validating samples...
+2026-11-12 02:46:25 - Number of gauges with valid samples: 221
+2026-11-12 02:46:39 - Number of valid samples: 9 690 187
+2026-11-12 02:46:39 - Mapping ids, dates and features to their corresponding indexes
+2026-11-12 02:46:46 - Dataset was successfully standardized.
+2026-11-12 02:46:46 - Static attributes were successfully standardized.
+2026-11-12 02:46:47 - Time required to process the dataset: 0:01:38
+2026-11-12 02:46:51 - Testing model...
+2026-11-12 02:48:10 - Testing completed.
+2026-11-12 02:48:10 - Total testing time: 0:01:18
+

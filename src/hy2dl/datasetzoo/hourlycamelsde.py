@@ -1,3 +1,4 @@
+import numpy as np
 # import necessary packages
 from typing import Optional
 
@@ -57,7 +58,43 @@ class Hourly_CAMELS_DE(CAMELS_DE):
         for lead in lead_hours:
             df[f"discharge_lead_{lead}h"] = df[base_discharge_col].shift(-lead)
 
+        # Seasonality features (sin/cos encoding, so 31 Dec and 1 Jan are close to each other).
+        # Only used when listed in dynamic_input.
+        time_index = pd.to_datetime(df.index)
+        day_of_year = time_index.dayofyear.values - 1  # 0 ... 365
+        hour_of_year = day_of_year * 24 + time_index.hour.values  # 0 ... 8783
+        df["doy_sin"] = np.sin(2 * np.pi * day_of_year / 365.25)
+        df["doy_cos"] = np.cos(2 * np.pi * day_of_year / 365.25)
+        df["hoy_sin"] = np.sin(2 * np.pi * hour_of_year / 8766.0)
+        df["hoy_cos"] = np.cos(2 * np.pi * hour_of_year / 8766.0)
+        # Plain-number time columns (no sin/cos): hour of year and hour of day
+        df["hoy"] = hour_of_year.astype("float32")  # 0 ... 8759 / 8783
+        df["hod"] = time_index.hour.values.astype("float32")  # 0 ... 23
+
+        # Future context window (used by the BiLSTM and its unidirectional control).
+        # Shift every dynamic INPUT column by -F hours, so that at row t the inputs come from t+F.
+        # A window ending at row t (target at t) then spans [t-(L-F)+1, t+F]: past AND future context.
+        # Targets are not shifted. F = 0 (default) leaves everything unchanged.
+        future_shift = self.cfg.future_shift
+        if future_shift > 0:
+            input_cols = list(dict.fromkeys(c for c in self._dynamic_input_names() if c in df.columns))
+            df[input_cols] = df[input_cols].shift(-future_shift)
+
         return df
+
+    def _dynamic_input_names(self) -> list[str]:
+        """Flat list of all dynamic input variable names, whatever the config layout (list / dict / nested dict)."""
+        di = self.cfg.dynamic_input
+        if isinstance(di, list):
+            return list(di)
+        names = []
+        for v in di.values():
+            if isinstance(v, dict):
+                for vv in v.values():
+                    names.extend(vv)
+            else:
+                names.extend(v)
+        return names
 
     def _fill_precipitation_gaps(self, df):
         """
