@@ -1,0 +1,68 @@
+2026-11-21 21:41:34 - Creating training dataset in memory...
+2026-11-21 21:42:10 - Dataset created successfully.
+2026-11-21 21:42:10 - Validating samples...
+2026-11-21 21:42:13 - Number of gauges with valid samples: 221
+2026-11-21 21:42:57 - Number of valid samples: 30 636 773
+2026-11-21 21:42:57 - Mapping ids, dates and features to their corresponding indexes
+2026-11-21 21:43:22 - Dataset was successfully standardized.
+2026-11-21 21:43:22 - Static attributes were successfully standardized.
+2026-11-21 21:43:23 - Time required to process the dataset: 0:01:49
+2026-11-21 21:43:39 - ----------------Details training dataloader-----------------
+2026-11-21 21:43:39 - Batch structure (number of batches: 119674)
+2026-11-21 21:43:39 -              Key              |            Shape             
+2026-11-21 21:43:40 - x_d_1h
+2026-11-21 21:43:40 -              hoy              |    torch.Size([256, 96])     
+2026-11-21 21:43:40 -              hod              |    torch.Size([256, 96])     
+2026-11-21 21:43:40 - x_s                           |     torch.Size([256, 4])     
+2026-11-21 21:43:40 - y_obs                         |   torch.Size([256, 1, 3])    
+2026-11-21 21:43:40 - gauge_id                      |            (256,)            
+2026-11-21 21:43:40 - date                          |           (256, 1)           
+2026-11-21 21:43:40 - std_basin                     |     torch.Size([256, 3])     
+2026-11-21 21:43:40 - 
+2026-11-21 21:43:41 - Creating validation dataset in memory...
+2026-11-21 21:44:10 - Dataset created successfully.
+2026-11-21 21:44:10 - Validating samples...
+2026-11-21 21:44:11 - Number of gauges with valid samples: 221
+2026-11-21 21:44:18 - Number of valid samples: 5 807 659
+2026-11-21 21:44:18 - Mapping ids, dates and features to their corresponding indexes
+2026-11-21 21:44:23 - Dataset was successfully standardized.
+2026-11-21 21:44:23 - Static attributes were successfully standardized.
+2026-11-21 21:44:23 - Time required to process the dataset: 0:00:42
+2026-11-21 21:44:26 - -----------------------Training model-----------------------
+2026-11-21 21:44:26 -                 |      Training       |     Validation      |
+2026-11-21 21:44:26 - Epoch|    LR    |   Loss   |   Time   |   nse    |   Time   |
+2026-11-21 21:54:58 -   1  | 0.00050  |  3.808   | 0:10:32  |          |          |
+2026-11-21 22:06:21 -   2  | 0.00050  |  3.803   | 0:11:22  |          |          |
+2026-11-21 22:17:48 -   3  | 0.00050  |  3.801   | 0:11:26  |          |          |
+2026-11-21 22:29:24 -   4  | 0.00050  |  3.800   | 0:11:00  |  -0.002  | 0:00:36  |
+2026-11-21 22:40:12 -   5  | 0.00010  |  3.795   | 0:10:47  |          |          |
+2026-11-21 22:50:53 -   6  | 0.00010  |  3.794   | 0:10:41  |          |          |
+2026-11-21 23:01:32 -   7  | 0.00010  |  3.793   | 0:10:38  |          |          |
+2026-11-21 23:12:48 -   8  | 0.00005  |  3.792   | 0:10:40  |  -0.002  | 0:00:35  |
+2026-11-21 23:23:23 -   9  | 0.00005  |  3.791   | 0:10:35  |          |          |
+2026-11-21 23:34:12 -  10  | 0.00005  |  3.791   | 0:10:49  |          |          |
+2026-11-21 23:44:52 -  11  | 0.00005  |  3.790   | 0:10:39  |          |          |
+2026-11-21 23:55:45 -  12  | 0.00005  |  3.790   | 0:10:17  |  -0.003  | 0:00:36  |
+2026-11-22 00:06:07 -  13  | 0.00005  |  3.789   | 0:10:22  |          |          |
+2026-11-22 00:16:37 -  14  | 0.00005  |  3.789   | 0:10:29  |          |          |
+2026-11-22 00:27:09 -  15  | 0.00005  |  3.788   | 0:10:31  |          |          |
+2026-11-22 00:38:15 -  16  | 0.00005  |  3.788   | 0:10:29  |  -0.004  | 0:00:36  |
+2026-11-22 00:49:19 -  17  | 0.00005  |  3.788   | 0:11:03  |          |          |
+2026-11-22 01:00:27 -  18  | 0.00005  |  3.787   | 0:11:08  |          |          |
+2026-11-22 01:11:15 -  19  | 0.00005  |  3.787   | 0:10:48  |          |          |
+2026-11-22 01:22:36 -  20  | 0.00005  |  3.787   | 0:10:43  |  -0.004  | 0:00:36  |
+2026-11-22 01:22:36 - Total training time: 3:38:10
+
+2026-11-22 01:22:37 - Creating testing dataset in memory...
+2026-11-22 01:23:57 - Dataset created successfully.
+2026-11-22 01:23:57 - Validating samples...
+2026-11-22 01:23:57 - Number of gauges with valid samples: 221
+2026-11-22 01:24:11 - Number of valid samples: 9 690 187
+2026-11-22 01:24:11 - Mapping ids, dates and features to their corresponding indexes
+2026-11-22 01:24:18 - Dataset was successfully standardized.
+2026-11-22 01:24:18 - Static attributes were successfully standardized.
+2026-11-22 01:24:19 - Time required to process the dataset: 0:01:41
+2026-11-22 01:24:23 - Testing model...
+2026-11-22 01:25:16 - Testing completed.
+2026-11-22 01:25:16 - Total testing time: 0:00:52
+
