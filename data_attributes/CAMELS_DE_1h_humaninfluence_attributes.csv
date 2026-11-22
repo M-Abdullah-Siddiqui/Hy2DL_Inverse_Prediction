@@ -1,0 +1,1612 @@
+gauge_id,dams_names,dams_river_names,dams_num,dams_year_first,dams_year_last,dams_total_lake_area,dams_total_lake_volume,dams_purposes
+DE110000,Brändbach Talsperre|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Linach,3,1922.0,2012.0,2.09,7.45,Flood control|Recreational use|Energy production
+DE110010,Brändbach Talsperre|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Linach,3,1922.0,2012.0,2.09,7.45,Flood control|Recreational use|Energy production
+DE110020,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Linach|Kohlstattbrunnenbach,4,1922.0,2012.0,2.15,8.35,Flood control|Recreational use|Energy production
+DE110030,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Linach|Kohlstattbrunnenbach,4,1922.0,2012.0,2.15,8.35,Flood control|Recreational use|Energy production
+DE110040,Rappenbach Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken,Rappenbach|Rot,2,1974.0,1979.0,0.72,3.72,Transport|Recreational use|Flood control
+DE110050,,,0,,,0.0,0.0,
+DE110060,Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1,Fetzachgraben|Eschach,2,1933.0,1995.0,3.14,4.5,Flood control
+DE110080,Urspring,Radelstetter Talgraben,1,1979.0,1979.0,,0.24,Flood control
+DE110090,,,0,,,0.0,0.0,
+DE110100,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Linach|Kohlstattbrunnenbach,4,1922.0,2012.0,2.15,8.35,Flood control|Recreational use|Energy production
+DE110120,,,0,,,0.0,0.0,
+DE110130,Rappenbach Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken,Rappenbach|Rot,2,1974.0,1979.0,0.72,3.72,Transport|Recreational use|Flood control
+DE110140,,,0,,,0.0,0.0,
+DE110150,Brändbach Talsperre|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Linach,3,1922.0,2012.0,2.09,7.45,Flood control|Recreational use|Energy production
+DE110160,,,0,,,0.0,0.0,
+DE110170,,,0,,,0.0,0.0,
+DE110180,,,0,,,0.0,0.0,
+DE110190,,,0,,,0.0,0.0,
+DE110200,Nassauer See|Oberstetten|Reutal Hochwasserrückhaltebecken|Aschbachsee Hochwasserruckhaltebecken|Dörtel Hochwasserückhaltebecken,Nassauer Bach|Aschbach|Wachbach|Wildentierbach|Vorbach,5,1968.0,1984.0,,1.98,Recreational use|Flood control
+DE110210,,,0,,,0.0,0.0,
+DE110220,,,0,,,0.0,0.0,
+DE110230,,,0,,,0.0,0.0,
+DE110240,,,0,,,0.0,0.0,
+DE110250,,,0,,,0.0,0.0,
+DE110260,,,0,,,0.0,0.0,
+DE110270,,,0,,,0.0,0.0,
+DE110280,,,0,,,0.0,0.0,
+DE110290,,,0,,,0.0,0.0,
+DE110300,,,0,,,0.0,0.0,
+DE110310,Kleine Kinzig,Kleine Kinzig,1,1982.0,1982.0,0.62,14.0,Water supply|Energy production
+DE110320,,,0,,,0.0,0.0,
+DE110330,,,0,,,0.0,0.0,
+DE110340,,,0,,,0.0,0.0,
+DE110350,,,0,,,0.0,0.0,
+DE110360,Schlichem Talsperre,Schlichem,1,1944.0,1944.0,0.16,0.9,Flood control|Recreational use|Energy production
+DE110370,Schlichem Talsperre,Schlichem,1,1944.0,1944.0,0.16,0.9,Flood control|Recreational use|Energy production
+DE110380,Nagold talsperre,Nagold,1,1970.0,1970.0,0.38,4.5,Transport|Recreational use|Flood control
+DE110390,,,0,,,0.0,0.0,
+DE110400,Schlichem Talsperre,Schlichem,1,1944.0,1944.0,0.16,0.9,Flood control|Recreational use|Energy production
+DE110410,Glems OberbeckenPumpspeicherbecken|Glems UnterbeckenTalsperre,Tiefenbach (Glemsbach),2,1964.0,1964.0,0.21,2.1,Energy production
+DE110420,Lorch-Waldhausen Hochwasserrückhaltebecken,Rems,1,2007.0,2007.0,0.32,0.67,Flood control
+DE110430,,,0,,,0.0,0.0,
+DE110440,,,0,,,0.0,0.0,
+DE110450,EhmetsklingeHochwasserruckhaltebecken|Katzenbach Hochwasserrückhaltebecken,Zaber|Katzenbach (Zaber),2,1970.0,1976.0,0.29,1.47,Flood control
+DE110460,,,0,,,0.0,0.0,
+DE110470,,,0,,,0.0,0.0,
+DE110480,Bernau W18 hochwasserrückhaltebecken,Elsenz-Schwarzbach,1,2002.0,2002.0,,1.0,Flood control
+DE110490,,,0,,,0.0,0.0,
+DE110500,Christental Hochwasserrückhaltebecken|Simonsbachtal Hochwasserruckhaltenbecken,Simonsbach|Schwarzwiesenbach,2,1979.0,1982.0,,0.51,Flood control
+DE110510,,,0,,,0.0,0.0,
+DE110520,,,0,,,0.0,0.0,
+DE110530,Federbach Hochwasserruckhaltenbecken|Götzenbach Hochwasserruckhaltebecken|Rehnenmühle Hochwasserrückhaltebecken|Reichenbach (BW)|Täferrot Hochwasserruckhaltenbecken|Hagerwald Hochwasserrückhaltebecken|Leineck Hochwasserrückhaltebecken,Götzenbach (Lein)|Lein (Kocher)|Schwäbisch Gmünd|Federbach (Lein)|Reichenbach (Lein)|Lein|Rot (Lein),7,1959.0,1982.0,2.29,12.53,Recreational use|Flood control
+DE110540,,,0,,,0.0,0.0,
+DE110550,Beimbach|Bemberg|Buch Hochwasserrückhaltebecken|Mulfingen - Oberes becken Hochwasserruckhaltebecken|Mulfingen - Unteres Becken Hochwasserruckhaltebecken|Schwabsberg Hochwasserruckhaltenbecken|Orrot See|Haselbach Hochwasserrückhaltebecken|Reiglersbach Hochwasserrückhaltebecken|Stockmühle Hochwasserrückhaltebecken,Brettach (Jagst)|Reiglersbach|Jagst|Blaubach (Brettach)|Roggelshäuser Bach|Orrot|Elleberger Rot,10,1960.0,1987.0,5.26,12.08,Fishing|Transport|Recreational use|Flood control
+DE110560,,,0,,,0.0,0.0,
+DE110570,Nagold talsperre,Nagold,1,1970.0,1970.0,0.38,4.5,Transport|Recreational use|Flood control
+DE110600,,,0,,,0.0,0.0,
+DE110610,,,0,,,0.0,0.0,
+DE110620,,,0,,,0.0,0.0,
+DE110640,,,0,,,0.0,0.0,
+DE110650,Urspring,Radelstetter Talgraben,1,1979.0,1979.0,,0.24,Flood control
+DE110660,,,0,,,0.0,0.0,
+DE110670,Urspring,Radelstetter Talgraben,1,1979.0,1979.0,,0.24,Flood control
+DE110680,Linach Talsperre,Linach,1,1925.0,1925.0,1.04,1.15,Recreational use|Energy production
+DE110690,,,0,,,0.0,0.0,
+DE110700,,,0,,,0.0,0.0,
+DE110710,,,0,,,0.0,0.0,
+DE110720,,,0,,,0.0,0.0,
+DE110730,,,0,,,0.0,0.0,
+DE110750,KohlstattbrunnenbachHochwasserruckhaltebecken,Kohlstattbrunnenbach,1,1982.0,1982.0,0.06,0.9,Recreational use|Flood control
+DE110780,,,0,,,0.0,0.0,
+DE110790,,,0,,,0.0,0.0,
+DE110800,,,0,,,0.0,0.0,
+DE110810,,,0,,,0.0,0.0,
+DE110820,,,0,,,0.0,0.0,
+DE110830,,,0,,,0.0,0.0,
+DE110840,,,0,,,0.0,0.0,
+DE110860,,,0,,,0.0,0.0,
+DE110870,,,0,,,0.0,0.0,
+DE110880,,,0,,,0.0,0.0,
+DE110890,,,0,,,0.0,0.0,
+DE110900,Brändbach Talsperre|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Linach,3,1922.0,2012.0,2.09,7.45,Flood control|Recreational use|Energy production
+DE110920,Forbach Ausgleichsbecken|Murgtalsperre Kirschbaumwasen|Schwarzenbach Talsperre,Murg (Nordschwarzwald),3,1918.0,1926.0,,15.0,Recreational use|Energy production
+DE110940,,,0,,,0.0,0.0,
+DE110950,,,0,,,0.0,0.0,
+DE110960,Buch Hochwasserrückhaltebecken|Schwabsberg Hochwasserruckhaltenbecken|Haselbach Hochwasserrückhaltebecken|Stockmühle Hochwasserrückhaltebecken,Jagst|Elleberger Rot,4,1970.0,1987.0,4.16,4.73,Fishing|Transport|Recreational use|Flood control
+DE110970,Beimbach|Bemberg|Buch Hochwasserrückhaltebecken|Schwabsberg Hochwasserruckhaltenbecken|Orrot See|Haselbach Hochwasserrückhaltebecken|Reiglersbach Hochwasserrückhaltebecken|Stockmühle Hochwasserrückhaltebecken,Brettach (Jagst)|Reiglersbach|Jagst|Blaubach (Brettach)|Orrot|Elleberger Rot,8,1960.0,1987.0,5.19,11.69,Fishing|Transport|Recreational use|Flood control
+DE110980,,,0,,,0.0,0.0,
+DE110990,,,0,,,0.0,0.0,
+DE111000,,,0,,,0.0,0.0,
+DE111010,,,0,,,0.0,0.0,
+DE111020,,,0,,,0.0,0.0,
+DE111030,Glems OberbeckenPumpspeicherbecken|Glems UnterbeckenTalsperre|Schlichem Talsperre|Segelbach Hochwasserruckhaltenbecken|Sulzbach Hochwasserruckhaltenbecken,Sulzbach (Aich)|Tiefenbach (Glemsbach)|Schlichem|Segelbach,5,1944.0,1984.0,0.92,4.1,Flood control|Recreational use|Energy production
+DE111040,Lehnenbach Hochwasserruckhaltebecken|Lorch-Waldhausen Hochwasserrückhaltebecken|Schorndorf-Winterbach Hochwasserruckhaltenbecken,Lehnenbach|Rems,3,1963.0,2007.0,,2.56,Flood control
+DE111060,,,0,,,0.0,0.0,
+DE111070,Dagersheim Hochwasserrückhaltebecken,Schwippe,1,1976.0,1976.0,0.4,0.86,Flood control
+DE111080,,,0,,,0.0,0.0,
+DE111100,Kleine Kinzig,Kleine Kinzig,1,1982.0,1982.0,0.62,14.0,Energy production|Water supply
+DE111110,,,0,,,0.0,0.0,
+DE111120,,,0,,,0.0,0.0,
+DE111130,,,0,,,0.0,0.0,
+DE111140,,,0,,,0.0,0.0,
+DE111150,,,0,,,0.0,0.0,
+DE111160,,,0,,,0.0,0.0,
+DE111170,,,0,,,0.0,0.0,
+DE111180,,,0,,,0.0,0.0,
+DE111190,,,0,,,0.0,0.0,
+DE111200,,,0,,,0.0,0.0,
+DE111210,,,0,,,0.0,0.0,
+DE111220,,,0,,,0.0,0.0,
+DE111230,,,0,,,0.0,0.0,
+DE111240,,,0,,,0.0,0.0,
+DE111250,,,0,,,0.0,0.0,
+DE111260,,,0,,,0.0,0.0,
+DE111270,,,0,,,0.0,0.0,
+DE111280,,,0,,,0.0,0.0,
+DE111290,,,0,,,0.0,0.0,
+DE111300,Diebach Hochwasserruckhaltebecken,Diebach (Rot),1,1973.0,1973.0,0.09,0.38,Flood control
+DE111310,,,0,,,0.0,0.0,
+DE111330,,,0,,,0.0,0.0,
+DE111340,,,0,,,0.0,0.0,
+DE111350,,,0,,,0.0,0.0,
+DE111370,,,0,,,0.0,0.0,
+DE111380,Segelbach Hochwasserruckhaltenbecken|Sulzbach Hochwasserruckhaltenbecken,Sulzbach (Aich)|Segelbach,2,1981.0,1984.0,0.55,1.1,Flood control
+DE111390,,,0,,,0.0,0.0,
+DE111400,,,0,,,0.0,0.0,
+DE111410,,,0,,,0.0,0.0,
+DE111420,,,0,,,0.0,0.0,
+DE111430,,,0,,,0.0,0.0,
+DE111440,,,0,,,0.0,0.0,
+DE111450,,,0,,,0.0,0.0,
+DE111460,Hohenbodman Hochwasserrückhaltebecken,Linzer Aach,1,1968.0,1968.0,,1.15,Flood control
+DE111470,,,0,,,0.0,0.0,
+DE111480,,,0,,,0.0,0.0,
+DE111490,,,0,,,0.0,0.0,
+DE111500,,,0,,,0.0,0.0,
+DE111510,,,0,,,0.0,0.0,
+DE111550,,,0,,,0.0,0.0,
+DE111560,Nagold talsperre|Dagersheim Hochwasserrückhaltebecken,Schwippe|Nagold,2,1970.0,1976.0,0.78,5.36,Transport|Recreational use|Flood control
+DE111570,Buch Hochwasserrückhaltebecken|Schwabsberg Hochwasserruckhaltenbecken|Orrot See|Haselbach Hochwasserrückhaltebecken|Stockmühle Hochwasserrückhaltebecken,Jagst|Elleberger Rot|Orrot,5,1960.0,1987.0,4.41,5.61,Fishing|Transport|Recreational use|Flood control
+DE111580,,,0,,,0.0,0.0,
+DE111590,,,0,,,0.0,0.0,
+DE111600,Diebach Hochwasserruckhaltebecken|Federbach Hochwasserruckhaltenbecken|Gnadental Hochwasserruckhaltebecken|Götzenbach Hochwasserruckhaltebecken|Rehnenmühle Hochwasserrückhaltebecken|Reichenbach (BW)|Täferrot Hochwasserruckhaltenbecken|Hagerwald Hochwasserrückhaltebecken|Leineck Hochwasserrückhaltebecken,Diebach (Rot)|Götzenbach (Lein)|Lein (Kocher)|Schwäbisch Gmünd|Federbach (Lein)|Bibers|Reichenbach (Lein)|Lein|Rot (Lein),9,1959.0,1982.0,2.63,14.31,Recreational use|Flood control
+DE111610,Beimbach|Bemberg|Buch Hochwasserrückhaltebecken|Mulfingen - Oberes becken Hochwasserruckhaltebecken|Mulfingen - Unteres Becken Hochwasserruckhaltebecken|Schwabsberg Hochwasserruckhaltenbecken|Zaisenhausen Hochwasserrückhaltebecken|Orrot See|Haselbach Hochwasserrückhaltebecken|Reiglersbach Hochwasserrückhaltebecken|Stockmühle Hochwasserrückhaltebecken,Brettach (Jagst)|Reiglersbach|Jagst|Blaubach (Brettach)|Roggelshäuser Bach|Kohlbach (Kraichbach)|Orrot|Elleberger Rot,11,1960.0,1987.0,5.35,12.55,Fishing|Transport|Recreational use|Flood control
+DE111620,,,0,,,0.0,0.0,
+DE111630,Diebach Hochwasserruckhaltebecken|Federbach Hochwasserruckhaltenbecken|Gnadental Hochwasserruckhaltebecken|Götzenbach Hochwasserruckhaltebecken|Rehnenmühle Hochwasserrückhaltebecken|Reichenbach (BW)|Täferrot Hochwasserruckhaltenbecken|Hagerwald Hochwasserrückhaltebecken|Leineck Hochwasserrückhaltebecken,Diebach (Rot)|Götzenbach (Lein)|Lein (Kocher)|Schwäbisch Gmünd|Federbach (Lein)|Bibers|Reichenbach (Lein)|Lein|Rot (Lein),9,1959.0,1982.0,2.63,14.31,Recreational use|Flood control
+DE111640,,,0,,,0.0,0.0,
+DE111650,,,0,,,0.0,0.0,
+DE111660,,,0,,,0.0,0.0,
+DE111670,,,0,,,0.0,0.0,
+DE111680,,,0,,,0.0,0.0,
+DE111690,,,0,,,0.0,0.0,
+DE111700,,,0,,,0.0,0.0,
+DE111710,,,0,,,0.0,0.0,
+DE111720,Nagold talsperre|Dagersheim Hochwasserrückhaltebecken,Schwippe|Nagold,2,1970.0,1976.0,0.78,5.36,Transport|Recreational use|Flood control
+DE111730,Christental Hochwasserrückhaltebecken|Herrenbach Hochwasserruckhaltebecken|Simonsbachtal Hochwasserruckhaltenbecken,Simonsbach|Schliffbach Einsiedelbach|Schwarzwiesenbach,3,1976.0,1982.0,,2.41,Flood control
+DE111740,Diebach Hochwasserruckhaltebecken|Federbach Hochwasserruckhaltenbecken|Götzenbach Hochwasserruckhaltebecken|Rehnenmühle Hochwasserrückhaltebecken|Reichenbach (BW)|Täferrot Hochwasserruckhaltenbecken|Hagerwald Hochwasserrückhaltebecken|Leineck Hochwasserrückhaltebecken,Diebach (Rot)|Götzenbach (Lein)|Lein (Kocher)|Schwäbisch Gmünd|Federbach (Lein)|Reichenbach (Lein)|Lein|Rot (Lein),8,1959.0,1982.0,2.38,12.91,Recreational use|Flood control
+DE111760,,,0,,,0.0,0.0,
+DE111770,,,0,,,0.0,0.0,
+DE111780,,,0,,,0.0,0.0,
+DE111790,Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1,Fetzachgraben|Eschach,2,1933.0,1995.0,3.14,4.5,Flood control
+DE111800,,,0,,,0.0,0.0,
+DE111810,,,0,,,0.0,0.0,
+DE111820,Dagersheim Hochwasserrückhaltebecken,Schwippe,1,1976.0,1976.0,0.4,0.86,Flood control
+DE111830,,,0,,,0.0,0.0,
+DE111840,,,0,,,0.0,0.0,
+DE111850,,,0,,,0.0,0.0,
+DE111860,,,0,,,0.0,0.0,
+DE111870,,,0,,,0.0,0.0,
+DE111880,,,0,,,0.0,0.0,
+DE111890,Nassauer See|Oberstetten|Reutal Hochwasserrückhaltebecken|Aschbachsee Hochwasserruckhaltebecken|Dörtel Hochwasserückhaltebecken,Nassauer Bach|Aschbach|Wachbach|Wildentierbach|Vorbach,5,1968.0,1984.0,,1.98,Recreational use|Flood control
+DE111900,,,0,,,0.0,0.0,
+DE111910,,,0,,,0.0,0.0,
+DE111920,Nagold talsperre|Dagersheim Hochwasserrückhaltebecken,Schwippe|Nagold,2,1970.0,1976.0,0.78,5.36,Transport|Recreational use|Flood control
+DE111940,Federbach Hochwasserruckhaltenbecken|Götzenbach Hochwasserruckhaltebecken|Rehnenmühle Hochwasserrückhaltebecken|Reichenbach (BW)|Täferrot Hochwasserruckhaltenbecken|Hagerwald Hochwasserrückhaltebecken|Leineck Hochwasserrückhaltebecken,Götzenbach (Lein)|Lein (Kocher)|Schwäbisch Gmünd|Federbach (Lein)|Reichenbach (Lein)|Lein|Rot (Lein),7,1959.0,1982.0,2.29,12.53,Recreational use|Flood control
+DE111950,Haselbach Hochwasserrückhaltebecken,Elleberger Rot,1,1970.0,1970.0,0.26,0.93,Flood control|Transport|Recreational use
+DE111960,Kleine Kinzig,Kleine Kinzig,1,1982.0,1982.0,0.62,14.0,Water supply|Energy production
+DE111970,,,0,,,0.0,0.0,
+DE111980,,,0,,,0.0,0.0,
+DE111990,,,0,,,0.0,0.0,
+DE112000,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Kohlstattbrunnenbach|Linach,4,1922.0,2012.0,2.15,8.35,Flood control|Energy production|Recreational use
+DE112010,,,0,,,0.0,0.0,
+DE112020,,,0,,,0.0,0.0,
+DE112030,Nagold talsperre|Dagersheim Hochwasserrückhaltebecken,Schwippe|Nagold,2,1970.0,1976.0,0.78,5.36,Transport|Recreational use|Flood control
+DE112040,,,0,,,0.0,0.0,
+DE112050,,,0,,,0.0,0.0,
+DE112060,,,0,,,0.0,0.0,
+DE112070,,,0,,,0.0,0.0,
+DE112080,Brändbach Talsperre|Linach Talsperre|Wolterdingen Hochwasserrückhaltebecken,Breg|Brändbach|Linach,3,1922.0,2012.0,2.09,7.45,Flood control|Energy production|Recreational use
+DE112090,,,0,,,0.0,0.0,
+DE112100,,,0,,,0.0,0.0,
+DE112110,Haselbach Hochwasserrückhaltebecken,Elleberger Rot,1,1970.0,1970.0,0.26,0.93,Transport|Recreational use|Flood control
+DE112120,Gnadental Hochwasserruckhaltebecken,Bibers,1,1976.0,1976.0,0.25,1.4,Flood control
+DE112130,,,0,,,0.0,0.0,
+DE112140,,,0,,,0.0,0.0,
+DE112160,,,0,,,0.0,0.0,
+DE112170,Lorch-Waldhausen Hochwasserrückhaltebecken,Rems,1,2007.0,2007.0,0.32,0.67,Flood control
+DE112180,,,0,,,0.0,0.0,
+DE112200,,,0,,,0.0,0.0,
+DE112220,,,0,,,0.0,0.0,
+DE112260,,,0,,,0.0,0.0,
+DE112280,,,0,,,0.0,0.0,
+DE112310,,,0,,,0.0,0.0,
+DE112320,,,0,,,0.0,0.0,
+DE112330,Kleine Kinzig,Kleine Kinzig,1,1982.0,1982.0,0.62,14.0,Water supply|Energy production
+DE112340,,,0,,,0.0,0.0,
+DE112350,Christental Hochwasserrückhaltebecken|Simonsbachtal Hochwasserruckhaltenbecken,Simonsbach|Schwarzwiesenbach,2,1979.0,1982.0,,0.51,Flood control
+DE112360,,,0,,,0.0,0.0,
+DE112370,,,0,,,0.0,0.0,
+DE112380,,,0,,,0.0,0.0,
+DE112390,,,0,,,0.0,0.0,
+DE112400,,,0,,,0.0,0.0,
+DE112410,,,0,,,0.0,0.0,
+DE112420,,,0,,,0.0,0.0,
+DE112450,Rappenbach Hochwasserrückhaltebecken,Rappenbach,1,1974.0,1974.0,0.34,1.78,Recreational use|Flood control
+DE112460,,,0,,,0.0,0.0,
+DE112480,Breitenautalsperre,Sulm (Neckar),1,1985.0,1985.0,0.4,2.36,Transport|Recreational use|Flood control
+DE112490,Mauertal Hochwasserruckhaltebecken|Ugentalsperre Hochwasserrückhaltebecken|Wental Hochwasserruckhaltenbecken|Haintal,Wedel (Brenz)|Wental / Gnannental (meist trocken)|Haintal / Heintal (meist trocken),4,1956.0,1974.0,,3.9,Flood control
+DE112500,,,0,,,0.0,0.0,
+DE112510,,,0,,,0.0,0.0,
+DE112520,,,0,,,0.0,0.0,
+DE112530,,,0,,,0.0,0.0,
+DE112540,,,0,,,0.0,0.0,
+DE112550,,,0,,,0.0,0.0,
+DE112560,,,0,,,0.0,0.0,
+DE112570,,,0,,,0.0,0.0,
+DE210000,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Flutpolder Weidachwiesen,Eschach|Brändbach|Fetzachgraben|Rotwässerle|Iller|Breg|Linach|Rot|Rottach|Rappenbach|Winkler Starzlach|Kohlstattbrunnenbach,11,1922.0,2012.0,10.71,48.44,Flood control|Energy production|Transport|Recreational use
+DE210010,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Flutpolder Weidachwiesen,Eschach|Brändbach|Fetzachgraben|Rotwässerle|Iller|Breg|Linach|Rot|Rottach|Rappenbach|Winkler Starzlach|Kohlstattbrunnenbach,11,1922.0,2012.0,10.71,48.44,Flood control|Energy production|Transport|Recreational use
+DE210020,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Haintal|Flutpolder Weidachwiesen,Eschach|Brändbach|Fetzachgraben|Radelstetter Talgraben|Rotwässerle|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Wedel (Brenz)|Haintal / Heintal (meist trocken)|Rot|Rottach|Rappenbach|Winkler Starzlach|Kohlstattbrunnenbach,16,1922.0,2012.0,,52.58,Flood control|Energy production|Transport|Recreational use
+DE210030,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Tiefental Hochwasserrückhaltebecken|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Eschach|Brändbach|Fetzachgraben|Radelstetter Talgraben|Rotwässerle|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Wedel (Brenz)|Haintal / Heintal (meist trocken)|Rot|Rottach|Tiefentalgraben|Rappenbach|Krätzental (meist trocken)|Winkler Starzlach|Kohlstattbrunnenbach,18,1922.0,2012.0,,55.23,Flood control|Energy production|Transport|Recreational use
+DE210050,Brändbach Talsperre|Dornau Talsperre|Rosshaupten Talsperre|GrüntenseeTalsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Lechstaustufe 2 – Prem|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Tiefental Hochwasserrückhaltebecken|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Brändbach|Fetzachgraben|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Lech|Eschach|Radelstetter Talgraben|Rotwässerle|Haintal / Heintal (meist trocken)|Rappenbach|Winkler Starzlach|Rot|Wertach|Tiefentalgraben|Wedel (Brenz)|Rottach|Krätzental (meist trocken)|Kohlstattbrunnenbach,22,1922.0,2012.0,,248.63,Flood control|Energy production|Transport|Recreational use
+DE210070,Brändbach Talsperre|Dornau Talsperre|Rosshaupten Talsperre|GrüntenseeTalsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Lechstaustufe 2 – Prem|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Tiefental Hochwasserrückhaltebecken|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Brändbach|Fetzachgraben|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Lech|Eschach|Radelstetter Talgraben|Rotwässerle|Haintal / Heintal (meist trocken)|Rappenbach|Winkler Starzlach|Rot|Wertach|Tiefentalgraben|Wedel (Brenz)|Rottach|Krätzental (meist trocken)|Kohlstattbrunnenbach,22,1922.0,2012.0,,248.63,Flood control|Energy production|Transport|Recreational use
+DE210080,Brändbach Talsperre|Dornau Talsperre|Rosshaupten Talsperre|GrüntenseeTalsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Lechstaustufe 2 – Prem|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Tiefental Hochwasserrückhaltebecken|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Brändbach|Fetzachgraben|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Lech|Eschach|Radelstetter Talgraben|Rotwässerle|Haintal / Heintal (meist trocken)|Rappenbach|Winkler Starzlach|Rot|Wertach|Tiefentalgraben|Wedel (Brenz)|Rottach|Krätzental (meist trocken)|Kohlstattbrunnenbach,22,1922.0,2012.0,,248.63,Flood control|Energy production|Transport|Recreational use
+DE210090,Altmühlsee|Brändbach Talsperre|Dornau Talsperre|Rosshaupten Talsperre|GrüntenseeTalsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Lechstaustufe 2 – Prem|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Tiefental Hochwasserrückhaltebecken|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Brändbach|Fetzachgraben|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Lech|Eschach|Radelstetter Talgraben|Rotwässerle|Haintal / Heintal (meist trocken)|Rappenbach|Winkler Starzlach|Nesselbach|Rot|Wertach|Tiefentalgraben|Altmühl|Wedel (Brenz)|Rottach|Krätzental (meist trocken)|Kohlstattbrunnenbach,23,1922.0,2012.0,,259.66,Flood control|Energy production|Transport|Recreational use
+DE210100,Altmühlsee|Brändbach Talsperre|Dornau Talsperre|Rosshaupten Talsperre|GrüntenseeTalsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Lechstaustufe 2 – Prem|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Tiefental Hochwasserrückhaltebecken|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Brändbach|Fetzachgraben|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Lech|Eschach|Radelstetter Talgraben|Rotwässerle|Haintal / Heintal (meist trocken)|Rappenbach|Winkler Starzlach|Nesselbach|Rot|Wertach|Tiefentalgraben|Altmühl|Wedel (Brenz)|Rottach|Krätzental (meist trocken)|Kohlstattbrunnenbach,23,1922.0,2012.0,,259.66,Flood control|Energy production|Transport|Recreational use
+DE210110,Altmühlsee|Brändbach Talsperre|Dornau Talsperre|Eixendorf Talsperre|Rosshaupten Talsperre|FrauenauTalsperre|Drachensee Hochwasserruckhaltebecken|GrüntenseeTalsperre|Höllensteinsee Talsperre|Kainzmühlsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Lechstaustufe 2 – Prem|Liebenstein hochwasserruckhaltebecken|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Perlsee Hochwasserruckhaltenbecken|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Silbersee (BY)|Tiefental Hochwasserrückhaltebecken|TrausnitzsperreTalsperre|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Hochspeicher Rabenleite Pumpspeicher|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Brändbach|Fetzachgraben|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Schwarzach|Hirschbach|Lech|Pfreimd|Eschach|Schwarzer Regen|Radelstetter Talgraben|Rotwässerle|Chamb|Haintal / Heintal (meist trocken)|Rappenbach|Tirschen- reuther Waldnaab|Winkler Starzlach|Nesselbach|Rot|Wertach|Tiefentalgraben|Altmühl|Bayerische Schwarzach|Kleiner Regen|Trausnitzsee|Wedel (Brenz)|Rottach|Krätzental (meist trocken)|Kohlstattbrunnenbach,33,1922.0,2012.0,,322.18,Water supply|Flood control|Recreational use|Transport|Energy production
+DE210140,Altmühlsee|Brändbach Talsperre|Dornau Talsperre|Eixendorf Talsperre|Rosshaupten Talsperre|FrauenauTalsperre|Drachensee Hochwasserruckhaltebecken|GrüntenseeTalsperre|Höllensteinsee Talsperre|Kainzmühlsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Lechstaustufe 2 – Prem|Liebenstein hochwasserruckhaltebecken|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Perlsee Hochwasserruckhaltenbecken|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Silbersee (BY)|Tiefental Hochwasserrückhaltebecken|TrausnitzsperreTalsperre|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Hochspeicher Rabenleite Pumpspeicher|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Brändbach|Fetzachgraben|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Schwarzach|Hirschbach|Lech|Pfreimd|Eschach|Schwarzer Regen|Radelstetter Talgraben|Rotwässerle|Chamb|Haintal / Heintal (meist trocken)|Rappenbach|Tirschen- reuther Waldnaab|Winkler Starzlach|Nesselbach|Rot|Wertach|Tiefentalgraben|Altmühl|Bayerische Schwarzach|Kleiner Regen|Trausnitzsee|Wedel (Brenz)|Rottach|Krätzental (meist trocken)|Kohlstattbrunnenbach,33,1922.0,2012.0,,322.18,Water supply|Flood control|Recreational use|Transport|Energy production
+DE210150,Altmühlsee|Brändbach Talsperre|Dornau Talsperre|Eixendorf Talsperre|Rosshaupten Talsperre|FrauenauTalsperre|Drachensee Hochwasserruckhaltebecken|GrüntenseeTalsperre|Höllensteinsee Talsperre|Kainzmühlsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Lechstaustufe 2 – Prem|Liebenstein hochwasserruckhaltebecken|Linach Talsperre|Mauertal Hochwasserruckhaltebecken|Ofenwaldsperre Talsperre|Perlsee Hochwasserruckhaltenbecken|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Silbersee (BY)|Sylvensteinspeicher Hochwasserrückhaltebecken|Tiefental Hochwasserrückhaltebecken|TrausnitzsperreTalsperre|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Windachtalsperre Hochwasserrückhaltebecken|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Hochspeicher Rabenleite Pumpspeicher|Asenbach|Ismaning Talsperre|Krätzental HWR|Haintal|Flutpolder Weidachwiesen,Brändbach|Fetzachgraben|Iller|Wental / Gnannental (meist trocken)|Breg|Linach|Mittlere-Isar-Kanal|Dürrach|Isar|Schwarzach|Hirschbach|Lech|Pfreimd|Eschach|Schwarzer Regen|Radelstetter Talgraben|Rotwässerle|Chamb|Haintal / Heintal (meist trocken)|Windach|Rappenbach|Tirschen- reuther Waldnaab|Winkler Starzlach|Nesselbach|Walchen|Rot|Wertach|Asenbach (Isar)|Tiefentalgraben|Altmühl|Bayerische Schwarzach|Kleiner Regen|Trausnitzsee|Wedel (Brenz)|Rottach|Krätzental (meist trocken)|Kohlstattbrunnenbach,37,1922.0,2012.0,,430.39,Water supply|Flood control|Recreational use|Transport|Energy production
+DE210300,Ofenwaldsperre Talsperre,Winkler Starzlach,1,1961.0,1961.0,0.03,0.21,Flood control
+DE210310,,,0,,,0.0,0.0,
+DE210320,,,0,,,0.0,0.0,
+DE210330,,,0,,,0.0,0.0,
+DE210340,,,0,,,0.0,0.0,
+DE210350,Rottachsee Talsperre,Rottach|Rotwässerle,1,1992.0,1992.0,2.87,25.36,Flood control|Recreational use|Energy production
+DE210360,,,0,,,0.0,0.0,
+DE210370,,,0,,,0.0,0.0,
+DE210380,,,0,,,0.0,0.0,
+DE210400,,,0,,,0.0,0.0,
+DE210410,,,0,,,0.0,0.0,
+DE210420,,,0,,,0.0,0.0,
+DE210430,,,0,,,0.0,0.0,
+DE210440,,,0,,,0.0,0.0,
+DE210450,,,0,,,0.0,0.0,
+DE210460,,,0,,,0.0,0.0,
+DE210470,,,0,,,0.0,0.0,
+DE210480,,,0,,,0.0,0.0,
+DE210490,Mauertal Hochwasserruckhaltebecken|Ugentalsperre Hochwasserrückhaltebecken|Urspring|Wental Hochwasserruckhaltenbecken|Haintal,Wedel (Brenz)|Haintal / Heintal (meist trocken)|Wental / Gnannental (meist trocken)|Radelstetter Talgraben,5,1956.0,1979.0,,4.14,Flood control
+DE210500,Tiefental Hochwasserrückhaltebecken|Krätzental HWR,Tiefentalgraben|Krätzental (meist trocken),2,1966.0,1968.0,0.62,2.65,Flood control
+DE210510,,,0,,,0.0,0.0,
+DE210520,,,0,,,0.0,0.0,
+DE210530,,,0,,,0.0,0.0,
+DE210540,,,0,,,0.0,0.0,
+DE210550,,,0,,,0.0,0.0,
+DE210560,,,0,,,0.0,0.0,
+DE210570,,,0,,,0.0,0.0,
+DE210580,,,0,,,0.0,0.0,
+DE210590,,,0,,,0.0,0.0,
+DE210600,,,0,,,0.0,0.0,
+DE210610,,,0,,,0.0,0.0,
+DE210690,,,0,,,0.0,0.0,
+DE210710,,,0,,,0.0,0.0,
+DE210720,,,0,,,0.0,0.0,
+DE210730,,,0,,,0.0,0.0,
+DE210760,,,0,,,0.0,0.0,
+DE210770,GrüntenseeTalsperre,Wertach,1,1962.0,1962.0,1.82,14.8,Flood control|Energy production|Recreational use
+DE210780,GrüntenseeTalsperre,Wertach,1,1962.0,1962.0,1.82,14.8,Flood control|Energy production|Recreational use
+DE210790,GrüntenseeTalsperre,Wertach,1,1962.0,1962.0,1.82,14.8,Flood control|Energy production|Recreational use
+DE210800,GrüntenseeTalsperre,Wertach,1,1962.0,1962.0,1.82,14.8,Flood control|Energy production|Recreational use
+DE210830,,,0,,,0.0,0.0,
+DE210840,,,0,,,0.0,0.0,
+DE210860,,,0,,,0.0,0.0,
+DE210870,,,0,,,0.0,0.0,
+DE210880,,,0,,,0.0,0.0,
+DE210900,,,0,,,0.0,0.0,
+DE210910,,,0,,,0.0,0.0,
+DE210920,,,0,,,0.0,0.0,
+DE210930,,,0,,,0.0,0.0,
+DE210940,,,0,,,0.0,0.0,
+DE210950,,,0,,,0.0,0.0,
+DE210970,,,0,,,0.0,0.0,
+DE211000,,,0,,,0.0,0.0,
+DE211010,,,0,,,0.0,0.0,
+DE211030,,,0,,,0.0,0.0,
+DE211040,,,0,,,0.0,0.0,
+DE211050,,,0,,,0.0,0.0,
+DE211060,Altmühlsee,Nesselbach|Altmühl,1,1985.0,1985.0,4.77,11.03,Transport|Recreational use|Flood control
+DE211070,Altmühlsee,Nesselbach|Altmühl,1,1985.0,1985.0,4.77,11.03,Transport|Recreational use|Flood control
+DE211080,Altmühlsee,Nesselbach|Altmühl,1,1985.0,1985.0,4.77,11.03,Transport|Recreational use|Flood control
+DE211090,Altmühlsee,Nesselbach|Altmühl,1,1985.0,1985.0,4.77,11.03,Transport|Recreational use|Flood control
+DE211100,,,0,,,0.0,0.0,
+DE211110,,,0,,,0.0,0.0,
+DE211120,,,0,,,0.0,0.0,
+DE211130,,,0,,,0.0,0.0,
+DE211150,,,0,,,0.0,0.0,
+DE211160,,,0,,,0.0,0.0,
+DE211170,Liebenstein hochwasserruckhaltebecken,Tirschen- reuther Waldnaab,1,1968.0,1968.0,0.77,4.46,Flood control|Energy production|Transport|Recreational use
+DE211180,Eixendorf Talsperre|Kainzmühlsperre|Liebenstein hochwasserruckhaltebecken|Perlsee Hochwasserruckhaltenbecken|Silbersee (BY)|TrausnitzsperreTalsperre|Hochspeicher Rabenleite Pumpspeicher,Pfreimd|Bayerische Schwarzach|Trausnitzsee|Tirschen- reuther Waldnaab|Schwarzach,7,1924.0,1975.0,,34.57,Flood control|Energy production|Transport|Recreational use
+DE211190,Eixendorf Talsperre|Kainzmühlsperre|Liebenstein hochwasserruckhaltebecken|Perlsee Hochwasserruckhaltenbecken|Silbersee (BY)|TrausnitzsperreTalsperre|Hochspeicher Rabenleite Pumpspeicher,Pfreimd|Bayerische Schwarzach|Trausnitzsee|Tirschen- reuther Waldnaab|Schwarzach,7,1924.0,1975.0,,34.57,Flood control|Energy production|Transport|Recreational use
+DE211200,Liebenstein hochwasserruckhaltebecken,Tirschen- reuther Waldnaab,1,1968.0,1968.0,0.77,4.46,Flood control|Energy production|Transport|Recreational use
+DE211220,,,0,,,0.0,0.0,
+DE211230,Liebenstein hochwasserruckhaltebecken,Tirschen- reuther Waldnaab,1,1968.0,1968.0,0.77,4.46,Flood control|Energy production|Transport|Recreational use
+DE211240,Liebenstein hochwasserruckhaltebecken,Tirschen- reuther Waldnaab,1,1968.0,1968.0,0.77,4.46,Flood control|Energy production|Transport|Recreational use
+DE211250,,,0,,,0.0,0.0,
+DE211260,,,0,,,0.0,0.0,
+DE211270,,,0,,,0.0,0.0,
+DE211280,,,0,,,0.0,0.0,
+DE211290,,,0,,,0.0,0.0,
+DE211310,,,0,,,0.0,0.0,
+DE211320,,,0,,,0.0,0.0,
+DE211410,Eixendorf Talsperre|Perlsee Hochwasserruckhaltenbecken|Silbersee (BY),Bayerische Schwarzach|Schwarzach,3,1962.0,1975.0,3.48,24.88,Flood control|Energy production|Transport|Recreational use
+DE211420,,,0,,,0.0,0.0,
+DE211430,Silbersee (BY),Bayerische Schwarzach,1,1968.0,1968.0,1.02,4.36,Flood control|Energy production|Recreational use
+DE211440,,,0,,,0.0,0.0,
+DE211450,,,0,,,0.0,0.0,
+DE211460,,,0,,,0.0,0.0,
+DE211470,,,0,,,0.0,0.0,
+DE211480,,,0,,,0.0,0.0,
+DE211490,,,0,,,0.0,0.0,
+DE211500,,,0,,,0.0,0.0,
+DE211510,,,0,,,0.0,0.0,
+DE211520,FrauenauTalsperre|Höllensteinsee Talsperre,Hirschbach|Kleiner Regen|Schwarzer Regen,2,1925.0,1984.0,1.46,22.12,Energy production|Water supply|Recreational use
+DE211530,FrauenauTalsperre|Drachensee Hochwasserruckhaltebecken|Höllensteinsee Talsperre,Chamb|Hirschbach|Kleiner Regen|Schwarzer Regen,3,1925.0,2011.0,2.98,27.95,Flood control|Energy production|Water supply|Recreational use
+DE211540,FrauenauTalsperre|Drachensee Hochwasserruckhaltebecken|Höllensteinsee Talsperre,Chamb|Hirschbach|Kleiner Regen|Schwarzer Regen,3,1925.0,2011.0,2.98,27.95,Flood control|Energy production|Water supply|Recreational use
+DE211560,FrauenauTalsperre,Hirschbach|Kleiner Regen,1,1984.0,1984.0,0.92,20.72,Energy production|Water supply
+DE211570,FrauenauTalsperre,Hirschbach|Kleiner Regen,1,1984.0,1984.0,0.92,20.72,Energy production|Water supply
+DE211580,,,0,,,0.0,0.0,
+DE211610,FrauenauTalsperre,Hirschbach|Kleiner Regen,1,1984.0,1984.0,0.92,20.72,Energy production|Water supply
+DE211620,,,0,,,0.0,0.0,
+DE211630,,,0,,,0.0,0.0,
+DE211640,,,0,,,0.0,0.0,
+DE211700,,,0,,,0.0,0.0,
+DE211720,,,0,,,0.0,0.0,
+DE211730,,,0,,,0.0,0.0,
+DE211740,,,0,,,0.0,0.0,
+DE211760,,,0,,,0.0,0.0,
+DE211770,,,0,,,0.0,0.0,
+DE211780,,,0,,,0.0,0.0,
+DE211790,,,0,,,0.0,0.0,
+DE211800,,,0,,,0.0,0.0,
+DE211920,Windachtalsperre Hochwasserrückhaltebecken,Windach,1,1964.0,1964.0,1.06,2.91,Flood control|Energy production|Recreational use
+DE211940,,,0,,,0.0,0.0,
+DE212130,,,0,,,0.0,0.0,
+DE212170,,,0,,,0.0,0.0,
+DE212200,Windachtalsperre Hochwasserrückhaltebecken,Windach,1,1964.0,1964.0,1.06,2.91,Flood control|Energy production|Recreational use
+DE212210,Windachtalsperre Hochwasserrückhaltebecken,Windach,1,1964.0,1964.0,1.06,2.91,Flood control|Energy production|Recreational use
+DE212220,Windachtalsperre Hochwasserrückhaltebecken,Windach,1,1964.0,1964.0,1.06,2.91,Flood control|Energy production|Recreational use
+DE212230,Windachtalsperre Hochwasserrückhaltebecken,Windach,1,1964.0,1964.0,1.06,2.91,Flood control|Energy production|Recreational use
+DE212240,Windachtalsperre Hochwasserrückhaltebecken,Windach,1,1964.0,1964.0,1.06,2.91,Flood control|Energy production|Recreational use
+DE212260,,,0,,,0.0,0.0,
+DE212270,,,0,,,0.0,0.0,
+DE212280,,,0,,,0.0,0.0,
+DE212290,,,0,,,0.0,0.0,
+DE212300,,,0,,,0.0,0.0,
+DE212310,,,0,,,0.0,0.0,
+DE212320,,,0,,,0.0,0.0,
+DE212340,,,0,,,0.0,0.0,
+DE212350,Windachtalsperre Hochwasserrückhaltebecken,Windach,1,1964.0,1964.0,1.06,2.91,Flood control|Recreational use|Energy production
+DE212360,Windachtalsperre Hochwasserrückhaltebecken,Windach,1,1964.0,1964.0,1.06,2.91,Flood control|Energy production|Recreational use
+DE212370,,,0,,,0.0,0.0,
+DE212380,,,0,,,0.0,0.0,
+DE212390,,,0,,,0.0,0.0,
+DE212400,,,0,,,0.0,0.0,
+DE212430,,,0,,,0.0,0.0,
+DE212440,,,0,,,0.0,0.0,
+DE212450,,,0,,,0.0,0.0,
+DE212460,,,0,,,0.0,0.0,
+DE212470,,,0,,,0.0,0.0,
+DE212480,,,0,,,0.0,0.0,
+DE212500,,,0,,,0.0,0.0,
+DE212510,,,0,,,0.0,0.0,
+DE212540,,,0,,,0.0,0.0,
+DE212550,,,0,,,0.0,0.0,
+DE212560,,,0,,,0.0,0.0,
+DE212570,Vilstalsee Hochwasserrückhaltebecken,Vils (Donau),1,1976.0,1976.0,3.34,9.5,Recreational use|Flood control
+DE212580,Vilstalsee Hochwasserrückhaltebecken,Vils (Donau),1,1976.0,1976.0,3.34,9.5,Recreational use|Flood control
+DE212590,,,0,,,0.0,0.0,
+DE212600,,,0,,,0.0,0.0,
+DE212610,,,0,,,0.0,0.0,
+DE212620,,,0,,,0.0,0.0,
+DE212640,,,0,,,0.0,0.0,
+DE212650,,,0,,,0.0,0.0,
+DE212660,,,0,,,0.0,0.0,
+DE212680,,,0,,,0.0,0.0,
+DE212690,,,0,,,0.0,0.0,
+DE212710,,,0,,,0.0,0.0,
+DE212720,,,0,,,0.0,0.0,
+DE212740,,,0,,,0.0,0.0,
+DE212870,,,0,,,0.0,0.0,
+DE212890,,,0,,,0.0,0.0,
+DE212900,,,0,,,0.0,0.0,
+DE212920,,,0,,,0.0,0.0,
+DE212930,,,0,,,0.0,0.0,
+DE212940,,,0,,,0.0,0.0,
+DE212950,,,0,,,0.0,0.0,
+DE212960,,,0,,,0.0,0.0,
+DE212970,,,0,,,0.0,0.0,
+DE212980,,,0,,,0.0,0.0,
+DE213010,,,0,,,0.0,0.0,
+DE213020,,,0,,,0.0,0.0,
+DE213030,,,0,,,0.0,0.0,
+DE213050,,,0,,,0.0,0.0,
+DE213060,,,0,,,0.0,0.0,
+DE213100,,,0,,,0.0,0.0,
+DE213110,,,0,,,0.0,0.0,
+DE213130,,,0,,,0.0,0.0,
+DE213140,,,0,,,0.0,0.0,
+DE213150,,,0,,,0.0,0.0,
+DE213170,,,0,,,0.0,0.0,
+DE213180,,,0,,,0.0,0.0,
+DE213270,,,0,,,0.0,0.0,
+DE213280,,,0,,,0.0,0.0,
+DE213290,,,0,,,0.0,0.0,
+DE213310,,,0,,,0.0,0.0,
+DE213320,,,0,,,0.0,0.0,
+DE213330,,,0,,,0.0,0.0,
+DE213360,,,0,,,0.0,0.0,
+DE213450,,,0,,,0.0,0.0,
+DE213460,,,0,,,0.0,0.0,
+DE213470,Surspeicher Hochwasserrückhaltebecken,Sur (Salzach),1,1968.0,1968.0,0.59,4.26,Flood control|Energy production
+DE213480,Surspeicher Hochwasserrückhaltebecken,Sur (Salzach),1,1968.0,1968.0,0.59,4.26,Flood control|Energy production
+DE213490,,,0,,,0.0,0.0,
+DE213500,,,0,,,0.0,0.0,
+DE213510,,,0,,,0.0,0.0,
+DE213520,,,0,,,0.0,0.0,
+DE213530,,,0,,,0.0,0.0,
+DE213540,Mertseespeicher Hochwasserruckhaltebecken,Mertseebach,1,1961.0,1961.0,0.23,0.71,Recreational use|Flood control
+DE213550,Mertseespeicher Hochwasserruckhaltebecken|Rottauensee Hochwasserrückhaltebecken,Mertseebach|Rott,2,1961.0,1972.0,3.07,11.01,Energy production|Recreational use|Flood control
+DE213560,Mertseespeicher Hochwasserruckhaltebecken|Rottauensee Hochwasserrückhaltebecken,Mertseebach|Rott,2,1961.0,1972.0,3.07,11.01,Energy production|Recreational use|Flood control
+DE213570,Mertseespeicher Hochwasserruckhaltebecken|Rottauensee Hochwasserrückhaltebecken,Mertseebach|Rott,2,1961.0,1972.0,3.07,11.01,Energy production|Recreational use|Flood control
+DE213580,,,0,,,0.0,0.0,
+DE213590,,,0,,,0.0,0.0,
+DE213600,Mertseespeicher Hochwasserruckhaltebecken,Mertseebach,1,1961.0,1961.0,0.23,0.71,Recreational use|Flood control
+DE213610,,,0,,,0.0,0.0,
+DE213620,,,0,,,0.0,0.0,
+DE213660,,,0,,,0.0,0.0,
+DE213670,,,0,,,0.0,0.0,
+DE213680,,,0,,,0.0,0.0,
+DE213690,,,0,,,0.0,0.0,
+DE213700,Mauthaus Talsperre|Mauthaus Vorsperee,Nordhalbener Ködel. Tschirner Ködel,2,1972.0,1975.0,1.04,21.55,Water supply|Flood control|Recreational use|Energy production
+DE213710,Froschgrundsee Hochwasserruckhaltebecken|GoldbergseeHochwasserruckhaltebecken|Mauthaus Talsperre|Mauthaus Vorsperee,Lauterbach- Beileitung|Nordhalbener Ködel. Tschirner Ködel|Itz|Sulzbach|Effelder,4,1972.0,2013.0,3.32,30.74,Water supply|Energy production|Recreational use|Flood control
+DE213720,Brombachsee Großer|Brombachsee Kleiner|Froschgrundsee Hochwasserruckhaltebecken|GoldbergseeHochwasserruckhaltebecken|Happurger See|IgelsbachseeTalsperre|Mauthaus Talsperre|Mauthaus Vorsperee|Rothsee Talsperre,Igelsbach (Brombach)|Lauterbach- Beileitung|Rohrbach (Happurger Bach). Kainsbach (Happurger Ba|Brombach|Nordhalbener Ködel. Tschirner Ködel|Itz|Altmühl- Überleitung|Kleine Roth|Sulzbach|Effelder|Igelsbach|Main-Donau- Kanal-Beileitung,9,1958.0,2013.0,17.33,206.31,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DE213730,Brombachsee Großer|Brombachsee Kleiner|Froschgrundsee Hochwasserruckhaltebecken|GoldbergseeHochwasserruckhaltebecken|Happurger See|IgelsbachseeTalsperre|Mauthaus Talsperre|Mauthaus Vorsperee|Rothsee Talsperre,Igelsbach (Brombach)|Lauterbach- Beileitung|Rohrbach (Happurger Bach). Kainsbach (Happurger Ba|Brombach|Nordhalbener Ködel. Tschirner Ködel|Itz|Altmühl- Überleitung|Kleine Roth|Sulzbach|Effelder|Igelsbach|Main-Donau- Kanal-Beileitung,9,1958.0,2013.0,17.33,206.31,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DE213740,Brombachsee Großer|Brombachsee Kleiner|Froschgrundsee Hochwasserruckhaltebecken|GoldbergseeHochwasserruckhaltebecken|Happurger See|IgelsbachseeTalsperre|Mauthaus Talsperre|Mauthaus Vorsperee|Rothsee Talsperre,Igelsbach (Brombach)|Lauterbach- Beileitung|Rohrbach (Happurger Bach). Kainsbach (Happurger Ba|Brombach|Nordhalbener Ködel. Tschirner Ködel|Itz|Altmühl- Überleitung|Kleine Roth|Sulzbach|Effelder|Igelsbach|Main-Donau- Kanal-Beileitung,9,1958.0,2013.0,17.33,206.31,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DE213750,Brombachsee Großer|Brombachsee Kleiner|Ellertshäuser SeeTalsperre|Froschgrundsee Hochwasserruckhaltebecken|GoldbergseeHochwasserruckhaltebecken|Happurger See|IgelsbachseeTalsperre|Langenprozelten Unterbecken|Mauthaus Talsperre|Mauthaus Vorsperee|Rothsee Talsperre,Nordhalbener Ködel. Tschirner Ködel|Effelder|Igelsbach (Brombach)|Main-Donau- Kanal-Beileitung|Sauerquellenbach|Sindersbach|Kleine Roth|Itz|Sulzbach|Igelsbach|Lauterbach- Beileitung|Rohrbach (Happurger Bach). Kainsbach (Happurger Ba|Altmühl- Überleitung|Brombach,11,1958.0,2013.0,17.82,210.38,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DE213760,Brombachsee Großer|Brombachsee Kleiner|Ellertshäuser SeeTalsperre|Froschgrundsee Hochwasserruckhaltebecken|GoldbergseeHochwasserruckhaltebecken|Happurger See|IgelsbachseeTalsperre|Langenprozelten Unterbecken|Langenprozelten Oberbecken Pumpspeicherbecken|Mauthaus Talsperre|Mauthaus Vorsperee|Nassauer See|Oberstetten|Reutal Hochwasserrückhaltebecken|Rothsee Talsperre|Aschbachsee Hochwasserruckhaltebecken|Dörtel Hochwasserückhaltebecken,Nordhalbener Ködel. Tschirner Ködel|Aschbach|Main-Donau- Kanal-Beileitung|Kleine Roth|Lauterbach- Beileitung|Nassauer Bach|Igelsbach (Brombach)|Sulzbach|Wildentierbach|Altmühl- Überleitung|Brombach|Igelsbach|Vorbach|Wachbach|Effelder|Sauerquellenbach|Sindersbach|Itz|Rohrbach (Happurger Bach). Kainsbach (Happurger Ba,17,1958.0,2013.0,,214.04,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DE213770,,,0,,,0.0,0.0,
+DE213790,,,0,,,0.0,0.0,
+DE213800,,,0,,,0.0,0.0,
+DE213810,,,0,,,0.0,0.0,
+DE213820,,,0,,,0.0,0.0,
+DE213830,,,0,,,0.0,0.0,
+DE213840,,,0,,,0.0,0.0,
+DE213850,,,0,,,0.0,0.0,
+DE213860,,,0,,,0.0,0.0,
+DE213870,,,0,,,0.0,0.0,
+DE213880,,,0,,,0.0,0.0,
+DE213890,,,0,,,0.0,0.0,
+DE213900,,,0,,,0.0,0.0,
+DE213910,,,0,,,0.0,0.0,
+DE213920,,,0,,,0.0,0.0,
+DE213930,,,0,,,0.0,0.0,
+DE213940,,,0,,,0.0,0.0,
+DE213950,Mauthaus Talsperre|Mauthaus Vorsperee,Nordhalbener Ködel. Tschirner Ködel,2,1972.0,1975.0,1.04,21.55,Water supply|Flood control|Recreational use|Energy production
+DE213960,Mauthaus Talsperre|Mauthaus Vorsperee,Nordhalbener Ködel. Tschirner Ködel,2,1972.0,1975.0,1.04,21.55,Water supply|Flood control|Recreational use|Energy production
+DE213970,Mauthaus Talsperre|Mauthaus Vorsperee,Nordhalbener Ködel. Tschirner Ködel,2,1972.0,1975.0,1.04,21.55,Water supply|Flood control|Recreational use|Energy production
+DE213990,,,0,,,0.0,0.0,
+DE214000,,,0,,,0.0,0.0,
+DE214010,,,0,,,0.0,0.0,
+DE214020,,,0,,,0.0,0.0,
+DE214030,,,0,,,0.0,0.0,
+DE214040,,,0,,,0.0,0.0,
+DE214050,,,0,,,0.0,0.0,
+DE214060,,,0,,,0.0,0.0,
+DE214070,,,0,,,0.0,0.0,
+DE214080,Froschgrundsee Hochwasserruckhaltebecken,Effelder|Itz,1,1986.0,1986.0,0.92,6.9,Recreational use|Flood control
+DE214090,Froschgrundsee Hochwasserruckhaltebecken|GoldbergseeHochwasserruckhaltebecken,Effelder|Itz|Lauterbach- Beileitung|Sulzbach,2,1986.0,2013.0,2.28,9.19,Recreational use|Flood control
+DE214100,Froschgrundsee Hochwasserruckhaltebecken|GoldbergseeHochwasserruckhaltebecken,Effelder|Itz|Lauterbach- Beileitung|Sulzbach,2,1986.0,2013.0,2.28,9.19,Recreational use|Flood control
+DE214110,,,0,,,0.0,0.0,
+DE214120,,,0,,,0.0,0.0,
+DE214130,,,0,,,0.0,0.0,
+DE214140,,,0,,,0.0,0.0,
+DE214150,GoldbergseeHochwasserruckhaltebecken,Lauterbach- Beileitung|Sulzbach,1,2013.0,2013.0,1.36,2.29,Recreational use|Flood control
+DE214160,,,0,,,0.0,0.0,
+DE214170,,,0,,,0.0,0.0,
+DE214190,,,0,,,0.0,0.0,
+DE214200,,,0,,,0.0,0.0,
+DE214210,,,0,,,0.0,0.0,
+DE214220,Brombachsee Großer|Brombachsee Kleiner|Happurger See|IgelsbachseeTalsperre|Rothsee Talsperre,Igelsbach (Brombach)|Rohrbach (Happurger Bach). Kainsbach (Happurger Ba|Brombach|Kleine Roth|Altmühl- Überleitung|Igelsbach|Main-Donau- Kanal-Beileitung,5,1958.0,1995.0,14.01,175.57,Industrial and agricultural water supply|Energy production|Transport|Flood control|Recreational use
+DE214230,Brombachsee Großer|Brombachsee Kleiner|Happurger See|IgelsbachseeTalsperre|Rothsee Talsperre,Igelsbach (Brombach)|Rohrbach (Happurger Bach). Kainsbach (Happurger Ba|Brombach|Kleine Roth|Altmühl- Überleitung|Igelsbach|Main-Donau- Kanal-Beileitung,5,1958.0,1995.0,14.01,175.57,Industrial and agricultural water supply|Energy production|Transport|Flood control|Recreational use
+DE214240,Brombachsee Großer|Brombachsee Kleiner|IgelsbachseeTalsperre|Rothsee Talsperre,Igelsbach (Brombach)|Brombach|Kleine Roth|Altmühl- Überleitung|Igelsbach|Main-Donau- Kanal-Beileitung,4,1985.0,1995.0,13.54,172.32,Industrial and agricultural water supply|Energy production|Transport|Flood control|Recreational use
+DE214250,Brombachsee Großer|Brombachsee Kleiner|IgelsbachseeTalsperre|Rothsee Talsperre,Igelsbach (Brombach)|Brombach|Kleine Roth|Altmühl- Überleitung|Igelsbach|Main-Donau- Kanal-Beileitung,4,1985.0,1995.0,13.54,172.32,Industrial and agricultural water supply|Energy production|Transport|Flood control|Recreational use
+DE214260,,,0,,,0.0,0.0,
+DE214270,,,0,,,0.0,0.0,
+DE214280,,,0,,,0.0,0.0,
+DE214290,,,0,,,0.0,0.0,
+DE214310,,,0,,,0.0,0.0,
+DE214320,,,0,,,0.0,0.0,
+DE214330,Brombachsee Großer|Brombachsee Kleiner|IgelsbachseeTalsperre,Igelsbach (Brombach)|Altmühl- Überleitung|Brombach|Igelsbach,3,1985.0,1995.0,11.94,162.32,Flood control|Transport|Recreational use|Energy production
+DE214340,,,0,,,0.0,0.0,
+DE214350,Rothsee Talsperre,Kleine Roth|Main-Donau- Kanal-Beileitung,1,1995.0,1995.0,1.6,10.0,Transport|Industrial and agricultural water supply|Recreational use|Energy production
+DE214360,,,0,,,0.0,0.0,
+DE214370,,,0,,,0.0,0.0,
+DE214380,,,0,,,0.0,0.0,
+DE214400,,,0,,,0.0,0.0,
+DE214410,,,0,,,0.0,0.0,
+DE214420,,,0,,,0.0,0.0,
+DE214430,,,0,,,0.0,0.0,
+DE214440,,,0,,,0.0,0.0,
+DE214450,,,0,,,0.0,0.0,
+DE214460,Happurger See,Rohrbach (Happurger Bach). Kainsbach (Happurger Ba,1,1958.0,1958.0,0.47,3.25,Flood control|Recreational use|Energy production
+DE214470,Happurger See,Rohrbach (Happurger Bach). Kainsbach (Happurger Ba,1,1958.0,1958.0,0.47,3.25,Flood control|Recreational use|Energy production
+DE214480,,,0,,,0.0,0.0,
+DE214490,,,0,,,0.0,0.0,
+DE214500,,,0,,,0.0,0.0,
+DE214510,,,0,,,0.0,0.0,
+DE214520,,,0,,,0.0,0.0,
+DE214530,,,0,,,0.0,0.0,
+DE214540,,,0,,,0.0,0.0,
+DE214550,,,0,,,0.0,0.0,
+DE214560,,,0,,,0.0,0.0,
+DE214570,,,0,,,0.0,0.0,
+DE214580,,,0,,,0.0,0.0,
+DE214590,,,0,,,0.0,0.0,
+DE214600,,,0,,,0.0,0.0,
+DE214610,,,0,,,0.0,0.0,
+DE214620,,,0,,,0.0,0.0,
+DE214630,,,0,,,0.0,0.0,
+DE214640,,,0,,,0.0,0.0,
+DE214650,,,0,,,0.0,0.0,
+DE214660,,,0,,,0.0,0.0,
+DE214670,,,0,,,0.0,0.0,
+DE214680,,,0,,,0.0,0.0,
+DE214690,,,0,,,0.0,0.0,
+DE214700,,,0,,,0.0,0.0,
+DE214710,,,0,,,0.0,0.0,
+DE214720,,,0,,,0.0,0.0,
+DE214730,,,0,,,0.0,0.0,
+DE214740,,,0,,,0.0,0.0,
+DE214750,,,0,,,0.0,0.0,
+DE214760,,,0,,,0.0,0.0,
+DE214770,,,0,,,0.0,0.0,
+DE214780,,,0,,,0.0,0.0,
+DE214790,,,0,,,0.0,0.0,
+DE214800,,,0,,,0.0,0.0,
+DE214810,,,0,,,0.0,0.0,
+DE214820,,,0,,,0.0,0.0,
+DE214830,,,0,,,0.0,0.0,
+DE214840,,,0,,,0.0,0.0,
+DE214850,,,0,,,0.0,0.0,
+DE214860,,,0,,,0.0,0.0,
+DE214880,Ellertshäuser SeeTalsperre,Sauerquellenbach,1,1960.0,1960.0,0.34,2.05,Recreational use|Flood control
+DE214890,Ellertshäuser SeeTalsperre,Sauerquellenbach,1,1960.0,1960.0,0.34,2.05,Recreational use|Flood control
+DE214900,,,0,,,0.0,0.0,
+DE214910,,,0,,,0.0,0.0,
+DE214920,,,0,,,0.0,0.0,
+DE214930,,,0,,,0.0,0.0,
+DE214940,,,0,,,0.0,0.0,
+DE214950,,,0,,,0.0,0.0,
+DE214960,,,0,,,0.0,0.0,
+DE214970,Ellertshäuser SeeTalsperre,Sauerquellenbach,1,1960.0,1960.0,0.34,2.05,Recreational use|Flood control
+DE214980,,,0,,,0.0,0.0,
+DE214990,,,0,,,0.0,0.0,
+DE215000,,,0,,,0.0,0.0,
+DE215010,,,0,,,0.0,0.0,
+DE215020,,,0,,,0.0,0.0,
+DE215030,,,0,,,0.0,0.0,
+DE215040,,,0,,,0.0,0.0,
+DE215050,,,0,,,0.0,0.0,
+DE215060,,,0,,,0.0,0.0,
+DE215080,,,0,,,0.0,0.0,
+DE215090,,,0,,,0.0,0.0,
+DE215100,,,0,,,0.0,0.0,
+DE215110,,,0,,,0.0,0.0,
+DE215120,,,0,,,0.0,0.0,
+DE215140,,,0,,,0.0,0.0,
+DE215150,,,0,,,0.0,0.0,
+DE215160,,,0,,,0.0,0.0,
+DE215170,,,0,,,0.0,0.0,
+DE215180,,,0,,,0.0,0.0,
+DE215190,,,0,,,0.0,0.0,
+DE215200,,,0,,,0.0,0.0,
+DE215210,,,0,,,0.0,0.0,
+DE215220,,,0,,,0.0,0.0,
+DE215230,Feisnitz-StauseeTalsperre,Feisnitz,1,1975.0,1975.0,0.2,1.35,Transport
+DE215240,,,0,,,0.0,0.0,
+DE215250,,,0,,,0.0,0.0,
+DE215260,,,0,,,0.0,0.0,
+DE215270,,,0,,,0.0,0.0,
+DE215280,Förmitztalsperre,Förmitz|Lamnitz- Beileitung,1,1978.0,1978.0,1.01,10.16,Flood control|Recreational use|Energy production
+DE215290,Förmitztalsperre|Untreusee Ölsnitztalsperre,Lamnitz- Beileitung|Förmitz|Untreubach,2,1978.0,1979.0,1.61,15.76,Flood control|Energy production|Transport|Recreational use
+DE215340,,,0,,,0.0,0.0,
+DE215350,Brändbach Talsperre|KohlstattbrunnenbachHochwasserruckhaltebecken|Linach Talsperre|Ofenwaldsperre Talsperre|Rappenbach Hochwasserrückhaltebecken|Rottachsee Talsperre|Wolterdingen Hochwasserrückhaltebecken|Pfaffenrieder Bach Hochwasserrückhaltebecken|Urlau Hochwasserrückhaltebecken|Taufach-fetzachmoos Hochwasserrückhaltebecken1|Flutpolder Weidachwiesen,Eschach|Brändbach|Fetzachgraben|Rotwässerle|Iller|Breg|Linach|Rot|Rottach|Rappenbach|Winkler Starzlach|Kohlstattbrunnenbach,11,1922.0,2012.0,10.71,48.44,Flood control|Energy production|Transport|Recreational use
+DE215390,,,0,,,0.0,0.0,
+DE215400,,,0,,,0.0,0.0,
+DE215410,,,0,,,0.0,0.0,
+DE215420,,,0,,,0.0,0.0,
+DE215490,,,0,,,0.0,0.0,
+DE215530,,,0,,,0.0,0.0,
+DE215540,,,0,,,0.0,0.0,
+DE215570,,,0,,,0.0,0.0,
+DE410020,,,0,,,0.0,0.0,
+DE410110,Nauleis Talsperre|Radeburg II Talsperre|Brettmühlenteich Dobra|Buschmühle|Dammühlenteich Schönfeld|Dippelsdorfer Teich|Frauenteich Moritzburg|Mittelteich Moritzburg|Neuteich Kalkreuth|Niederer Großteich Bärnsdorf|Niederer Waldteich Volkersdorf|Oberer Großteich Moritzburg|Oberer Waldteich Volkersdorf|Wallroda|Radeburg I,Dobrabach|Jähnertbach|Steinbach|Lößnitzbach|Hopfenbach|Große Röder|Promnitz|Springbach|Kettenbach|Niederauer Dorfbach,15,,,7.22,15.3,Water supply|Flood control|Nature protection|Industrial and agricultural water supply|Fishing|Recreational use|Transport|Energy production
+DE410610,,,0,,,0.0,0.0,
+DE410740,,,0,,,0.0,0.0,
+DE410810,,,0,,,0.0,0.0,
+DE411220,,,0,,,0.0,0.0,
+DE411230,,,0,,,0.0,0.0,
+DE411280,,,0,,,0.0,0.0,
+DE411400,,,0,,,0.0,0.0,
+DE411980,,,0,,,0.0,0.0,
+DE412000,,,0,,,0.0,0.0,
+DE412010,,,0,,,0.0,0.0,
+DE412020,,,0,,,0.0,0.0,
+DE412050,,,0,,,0.0,0.0,
+DE412090,,,0,,,0.0,0.0,
+DE412330,,,0,,,0.0,0.0,
+DE710000,,,0,,,0.0,0.0,
+DE710010,,,0,,,0.0,0.0,
+DE710020,,,0,,,0.0,0.0,
+DE710030,Aartalsperre|DriedorfTalsperre|Krombach Talsperre,Aar (Dill)|Rehbach (Dill),3,1935.0,1991.0,1.9,9.04,Nature protection|Flood control|Recreational use|Energy production
+DE710040,,,0,,,0.0,0.0,
+DE710050,HauneTalsperre|Ibrastausee,Ibra (Aula)|Haune,2,1979.0,1988.0,0.84,3.58,Recreational use|Flood control
+DE710060,,,0,,,0.0,0.0,
+DE710070,,,0,,,0.0,0.0,
+DE710080,,,0,,,0.0,0.0,
+DE710090,Düdelsheim Hochwasserrückhaltebecken|Lich Hohchwasserruckhaltebecken|Nidda Talsperre,Nidda|Wetter|Seemenbach,3,1970.0,1982.0,,15.11,Transport|Recreational use|Flood control
+DE710100,,,0,,,0.0,0.0,
+DE710110,Reichenbach (HE),Lauter (Rhein),1,1975.0,1975.0,,0.1,Flood control
+DE710120,Perf,Perf,1,1993.0,1993.0,0.18,2.15,Flood control
+DE710130,,,0,,,0.0,0.0,
+DE710150,,,0,,,0.0,0.0,
+DE710160,,,0,,,0.0,0.0,
+DE710170,Lich Hohchwasserruckhaltebecken,Wetter,1,1982.0,1982.0,2.06,3.28,Flood control
+DE710180,,,0,,,0.0,0.0,
+DE710190,,,0,,,0.0,0.0,
+DE710200,,,0,,,0.0,0.0,
+DE710210,,,0,,,0.0,0.0,
+DE710220,,,0,,,0.0,0.0,
+DE710230,Ober-Ramstadt Hochwasserruckhaltebecken,Ruhr,1,1930.0,1930.0,0.08,1.53,Energy production
+DE710240,Ehringen HWR,Erpe,1,2008.0,2008.0,0.38,1.43,Flood control
+DE710250,,,0,,,0.0,0.0,
+DE710260,,,0,,,0.0,0.0,
+DE710270,,,0,,,0.0,0.0,
+DE710280,,,0,,,0.0,0.0,
+DE710290,,,0,,,0.0,0.0,
+DE710300,,,0,,,0.0,0.0,
+DE710310,,,0,,,0.0,0.0,
+DE710320,Affolderner See|Edertalsperre|Waldeck I Oberbecken Pumpspeicherwerk|Waldeck II Oberbecken Pumpspeicherwerk,Eder,4,1914.0,1998.0,13.81,212.26,Energy production|Transport|Nature protection|Flood control|Recreational use
+DE710330,Kinzig Talsperre,Kinzig (Main),1,1979.0,1979.0,1.2,6.8,Flood control|Transport|Recreational use|Energy production
+DE710340,,,0,,,0.0,0.0,
+DE710350,,,0,,,0.0,0.0,
+DE710360,Antriftsee,Antrift,1,1981.0,1981.0,0.52,3.5,Recreational use|Flood control
+DE710370,,,0,,,0.0,0.0,
+DE710380,,,0,,,0.0,0.0,
+DE710390,,,0,,,0.0,0.0,
+DE710400,Marbach Hochwasserruckhaltenbecken,Marbach (Mümling),1,1982.0,1982.0,0.49,2.7,Flood control|Recreational use|Energy production
+DE710410,Kinzig Talsperre,Kinzig (Main),1,1979.0,1979.0,1.2,6.8,Flood control|Transport|Recreational use|Energy production
+DE710420,Bockenrod Reichelsheim,Gersprenz,1,2010.0,2010.0,0.08,0.1,Flood control
+DE710430,,,0,,,0.0,0.0,
+DE710440,Diemel Talsperre|Ehringen HWR|Schmala Talsperre|Twiste Talsperre,Twiste (Diemel)|Schmala|Erpe|Diemel,4,1923.0,2008.0,,30.44,Energy production|Water supply|Transport|Flood control|Recreational use
+DE710450,,,0,,,0.0,0.0,
+DE710460,Aartalsperre,Aar (Dill),1,1991.0,1991.0,0.74,3.8,Flood control|Energy production
+DE710470,HauneTalsperre,Haune,1,1988.0,1988.0,0.75,3.18,Flood control
+DE710490,,,0,,,0.0,0.0,
+DE710500,,,0,,,0.0,0.0,
+DE710510,,,0,,,0.0,0.0,
+DE710520,,,0,,,0.0,0.0,
+DE710530,Lich Hohchwasserruckhaltebecken|Nidda Talsperre,Nidda|Wetter,2,1970.0,1982.0,2.66,10.09,Transport|Recreational use|Flood control
+DE710540,,,0,,,0.0,0.0,
+DE710550,,,0,,,0.0,0.0,
+DE710560,,,0,,,0.0,0.0,
+DE710570,,,0,,,0.0,0.0,
+DE710580,,,0,,,0.0,0.0,
+DE710590,,,0,,,0.0,0.0,
+DE710600,Lorsch Polder,Weschnitz,1,1964.0,1964.0,2.6,3.6,Flood control
+DE710610,,,0,,,0.0,0.0,
+DE710620,Kirchhain/OhmHochwasserruckhaltebecken|Perf,Ohm|Perf,2,1957.0,1993.0,9.18,19.15,Flood control
+DE710630,,,0,,,0.0,0.0,
+DE710640,,,0,,,0.0,0.0,
+DE710650,,,0,,,0.0,0.0,
+DE710660,Marbach Hochwasserruckhaltenbecken,Marbach (Mümling),1,1982.0,1982.0,0.49,2.7,Flood control|Recreational use|Energy production
+DE710670,,,0,,,0.0,0.0,
+DE710680,Lich Hohchwasserruckhaltebecken,Wetter,1,1982.0,1982.0,2.06,3.28,Flood control
+DE710690,,,0,,,0.0,0.0,
+DE710700,,,0,,,0.0,0.0,
+DE710710,,,0,,,0.0,0.0,
+DE710720,Nidda Talsperre,Nidda,1,1970.0,1970.0,0.6,6.81,Transport|Recreational use|Flood control
+DE710730,,,0,,,0.0,0.0,
+DE710740,,,0,,,0.0,0.0,
+DE710750,,,0,,,0.0,0.0,
+DE710760,,,0,,,0.0,0.0,
+DE710770,,,0,,,0.0,0.0,
+DE710780,,,0,,,0.0,0.0,
+DE710790,,,0,,,0.0,0.0,
+DE710800,,,0,,,0.0,0.0,
+DE710820,,,0,,,0.0,0.0,
+DE710830,Heildelbach Hochwasserruckhaltebecken,Schwalm (Eder),1,1968.0,1968.0,1.4,6.27,Flood control
+DE710840,,,0,,,0.0,0.0,
+DE710850,,,0,,,0.0,0.0,
+DE710860,,,0,,,0.0,0.0,
+DE710870,,,0,,,0.0,0.0,
+DE710880,,,0,,,0.0,0.0,
+DE710890,,,0,,,0.0,0.0,
+DE710900,,,0,,,0.0,0.0,
+DE710910,,,0,,,0.0,0.0,
+DE710920,Nidda Talsperre,Nidda,1,1970.0,1970.0,0.6,6.81,Transport|Recreational use|Flood control
+DE710930,Antriftsee|Heildelbach Hochwasserruckhaltebecken|Treysa-Ziegenhain Hochwasserrückhaltebecken,Schwalm (Eder)|Antrift,3,1968.0,1981.0,6.42,21.77,Recreational use|Flood control
+DE710940,,,0,,,0.0,0.0,
+DE710950,Düdelsheim Hochwasserrückhaltebecken,Seemenbach,1,1974.0,1974.0,,5.02,Flood control
+DE710970,,,0,,,0.0,0.0,
+DE710980,Kirchhain/OhmHochwasserruckhaltebecken,Ohm,1,1957.0,1957.0,9.0,17.0,Flood control
+DE710990,Diemel Talsperre|Ehringen HWR|Schmala Talsperre|Twiste Talsperre,Erpe|Diemel|Schmala|Twiste (Diemel),4,1923.0,2008.0,,30.44,Water supply|Flood control|Recreational use|Transport|Energy production
+DE711000,,,0,,,0.0,0.0,
+DE711010,,,0,,,0.0,0.0,
+DE711020,,,0,,,0.0,0.0,
+DE711030,,,0,,,0.0,0.0,
+DE711040,,,0,,,0.0,0.0,
+DE711050,,,0,,,0.0,0.0,
+DE910660,,,0,,,0.0,0.0,
+DE910670,,,0,,,0.0,0.0,
+DE910680,,,0,,,0.0,0.0,
+DE910700,Schiedersee,Emmer,1,1983.0,1983.0,,5.0,Recreational use|Flood control
+DE910710,,,0,,,0.0,0.0,
+DE910720,,,0,,,0.0,0.0,
+DE910780,,,0,,,0.0,0.0,
+DE911070,Ecker-talsperre|Oker Talsperre|Okertalsperre Vorsperre|Fortuner Teich Talsperre|Jägersbleeker Talsperre,Jägersbleeker Teich|booker|Hellertalbach|Ecker,5,1670.0,1956.0,3.22,61.51,Energy production|Water supply|Transport|Nature protection|Flood control|Recreational use
+DE911100,,,0,,,0.0,0.0,
+DE911110,,,0,,,0.0,0.0,
+DE911120,,,0,,,0.0,0.0,
+DE911160,,,0,,,0.0,0.0,
+DE911180,,,0,,,0.0,0.0,
+DE911190,,,0,,,0.0,0.0,
+DE911200,,,0,,,0.0,0.0,
+DE911210,,,0,,,0.0,0.0,
+DE911220,,,0,,,0.0,0.0,
+DE911230,,,0,,,0.0,0.0,
+DE911520,,,0,,,0.0,0.0,
+DE911530,Oder Talsperre|Oderteich Talsperre|Salzderhelden Hochwasserrückhaltebecken|Sösetalsperre Vorsperre|Söse Talsperre|Wendebachstausee|Wiesenbeker Teich Talsperre,Oder (Rhume)|Wendebach|Söse|Leine|Wiesenbek,7,1715.0,1985.0,12.92,97.78,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DE911540,,,0,,,0.0,0.0,
+DE911590,,,0,,,0.0,0.0,
+DE911610,,,0,,,0.0,0.0,
+DE911620,Grane Talsperre|Innerste Talsperre|Mittlerer Pfauenteich|Mittlerer Kellerhalsteich Talsperre,Oberharze|Innerste|Zellbach|Grane,4,1551.0,1969.0,3.74,66.43,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DE911640,Grane Talsperre|Innerste Talsperre|Mittlerer Pfauenteich|Mittlerer Kellerhalsteich Talsperre,Oberharze|Innerste|Zellbach|Grane,4,1551.0,1969.0,3.74,66.43,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DE911660,,,0,,,0.0,0.0,
+DE911680,,,0,,,0.0,0.0,
+DE911690,,,0,,,0.0,0.0,
+DE911700,,,0,,,0.0,0.0,
+DE911710,,,0,,,0.0,0.0,
+DE911730,,,0,,,0.0,0.0,
+DE911740,,,0,,,0.0,0.0,
+DE911750,,,0,,,0.0,0.0,
+DE911770,,,0,,,0.0,0.0,
+DE911780,,,0,,,0.0,0.0,
+DE911800,,,0,,,0.0,0.0,
+DE911820,,,0,,,0.0,0.0,
+DE911870,,,0,,,0.0,0.0,
+DE911880,,,0,,,0.0,0.0,
+DE911890,,,0,,,0.0,0.0,
+DE911900,,,0,,,0.0,0.0,
+DE911910,,,0,,,0.0,0.0,
+DE911930,,,0,,,0.0,0.0,
+DE911960,,,0,,,0.0,0.0,
+DE911970,,,0,,,0.0,0.0,
+DE911980,,,0,,,0.0,0.0,
+DE911990,,,0,,,0.0,0.0,
+DE912000,,,0,,,0.0,0.0,
+DE912010,,,0,,,0.0,0.0,
+DE912110,,,0,,,0.0,0.0,
+DE912120,,,0,,,0.0,0.0,
+DE912130,,,0,,,0.0,0.0,
+DE912140,,,0,,,0.0,0.0,
+DE912160,,,0,,,0.0,0.0,
+DE912250,,,0,,,0.0,0.0,
+DE912260,,,0,,,0.0,0.0,
+DE912280,,,0,,,0.0,0.0,
+DE912290,,,0,,,0.0,0.0,
+DE912300,,,0,,,0.0,0.0,
+DE912310,,,0,,,0.0,0.0,
+DE912320,,,0,,,0.0,0.0,
+DE912330,,,0,,,0.0,0.0,
+DE912380,,,0,,,0.0,0.0,
+DE912390,,,0,,,0.0,0.0,
+DE912400,,,0,,,0.0,0.0,
+DE912410,,,0,,,0.0,0.0,
+DE912420,,,0,,,0.0,0.0,
+DE912440,,,0,,,0.0,0.0,
+DE912940,,,0,,,0.0,0.0,
+DEA10000,,,0,,,0.0,0.0,
+DEA10030,,,0,,,0.0,0.0,
+DEA10040,Obernau Talsperre,Tränkbach / Eisenbach,1,1976.0,1976.0,0.07,0.23,Recreational use|Flood control
+DEA10060,Breitenbachtalsperre,Breitenbach (Ferndorfbach),1,1956.0,1956.0,0.58,7.8,Water supply
+DEA10070,Breitenbachtalsperre,Breitenbach (Ferndorfbach),1,1956.0,1956.0,0.58,7.8,Water supply
+DEA10080,,,0,,,0.0,0.0,
+DEA10090,Breitenbachtalsperre|Obernau Talsperre,Breitenbach (Ferndorfbach)|Tränkbach / Eisenbach,2,1956.0,1976.0,0.65,8.03,Water supply|Recreational use|Flood control
+DEA10100,,,0,,,0.0,0.0,
+DEA10120,Breitenbachtalsperre|Obernau Talsperre,Breitenbach (Ferndorfbach)|Tränkbach / Eisenbach,2,1956.0,1976.0,0.65,8.03,Water supply|Recreational use|Flood control
+DEA10130,,,0,,,0.0,0.0,
+DEA10140,,,0,,,0.0,0.0,
+DEA10150,,,0,,,0.0,0.0,
+DEA10160,Breitenbachtalsperre|Obernau Talsperre|Wahnbach Talsperre,Wahnbach|Breitenbach (Ferndorfbach)|Tränkbach / Eisenbach,3,1956.0,1976.0,2.65,48.74,Water supply|Recreational use|Flood control
+DEA10170,,,0,,,0.0,0.0,
+DEA10180,,,0,,,0.0,0.0,
+DEA10190,,,0,,,0.0,0.0,
+DEA10200,,,0,,,0.0,0.0,
+DEA10210,,,0,,,0.0,0.0,
+DEA10220,Aggertalsperre|Genkel Talsperre|Wiehl Talsperre,Wiehl|Agger|Genkel,3,1928.0,1973.0,4.34,57.1,Water supply|Flood control|Recreational use|Energy production
+DEA10230,Aggertalsperre|Breitenbachtalsperre|Genkel Talsperre|Obernau Talsperre|Wahnbach Talsperre|Wiehl Talsperre,Wiehl|Breitenbach (Ferndorfbach)|Genkel|Agger|Tränkbach / Eisenbach|Wahnbach,6,1928.0,1976.0,6.99,105.84,Water supply|Flood control|Recreational use|Energy production
+DEA10240,Bevertalsperre|Beyenburg|Brucher Talsperre|DahlhausenStauanlage|Herbringhauser Talsperre|Kerspe Talsperre|Lingese Talsperre|Neye Talsperre|Panzer Talsperre|Schevelinger Talsperre|Wupper Talsperre,Kerspe|Panzerbach|Neye (Wupper)|Schevelinger Bach|Bever (Wupper)|Wupper|Herbringhauser Bach|Lingese|Brucherbach,11,1893.0,1987.0,,80.28,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DEA10250,Bevertalsperre|Beyenburg|Brucher Talsperre|DahlhausenStauanlage|Herbringhauser Talsperre|Kerspe Talsperre|Lingese Talsperre|Neye Talsperre|Panzer Talsperre|Schevelinger Talsperre|Wupper Talsperre,Kerspe|Panzerbach|Neye (Wupper)|Schevelinger Bach|Bever (Wupper)|Wupper|Herbringhauser Bach|Lingese|Brucherbach,11,1893.0,1987.0,,80.28,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DEA10260,Bevertalsperre|Beyenburg|Brucher Talsperre|DahlhausenStauanlage|Eschbach Talsperre|Herbringhauser Talsperre|Kerspe Talsperre|Lingese Talsperre|Neye Talsperre|Panzer Talsperre|Ronsdorfer Talsperre|Schevelinger Talsperre|Wupper Talsperre,Saalbach (Gelpe)|Kerspe|Panzerbach|Neye (Wupper)|Schevelinger Bach|Bever (Wupper)|Wupper|Herbringhauser Bach|Lingese|Brucherbach|Eschbach (Wupper),13,1891.0,1987.0,,81.44,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DEA10270,Bevertalsperre|Beyenburg|Brucher Talsperre|DahlhausenStauanlage|Diepental Talsperre|Eschbach Talsperre|Herbringhauser Talsperre|Kerspe Talsperre|Lingese Talsperre|Neye Talsperre|Panzer Talsperre|Ronsdorfer Talsperre|Schevelinger Talsperre|Wupper Talsperre|Sengbachtalsperre,Saalbach (Gelpe)|Sengbach|Murbach|Kerspe|Panzerbach|Neye (Wupper)|Schevelinger Bach|Bever (Wupper)|Wupper|Herbringhauser Bach|Lingese|Brucherbach|Eschbach (Wupper),15,1891.0,1987.0,,84.57,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DEA10280,Große Dhünn Talsperre|Große Dhünn Vorsperre,Große / Kleine Dhünn (Wupper)|Große Dhünn,2,1962.0,1962.0,1.3,14.8,Water supply|Transport|Flood control
+DEA10290,,,0,,,0.0,0.0,
+DEA10300,,,0,,,0.0,0.0,
+DEA10310,,,0,,,0.0,0.0,
+DEA10320,,,0,,,0.0,0.0,
+DEA10330,,,0,,,0.0,0.0,
+DEA10340,Eicherscheid Hochwasserrückhaltebecken,Erft,1,1975.0,1975.0,0.16,1.01,Flood control
+DEA10350,,,0,,,0.0,0.0,
+DEA10360,,,0,,,0.0,0.0,
+DEA10370,Madbach Talsperre|Steinbach Talsperre (NW),Steinbach (Swist)|Madbach,2,1937.0,1940.0,,1.16,Industrial and agricultural water supply|Recreational use
+DEA10380,Eicherscheid Hochwasserrückhaltebecken|Madbach Talsperre|Steinbach Talsperre (NW),Madbach|Steinbach (Swist)|Erft,3,1937.0,1975.0,,2.17,Industrial and agricultural water supply|Recreational use|Flood control
+DEA10390,Erftstadt-Niederberg Hochwasserrückhaltebecken,Rotbach (Erft),1,2006.0,2006.0,0.6,1.16,Flood control
+DEA10400,,,0,,,0.0,0.0,
+DEA10410,Eicherscheid Hochwasserrückhaltebecken|Erftstadt-Niederberg Hochwasserrückhaltebecken|Madbach Talsperre|Steinbach Talsperre (NW),Erft|Madbach|Steinbach (Swist)|Rotbach (Erft),4,1937.0,2006.0,,3.33,Flood control|Industrial and agricultural water supply|Recreational use
+DEA10420,Eicherscheid Hochwasserrückhaltebecken|Erftstadt-Niederberg Hochwasserrückhaltebecken|Madbach Talsperre|Steinbach Talsperre (NW),Erft|Madbach|Steinbach (Swist)|Rotbach (Erft),4,1937.0,2006.0,,3.33,Flood control|Industrial and agricultural water supply|Recreational use
+DEA10430,,,0,,,0.0,0.0,
+DEA10450,,,0,,,0.0,0.0,
+DEA10460,,,0,,,0.0,0.0,
+DEA10470,Hillestausee,Hillebach,1,1979.0,1979.0,0.08,0.36,Recreational use
+DEA10480,Henne Talsperre|Hillestausee,Henne|Hillebach,2,1955.0,1979.0,2.22,38.76,Flood control|Transport|Recreational use|Energy production
+DEA10490,,,0,,,0.0,0.0,
+DEA10500,Esmecke-Stausee|Henne Talsperre|Hillestausee,Henne|Hillebach|Esmeckebach,3,1955.0,1979.0,2.24,38.83,Flood control|Transport|Recreational use|Energy production
+DEA10510,,,0,,,0.0,0.0,
+DEA10520,Sorpesee Talsperre,Sorpe (Röhr),1,1935.0,1935.0,3.3,70.0,Water supply|Flood control|Recreational use|Energy production
+DEA10530,,,0,,,0.0,0.0,
+DEA10540,,,0,,,0.0,0.0,
+DEA10550,Esmecke-Stausee|Henne Talsperre|Hillestausee|Möhne Talsperre|Sorpesee Talsperre,Esmeckebach|Henne|Möhne|Hillebach|Sorpe (Röhr),5,1913.0,1979.0,15.9,242.68,Energy production|Water supply|Transport|Flood control|Recreational use
+DEA10560,,,0,,,0.0,0.0,
+DEA10570,,,0,,,0.0,0.0,
+DEA10590,,,0,,,0.0,0.0,
+DEA10600,,,0,,,0.0,0.0,
+DEA10610,Seiler see,Wermingser Bach,1,1914.0,1914.0,0.13,0.35,Industrial and agricultural water supply|Recreational use
+DEA10620,Esmecke-Stausee|Henne Talsperre|Hillestausee|Möhne Talsperre|Seiler see|Sorpesee Talsperre,Esmeckebach|Henne|Möhne|Hillebach|Sorpe (Röhr)|Wermingser Bach,6,1913.0,1979.0,16.04,243.02,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DEA10630,,,0,,,0.0,0.0,
+DEA10640,,,0,,,0.0,0.0,
+DEA10650,,,0,,,0.0,0.0,
+DEA10680,AhausenStausee|Bigge Talsperre|Lister Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk,Glingebach|Lister|Bigge,4,1912.0,1969.0,10.81,195.27,Water supply|Flood control|Recreational use|Energy production
+DEA10700,AhausenStausee|Bigge Talsperre|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Lister Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Verse Talsperre,Glingebach|Verse|Lister|Oester|Bigge|Fuelbecke,9,1897.0,1969.0,,234.73,Water supply|Flood control|Recreational use|Energy production
+DEA10710,,,0,,,0.0,0.0,
+DEA10720,Jubach Talsperre,Jubach,1,1906.0,1906.0,0.11,1.05,Water supply
+DEA10730,Glör Talsperre|Jubach Talsperre,Glör (Volme)|Jubach,2,1904.0,1906.0,0.33,3.06,Water supply|Recreational use|Flood control
+DEA10750,Ennepe-Talsperre|Heilenbecke Talsperre,Ennepe|Heilenbecke,2,1896.0,1904.0,1.12,13.05,Water supply|Transport|Recreational use
+DEA10760,Ennepe-Talsperre|Glör Talsperre|Hasper Talsperre|Heilenbecke Talsperre|Jubach Talsperre,Hasper Bach|Jubach|Heilenbecke|Glör (Volme)|Ennepe,5,1896.0,1906.0,1.64,18.08,Water supply|Transport|Recreational use|Flood control
+DEA10780,,,0,,,0.0,0.0,
+DEA10790,,,0,,,0.0,0.0,
+DEA10800,,,0,,,0.0,0.0,
+DEA10850,,,0,,,0.0,0.0,
+DEA10860,,,0,,,0.0,0.0,
+DEA10880,,,0,,,0.0,0.0,
+DEA10890,,,0,,,0.0,0.0,
+DEA10900,,,0,,,0.0,0.0,
+DEA10910,,,0,,,0.0,0.0,
+DEA10920,Aabachtalsperre|Gollentaler Grund Hochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken,Afte bzw. Wiele|Aabookach (Afte)|Afte,3,1976.0,1996.0,2.7,23.03,Water supply|Flood control
+DEA10930,Aabachtalsperre|Gollentaler Grund Hochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken,Afte bzw. Wiele|Aabookach (Afte)|Afte,3,1976.0,1996.0,2.7,23.03,Water supply|Flood control
+DEA10940,Aabachtalsperre|Gollentaler Grund Hochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken,Afte bzw. Wiele|Aabookach (Afte)|Afte,3,1976.0,1996.0,2.7,23.03,Water supply|Flood control
+DEA10950,,,0,,,0.0,0.0,
+DEA10960,,,0,,,0.0,0.0,
+DEA10970,Borchen Hochwasserrückhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Husen-DalheimHochwasserruckhaltebecken|Sudheim Hochwasserrückhaltebecken,Altenau (Alme)|Ellerbach (Altenau)|Sauer (Altenau),4,1976.0,1984.0,2.08,13.08,Flood control
+DEA10980,Aabachtalsperre|Borchen Hochwasserrückhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Gollentaler Grund Hochwasserruckhaltebecken|Husen-DalheimHochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken|Sudheim Hochwasserrückhaltebecken,Afte bzw. Wiele|Aabookach (Afte)|Altenau (Alme)|Sauer (Altenau)|Afte|Ellerbach (Altenau),7,1976.0,1996.0,4.78,36.11,Water supply|Flood control
+DEA10990,,,0,,,0.0,0.0,
+DEA11010,Aabachtalsperre|Borchen Hochwasserrückhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Gollentaler Grund Hochwasserruckhaltebecken|Husen-DalheimHochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken|Krumme Grund Hochwasserruckhaltebecken|Sudheim Hochwasserrückhaltebecken,Afte bzw. Wiele|Aabookach (Afte)|Altenau (Alme)|Sauer (Altenau)|Afte|Krumme Grund|Ellerbach (Altenau),8,1974.0,1996.0,4.92,36.76,Water supply|Flood control
+DEA11030,Aabachtalsperre|Borchen Hochwasserrückhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Eringerfeld Hochwasserrückhaltebecken|Gollentaler Grund Hochwasserruckhaltebecken|Husen-DalheimHochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken|Krumme Grund Hochwasserruckhaltebecken|Sudheim Hochwasserrückhaltebecken,Sauer (Altenau)|Westerschledde|Ellerbach (Altenau)|Afte|Krumme Grund|Aabookach (Afte)|Altenau (Alme)|Afte bzw. Wiele,9,1974.0,1996.0,5.12,37.82,Flood control|Water supply
+DEA11040,Aabachtalsperre|Borchen Hochwasserrückhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Eringerfeld Hochwasserrückhaltebecken|Gollentaler Grund Hochwasserruckhaltebecken|Husen-DalheimHochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken|Krumme Grund Hochwasserruckhaltebecken|Pöppelsche Hochwasserrückhaltebecken|Sudheim Hochwasserrückhaltebecken,Afte bzw. Wiele|Aabookach (Afte)|Altenau (Alme)|Sauer (Altenau)|Afte|Pöppelsche|Westerschledde|Ellerbach (Altenau)|Krumme Grund,10,1974.0,1996.0,5.37,39.41,Water supply|Flood control
+DEA11050,,,0,,,0.0,0.0,
+DEA11060,,,0,,,0.0,0.0,
+DEA11090,Aabachtalsperre|Borchen Hochwasserrückhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Eringerfeld Hochwasserrückhaltebecken|Gollentaler Grund Hochwasserruckhaltebecken|Husen-DalheimHochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken|Krumme Grund Hochwasserruckhaltebecken|Pöppelsche Hochwasserrückhaltebecken|Sudheim Hochwasserrückhaltebecken,Afte bzw. Wiele|Aabookach (Afte)|Altenau (Alme)|Sauer (Altenau)|Afte|Pöppelsche|Westerschledde|Ellerbach (Altenau)|Krumme Grund,10,1974.0,1996.0,5.37,39.41,Water supply|Flood control
+DEA11100,,,0,,,0.0,0.0,
+DEA11110,Bruchbachtal-BüderichHochwasserruckhaltebecken|Höhbergtal Hochwasserruckhaltebecken,Schellenbach (Salzbach)|namenloser Bach im Gerlinger Grund,2,1984.0,1987.0,0.34,0.99,Flood control
+DEA11120,Bruchbachtal-BüderichHochwasserruckhaltebecken|Höhbergtal Hochwasserruckhaltebecken,Schellenbach (Salzbach)|namenloser Bach im Gerlinger Grund,2,1984.0,1987.0,0.34,0.99,Flood control
+DEA11130,Aabachtalsperre|Borchen Hochwasserrückhaltebecken|Bruchbachtal-BüderichHochwasserruckhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Eringerfeld Hochwasserrückhaltebecken|Gollentaler Grund Hochwasserruckhaltebecken|Höhbergtal Hochwasserruckhaltebecken|Husen-DalheimHochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken|Krumme Grund Hochwasserruckhaltebecken|Pöppelsche Hochwasserrückhaltebecken|Sudheim Hochwasserrückhaltebecken,Aabookach (Afte)|Afte bzw. Wiele|Altenau (Alme)|Sauer (Altenau)|Afte|Pöppelsche|Westerschledde|Ellerbach (Altenau)|namenloser Bach im Gerlinger Grund|Krumme Grund|Schellenbach (Salzbach),12,1974.0,1996.0,5.71,40.4,Water supply|Flood control
+DEA11140,,,0,,,0.0,0.0,
+DEA11160,,,0,,,0.0,0.0,
+DEA11180,Aabachtalsperre|Borchen Hochwasserrückhaltebecken|Bruchbachtal-BüderichHochwasserruckhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Eringerfeld Hochwasserrückhaltebecken|Gollentaler Grund Hochwasserruckhaltebecken|Haltern Talsperre|Höhbergtal Hochwasserruckhaltebecken|Hullern Talsperre|Husen-DalheimHochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken|Krumme Grund Hochwasserruckhaltebecken|Pöppelsche Hochwasserrückhaltebecken|Sudheim Hochwasserrückhaltebecken,Aabookach (Afte)|Afte bzw. Wiele|Altenau (Alme)|Sauer (Altenau)|Afte|Pöppelsche|Stever|Westerschledde|Ellerbach (Altenau)|namenloser Bach im Gerlinger Grund|Krumme Grund|Schellenbach (Salzbach),14,1930.0,1996.0,10.28,71.9,Water supply|Recreational use|Flood control
+DEA11200,Aabachtalsperre|Borchen Hochwasserrückhaltebecken|Bruchbachtal-BüderichHochwasserruckhaltebecken|Ebbinghausen Hochwasserruckhaltebecken|Eringerfeld Hochwasserrückhaltebecken|Gollentaler Grund Hochwasserruckhaltebecken|Haltern Talsperre|Höhbergtal Hochwasserruckhaltebecken|Hullern Talsperre|Husen-DalheimHochwasserruckhaltebecken|Keddinghausen Hochwasserrückhaltebecken|Krumme Grund Hochwasserruckhaltebecken|Pöppelsche Hochwasserrückhaltebecken|Sudheim Hochwasserrückhaltebecken,Aabookach (Afte)|Afte bzw. Wiele|Altenau (Alme)|Sauer (Altenau)|Afte|Pöppelsche|Stever|Westerschledde|Ellerbach (Altenau)|namenloser Bach im Gerlinger Grund|Krumme Grund|Schellenbach (Salzbach),14,1930.0,1996.0,10.28,71.9,Water supply|Recreational use|Flood control
+DEA11240,,,0,,,0.0,0.0,
+DEA11250,,,0,,,0.0,0.0,
+DEA11260,,,0,,,0.0,0.0,
+DEA11280,Olef Talsperre,Olef,1,1959.0,1959.0,1.05,19.3,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Transport|Energy production
+DEA11360,Wehebach Talsperre,Roter Wehebach Weißer Wehebach,1,1981.0,1981.0,1.7,25.06,Water supply|Transport|Industrial and agricultural water supply|Flood control
+DEA11390,,,0,,,0.0,0.0,
+DEA11400,,,0,,,0.0,0.0,
+DEA11410,,,0,,,0.0,0.0,
+DEA11420,,,0,,,0.0,0.0,
+DEA11430,,,0,,,0.0,0.0,
+DEA11440,,,0,,,0.0,0.0,
+DEA11460,Dreilägerbach Talsperre|EiserbachdammTalsperre|HeimbachStaustufe|Kalltalsperre|Obermaubach Staustufe|Olef Talsperre|Paulushofdamm Vorsperre|Perlenbach Talsperre|Rurtalsperre Schwammenauel|Urft Talsperre|Wehebach Talsperre,Obernau|Rur|Perlenbach (Rur)|Dreilägerbach|Urft|Olef|Roter Wehebach Weißer Wehebach|Kall|Eiserbach,11,1905.0,1981.0,16.24,333.2,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Transport|Energy production
+DEA11470,,,0,,,0.0,0.0,
+DEA11490,,,0,,,0.0,0.0,
+DEA11500,,,0,,,0.0,0.0,
+DEA11540,,,0,,,0.0,0.0,
+DEA11570,,,0,,,0.0,0.0,
+DEA11580,,,0,,,0.0,0.0,
+DEA11600,,,0,,,0.0,0.0,
+DEA11610,,,0,,,0.0,0.0,
+DEA11620,,,0,,,0.0,0.0,
+DEA11630,Steinhorst /EMS Hochwasserruckhaltebecken,Emse,1,1970.0,1970.0,0.15,2.3,Flood control
+DEA11650,,,0,,,0.0,0.0,
+DEA11670,,,0,,,0.0,0.0,
+DEA11680,,,0,,,0.0,0.0,
+DEA11690,,,0,,,0.0,0.0,
+DEA11700,Steinhorst /EMS Hochwasserruckhaltebecken,Emse,1,1970.0,1970.0,0.15,2.3,Flood control
+DEA11710,Steinhorst /EMS Hochwasserruckhaltebecken,Emse,1,1970.0,1970.0,0.15,2.3,Flood control
+DEA11720,,,0,,,0.0,0.0,
+DEA11740,,,0,,,0.0,0.0,
+DEA11750,,,0,,,0.0,0.0,
+DEA11760,,,0,,,0.0,0.0,
+DEA11770,,,0,,,0.0,0.0,
+DEA11790,,,0,,,0.0,0.0,
+DEA11800,,,0,,,0.0,0.0,
+DEA11810,,,0,,,0.0,0.0,
+DEA11820,Schmala Talsperre,Schmala,1,1989.0,1989.0,,0.11,Water supply|Transport
+DEA11830,Diemel Talsperre|Schmala Talsperre,Schmala|Diemel,2,1923.0,1989.0,,20.01,Energy production|Water supply|Transport|Flood control|Recreational use
+DEA11840,Ehringen HWR|Twiste Talsperre,Twiste (Diemel)|Erpe,2,1981.0,2008.0,1.59,10.43,Energy production|Transport|Recreational use|Flood control
+DEA11850,,,0,,,0.0,0.0,
+DEA11860,,,0,,,0.0,0.0,
+DEA11870,,,0,,,0.0,0.0,
+DEA11880,,,0,,,0.0,0.0,
+DEA11890,,,0,,,0.0,0.0,
+DEA11900,,,0,,,0.0,0.0,
+DEA11910,Schiedersee,Emmer,1,1983.0,1983.0,,5.0,Recreational use|Flood control
+DEA11920,,,0,,,0.0,0.0,
+DEA11940,,,0,,,0.0,0.0,
+DEA11950,,,0,,,0.0,0.0,
+DEA11960,,,0,,,0.0,0.0,
+DEA11970,,,0,,,0.0,0.0,
+DEA11980,,,0,,,0.0,0.0,
+DEA11990,,,0,,,0.0,0.0,
+DEA12000,,,0,,,0.0,0.0,
+DEA12010,,,0,,,0.0,0.0,
+DEA12030,,,0,,,0.0,0.0,
+DEA12040,,,0,,,0.0,0.0,
+DEA12080,,,0,,,0.0,0.0,
+DEA12090,,,0,,,0.0,0.0,
+DEA12100,,,0,,,0.0,0.0,
+DEA12110,,,0,,,0.0,0.0,
+DEA12120,,,0,,,0.0,0.0,
+DEA12130,,,0,,,0.0,0.0,
+DEA12140,,,0,,,0.0,0.0,
+DEA12150,,,0,,,0.0,0.0,
+DEA12160,,,0,,,0.0,0.0,
+DEA12170,,,0,,,0.0,0.0,
+DEA12180,,,0,,,0.0,0.0,
+DEA12190,Weilerbach Talsperre,Weilerbach (Mühlenbach),1,1975.0,1975.0,0.12,1.48,Recreational use
+DEA12200,,,0,,,0.0,0.0,
+DEA12220,,,0,,,0.0,0.0,
+DEA12230,Henne Talsperre,Henne,1,1955.0,1955.0,2.13,38.4,Flood control|Energy production|Transport|Recreational use
+DEA12240,Esmecke-Stausee|Henne Talsperre|Hillestausee|Sorpesee Talsperre,Sorpe (Röhr)|Hillebach|Henne|Esmeckebach,4,1935.0,1979.0,5.54,108.82,Water supply|Flood control|Recreational use|Transport|Energy production
+DEA12270,,,0,,,0.0,0.0,
+DEA12280,,,0,,,0.0,0.0,
+DEA12290,,,0,,,0.0,0.0,
+DEA12300,,,0,,,0.0,0.0,
+DEA12310,,,0,,,0.0,0.0,
+DEA12320,Steinhorst /EMS Hochwasserruckhaltebecken,Emse,1,1970.0,1970.0,0.15,2.3,Flood control
+DEA12330,,,0,,,0.0,0.0,
+DEA12340,,,0,,,0.0,0.0,
+DEA12350,,,0,,,0.0,0.0,
+DEA12360,,,0,,,0.0,0.0,
+DEA12370,,,0,,,0.0,0.0,
+DEA12380,Steinhorst /EMS Hochwasserruckhaltebecken,Emse,1,1970.0,1970.0,0.15,2.3,Flood control
+DEA12390,,,0,,,0.0,0.0,
+DEA12400,,,0,,,0.0,0.0,
+DEA12410,,,0,,,0.0,0.0,
+DEA12420,,,0,,,0.0,0.0,
+DEA12430,,,0,,,0.0,0.0,
+DEA12440,,,0,,,0.0,0.0,
+DEA12450,,,0,,,0.0,0.0,
+DEA12460,,,0,,,0.0,0.0,
+DEA12470,,,0,,,0.0,0.0,
+DEA12490,,,0,,,0.0,0.0,
+DEA12500,,,0,,,0.0,0.0,
+DEA12530,,,0,,,0.0,0.0,
+DEA12540,,,0,,,0.0,0.0,
+DEA12560,,,0,,,0.0,0.0,
+DEA12570,,,0,,,0.0,0.0,
+DEA12580,,,0,,,0.0,0.0,
+DEA12590,,,0,,,0.0,0.0,
+DEA12600,,,0,,,0.0,0.0,
+DEA12620,,,0,,,0.0,0.0,
+DEA12630,,,0,,,0.0,0.0,
+DEA12640,,,0,,,0.0,0.0,
+DEA12650,,,0,,,0.0,0.0,
+DEA12690,,,0,,,0.0,0.0,
+DEA12700,,,0,,,0.0,0.0,
+DEA12750,,,0,,,0.0,0.0,
+DEA12760,,,0,,,0.0,0.0,
+DEA12780,,,0,,,0.0,0.0,
+DEA12800,,,0,,,0.0,0.0,
+DEA12810,,,0,,,0.0,0.0,
+DEA12820,,,0,,,0.0,0.0,
+DEA12840,,,0,,,0.0,0.0,
+DEA12850,,,0,,,0.0,0.0,
+DEA12860,,,0,,,0.0,0.0,
+DEA12870,,,0,,,0.0,0.0,
+DEA12880,,,0,,,0.0,0.0,
+DEA12890,,,0,,,0.0,0.0,
+DEA12900,,,0,,,0.0,0.0,
+DEA12910,,,0,,,0.0,0.0,
+DEA12930,,,0,,,0.0,0.0,
+DEA12940,,,0,,,0.0,0.0,
+DEA12950,,,0,,,0.0,0.0,
+DEA12970,,,0,,,0.0,0.0,
+DEA13010,,,0,,,0.0,0.0,
+DEA13030,,,0,,,0.0,0.0,
+DEA13040,,,0,,,0.0,0.0,
+DEA13050,,,0,,,0.0,0.0,
+DEA13060,,,0,,,0.0,0.0,
+DEA13070,,,0,,,0.0,0.0,
+DEA13080,,,0,,,0.0,0.0,
+DEA13090,Aggertalsperre|Genkel Talsperre|Wiehl Talsperre,Genkel|Wiehl|Agger,3,1928.0,1973.0,4.34,57.1,Flood control|Energy production|Water supply|Recreational use
+DEA13100,Aggertalsperre|Genkel Talsperre|Wiehl Talsperre,Genkel|Wiehl|Agger,3,1928.0,1973.0,4.34,57.1,Flood control|Energy production|Water supply|Recreational use
+DEA13110,Wiehl Talsperre,Wiehl,1,1973.0,1973.0,2.2,31.85,Water supply
+DEA13120,Wiehl Talsperre,Wiehl,1,1973.0,1973.0,2.2,31.85,Water supply
+DEA13130,Aggertalsperre|Genkel Talsperre,Genkel|Agger,2,1928.0,1953.0,2.14,25.25,Flood control|Energy production|Water supply|Recreational use
+DEA13140,,,0,,,0.0,0.0,
+DEA13150,,,0,,,0.0,0.0,
+DEA13170,,,0,,,0.0,0.0,
+DEA13190,,,0,,,0.0,0.0,
+DEA13200,AhausenStausee|Bigge Talsperre|Lister Talsperre,Bigge|Lister,3,1912.0,1965.0,10.71,194.14,Flood control|Energy production|Water supply|Recreational use
+DEA13210,,,0,,,0.0,0.0,
+DEA13220,Bigge Talsperre|Lister Talsperre,Bigge|Lister,2,1912.0,1965.0,10.38,193.3,Flood control|Energy production|Water supply|Recreational use
+DEA13230,,,0,,,0.0,0.0,
+DEA13240,,,0,,,0.0,0.0,
+DEA13250,,,0,,,0.0,0.0,
+DEA13260,AhausenStausee|Baldeneysee|Bigge Talsperre|Ennepe-Talsperre|Esmecke-Stausee|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Glör Talsperre|Harkortsee Staustufe|Hasper Talsperre|Heilenbecke Talsperre|HengsteyseeStaustufe|Henne Talsperre|Oberbecken Herdecke Pumpspeicherbecken|Hillestausee|Jubach Talsperre|Kemnader See Staustufe|Lister Talsperre|Möhne Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Seiler see|Sorpesee Talsperre|Verse Talsperre,Heilenbecke|Glingebach|Oester|Bigge|Sorpe (Röhr)|Hasper Bach|Ruhr|Ennepe|Esmeckebach|Lister|Jubach|Henne|Möhne|Glör (Volme)|Verse|Kirnitzsch|Hillebach|Wermingser Bach|Fuelbecke,25,1817.0,1979.0,,513.55,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DEA13270,Esmecke-Stausee|Henne Talsperre|Hillestausee|Möhne Talsperre|Sorpesee Talsperre,Möhne|Henne|Sorpe (Röhr)|Hillebach|Esmeckebach,5,1913.0,1979.0,15.9,242.68,Water supply|Flood control|Recreational use|Transport|Energy production
+DEA13280,Fürwigge Talsperre,Verse,1,1904.0,1904.0,0.18,1.67,Flood control|Water supply
+DEA13290,Möhne Talsperre,Möhne,1,1913.0,1913.0,10.37,133.85,Flood control|Energy production|Transport|Recreational use
+DEA13300,AhausenStausee|Bigge Talsperre|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Lister Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Verse Talsperre,Verse|Glingebach|Lister|Oester|Bigge|Fuelbecke,9,1897.0,1969.0,,234.73,Flood control|Energy production|Water supply|Recreational use
+DEA13310,AhausenStausee|Bigge Talsperre|Ennepe-Talsperre|Esmecke-Stausee|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Glör Talsperre|Harkortsee Staustufe|Hasper Talsperre|Heilenbecke Talsperre|HengsteyseeStaustufe|Henne Talsperre|Oberbecken Herdecke Pumpspeicherbecken|Hillestausee|Jubach Talsperre|Kemnader See Staustufe|Lister Talsperre|Möhne Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Seiler see|Sorpesee Talsperre|Verse Talsperre,Heilenbecke|Glingebach|Oester|Bigge|Sorpe (Röhr)|Hasper Bach|Ruhr|Ennepe|Esmeckebach|Lister|Jubach|Henne|Möhne|Glör (Volme)|Verse|Kirnitzsch|Hillebach|Wermingser Bach|Fuelbecke,24,1817.0,1979.0,,505.26,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DEA13320,,,0,,,0.0,0.0,
+DEA13330,AhausenStausee|Bigge Talsperre|Ennepe-Talsperre|Esmecke-Stausee|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Glör Talsperre|Hasper Talsperre|Heilenbecke Talsperre|HengsteyseeStaustufe|Henne Talsperre|Oberbecken Herdecke Pumpspeicherbecken|Hillestausee|Jubach Talsperre|Lister Talsperre|Möhne Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Seiler see|Sorpesee Talsperre|Verse Talsperre,Heilenbecke|Glingebach|Oester|Bigge|Sorpe (Röhr)|Hasper Bach|Ruhr|Ennepe|Esmeckebach|Lister|Jubach|Henne|Möhne|Glör (Volme)|Verse|Kirnitzsch|Hillebach|Wermingser Bach|Fuelbecke,22,1817.0,1979.0,,499.16,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DEA13340,,,0,,,0.0,0.0,
+DEA13350,,,0,,,0.0,0.0,
+DEA13360,Sorpesee Talsperre,Sorpe (Röhr),1,1935.0,1935.0,3.3,70.0,Flood control|Energy production|Water supply|Recreational use
+DEA13380,,,0,,,0.0,0.0,
+DEA13390,Henne Talsperre,Henne,1,1955.0,1955.0,2.13,38.4,Flood control|Energy production|Transport|Recreational use
+DEA13400,,,0,,,0.0,0.0,
+DEA13410,AhausenStausee|Baldeneysee|Bigge Talsperre|Ennepe-Talsperre|Esmecke-Stausee|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Glör Talsperre|Harkortsee Staustufe|Hasper Talsperre|Heilenbecke Talsperre|HengsteyseeStaustufe|Henne Talsperre|Oberbecken Herdecke Pumpspeicherbecken|Hillestausee|Jubach Talsperre|Kemnader See Staustufe|Kettwiger See|Lister Talsperre|Möhne Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Seiler see|Sorpesee Talsperre|Verse Talsperre,Heilenbecke|Glingebach|Oester|Bigge|Sorpe (Röhr)|Hasper Bach|Ruhr|Ennepe|Esmeckebach|Lister|Jubach|Henne|Möhne|Glör (Volme)|Verse|Kirnitzsch|Hillebach|Wermingser Bach|Fuelbecke,26,1817.0,1979.0,,514.98,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DEA13420,Fürwigge Talsperre,Verse,1,1904.0,1904.0,0.18,1.67,Flood control|Water supply
+DEA13430,,,0,,,0.0,0.0,
+DEA13440,,,0,,,0.0,0.0,
+DEA13450,,,0,,,0.0,0.0,
+DEA13470,,,0,,,0.0,0.0,
+DEA13480,,,0,,,0.0,0.0,
+DEA13500,,,0,,,0.0,0.0,
+DEA13510,AhausenStausee|Bigge Talsperre|Ennepe-Talsperre|Esmecke-Stausee|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Glör Talsperre|Harkortsee Staustufe|Hasper Talsperre|Heilenbecke Talsperre|HengsteyseeStaustufe|Henne Talsperre|Oberbecken Herdecke Pumpspeicherbecken|Hillestausee|Jubach Talsperre|Kemnader See Staustufe|Lister Talsperre|Möhne Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Seiler see|Sorpesee Talsperre|Verse Talsperre,Heilenbecke|Glingebach|Oester|Bigge|Sorpe (Röhr)|Hasper Bach|Ruhr|Ennepe|Esmeckebach|Lister|Jubach|Henne|Möhne|Glör (Volme)|Verse|Kirnitzsch|Hillebach|Wermingser Bach|Fuelbecke,24,1817.0,1979.0,,505.26,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DEA13520,AhausenStausee|Bigge Talsperre|Ennepe-Talsperre|Esmecke-Stausee|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Glör Talsperre|Harkortsee Staustufe|Hasper Talsperre|Heilenbecke Talsperre|HengsteyseeStaustufe|Henne Talsperre|Oberbecken Herdecke Pumpspeicherbecken|Hillestausee|Jubach Talsperre|Kemnader See Staustufe|Lister Talsperre|Möhne Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Seiler see|Sorpesee Talsperre|Verse Talsperre,Heilenbecke|Glingebach|Oester|Bigge|Sorpe (Röhr)|Hasper Bach|Ruhr|Ennepe|Esmeckebach|Lister|Jubach|Henne|Möhne|Glör (Volme)|Verse|Kirnitzsch|Hillebach|Wermingser Bach|Fuelbecke,24,1817.0,1979.0,,505.26,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DEA13530,Fürwigge Talsperre|Verse Talsperre,Verse,2,1904.0,1951.0,2.01,34.47,Flood control|Water supply
+DEA13550,,,0,,,0.0,0.0,
+DEA13560,Ennepe-Talsperre,Ennepe,1,1904.0,1904.0,1.03,12.6,Water supply
+DEA13570,,,0,,,0.0,0.0,
+DEA13580,,,0,,,0.0,0.0,
+DEA13590,AhausenStausee|Bigge Talsperre|Ennepe-Talsperre|Esmecke-Stausee|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Glör Talsperre|Harkortsee Staustufe|Hasper Talsperre|Heilenbecke Talsperre|HengsteyseeStaustufe|Henne Talsperre|Oberbecken Herdecke Pumpspeicherbecken|Hillestausee|Jubach Talsperre|Lister Talsperre|Möhne Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Seiler see|Sorpesee Talsperre|Verse Talsperre,Heilenbecke|Glingebach|Oester|Bigge|Sorpe (Röhr)|Hasper Bach|Ruhr|Ennepe|Esmeckebach|Lister|Jubach|Henne|Möhne|Glör (Volme)|Verse|Kirnitzsch|Hillebach|Wermingser Bach|Fuelbecke,23,1817.0,1979.0,,502.26,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DEA13600,AhausenStausee|Bigge Talsperre|Ennepe-Talsperre|Esmecke-Stausee|Fuelbecke Talsperre|Fürwigge Talsperre|Glingebach Talsperre|Glör Talsperre|Harkortsee Staustufe|Hasper Talsperre|Heilenbecke Talsperre|HengsteyseeStaustufe|Henne Talsperre|Oberbecken Herdecke Pumpspeicherbecken|Hillestausee|Jubach Talsperre|Lister Talsperre|Möhne Talsperre|Oester Talsperre|Rönkhausen Oberbecken Pumpspeicherkraftwerk|Seiler see|Sorpesee Talsperre|Verse Talsperre,Heilenbecke|Glingebach|Oester|Bigge|Sorpe (Röhr)|Hasper Bach|Ruhr|Ennepe|Esmeckebach|Lister|Jubach|Henne|Möhne|Glör (Volme)|Verse|Kirnitzsch|Hillebach|Wermingser Bach|Fuelbecke,23,1817.0,1979.0,,502.26,Water supply|Flood control|Industrial and agricultural water supply|Recreational use|Transport|Energy production
+DEA13630,Eicherscheid Hochwasserrückhaltebecken,Erft,1,1975.0,1975.0,0.16,1.01,Flood control
+DEA13640,Madbach Talsperre|Steinbach Talsperre (NW),Madbach|Steinbach (Swist),2,1937.0,1940.0,,1.16,Industrial and agricultural water supply|Recreational use
+DEA13650,,,0,,,0.0,0.0,
+DEA13670,Eicherscheid Hochwasserrückhaltebecken|Erftstadt-Niederberg Hochwasserrückhaltebecken|Madbach Talsperre|Steinbach Talsperre (NW),Erft|Madbach|Steinbach (Swist)|Rotbach (Erft),4,1937.0,2006.0,,3.33,Flood control|Industrial and agricultural water supply|Recreational use
+DEA13680,Eicherscheid Hochwasserrückhaltebecken,Erft,1,1975.0,1975.0,0.16,1.01,Flood control
+DEA13690,Eicherscheid Hochwasserrückhaltebecken,Erft,1,1975.0,1975.0,0.16,1.01,Flood control
+DEA13710,Eicherscheid Hochwasserrückhaltebecken|Erftstadt-Niederberg Hochwasserrückhaltebecken|Madbach Talsperre|Steinbach Talsperre (NW),Erft|Madbach|Steinbach (Swist)|Rotbach (Erft),4,1937.0,2006.0,,3.33,Flood control|Industrial and agricultural water supply|Recreational use
+DEA13720,,,0,,,0.0,0.0,
+DEA13730,,,0,,,0.0,0.0,
+DEB10000,,,0,,,0.0,0.0,
+DEB10010,,,0,,,0.0,0.0,
+DEB10020,,,0,,,0.0,0.0,
+DEB10030,,,0,,,0.0,0.0,
+DEB10040,,,0,,,0.0,0.0,
+DEB10060,,,0,,,0.0,0.0,
+DEB10070,,,0,,,0.0,0.0,
+DEB10080,,,0,,,0.0,0.0,
+DEB10090,,,0,,,0.0,0.0,
+DEB10100,,,0,,,0.0,0.0,
+DEB10110,,,0,,,0.0,0.0,
+DEB10120,,,0,,,0.0,0.0,
+DEB10130,,,0,,,0.0,0.0,
+DEB10140,,,0,,,0.0,0.0,
+DEB10160,,,0,,,0.0,0.0,
+DEB10170,,,0,,,0.0,0.0,
+DEB10190,Bostalsee Talsperre,Bos (Nahe),1,1975.0,1975.0,1.2,8.0,Recreational use
+DEB10200,Bostalsee Talsperre|Steinbach Talsperre (RP),Steinbach (Idar)|Bos (Nahe),2,1966.0,1975.0,1.53,12.83,Water supply|Recreational use|Energy production
+DEB10210,Bostalsee Talsperre|Steinbach Talsperre (RP),Steinbach (Idar)|Bos (Nahe),2,1966.0,1975.0,1.53,12.83,Water supply|Recreational use|Energy production
+DEB10220,Bostalsee Talsperre|Steinbach Talsperre (RP),Steinbach (Idar)|Bos (Nahe),2,1966.0,1975.0,1.53,12.83,Water supply|Recreational use|Energy production
+DEB10230,,,0,,,0.0,0.0,
+DEB10240,,,0,,,0.0,0.0,
+DEB10250,,,0,,,0.0,0.0,
+DEB10260,Steinbach Talsperre (RP),Steinbach (Idar),1,1966.0,1966.0,0.33,4.83,Water supply|Energy production
+DEB10270,,,0,,,0.0,0.0,
+DEB10280,,,0,,,0.0,0.0,
+DEB10290,,,0,,,0.0,0.0,
+DEB10300,,,0,,,0.0,0.0,
+DEB10310,,,0,,,0.0,0.0,
+DEB10320,,,0,,,0.0,0.0,
+DEB10330,,,0,,,0.0,0.0,
+DEB10340,,,0,,,0.0,0.0,
+DEB10350,,,0,,,0.0,0.0,
+DEB10360,,,0,,,0.0,0.0,
+DEB10370,,,0,,,0.0,0.0,
+DEB10380,,,0,,,0.0,0.0,
+DEB10390,,,0,,,0.0,0.0,
+DEB10400,,,0,,,0.0,0.0,
+DEB10410,,,0,,,0.0,0.0,
+DEB10420,Weilerbach Talsperre,Weilerbach (Mühlenbach),1,1975.0,1975.0,0.12,1.48,Recreational use
+DEB10430,,,0,,,0.0,0.0,
+DEB10450,,,0,,,0.0,0.0,
+DEB10460,,,0,,,0.0,0.0,
+DEB10470,,,0,,,0.0,0.0,
+DEB10480,,,0,,,0.0,0.0,
+DEB10490,,,0,,,0.0,0.0,
+DEB10500,,,0,,,0.0,0.0,
+DEB10510,,,0,,,0.0,0.0,
+DEB10520,,,0,,,0.0,0.0,
+DEB10530,,,0,,,0.0,0.0,
+DEB10540,,,0,,,0.0,0.0,
+DEB10550,,,0,,,0.0,0.0,
+DEB10560,,,0,,,0.0,0.0,
+DEB10570,,,0,,,0.0,0.0,
+DEB10580,,,0,,,0.0,0.0,
+DEB10590,,,0,,,0.0,0.0,
+DEB10600,,,0,,,0.0,0.0,
+DEB10610,Breitenbachtalsperre|Obernau Talsperre,Breitenbach (Ferndorfbach)|Tränkbach / Eisenbach,2,1956.0,1976.0,0.65,8.03,Water supply|Recreational use|Flood control
+DEB10620,,,0,,,0.0,0.0,
+DEB10630,,,0,,,0.0,0.0,
+DEB10640,,,0,,,0.0,0.0,
+DEB10650,,,0,,,0.0,0.0,
+DEB10660,,,0,,,0.0,0.0,
+DEB10670,,,0,,,0.0,0.0,
+DEB10680,,,0,,,0.0,0.0,
+DEB10690,,,0,,,0.0,0.0,
+DEB10700,,,0,,,0.0,0.0,
+DEB10710,,,0,,,0.0,0.0,
+DEB10720,Bostalsee Talsperre|Steinbach Talsperre (RP),Steinbach (Idar)|Bos (Nahe),2,1966.0,1975.0,1.53,12.83,Water supply|Recreational use|Energy production
+DEB10730,,,0,,,0.0,0.0,
+DEB10740,,,0,,,0.0,0.0,
+DEB10750,,,0,,,0.0,0.0,
+DEB10770,,,0,,,0.0,0.0,
+DEB10790,,,0,,,0.0,0.0,
+DEB10800,,,0,,,0.0,0.0,
+DEB10810,,,0,,,0.0,0.0,
+DEB10820,,,0,,,0.0,0.0,
+DEB10830,,,0,,,0.0,0.0,
+DEB10840,,,0,,,0.0,0.0,
+DEB10850,,,0,,,0.0,0.0,
+DEB10870,,,0,,,0.0,0.0,
+DEB10900,,,0,,,0.0,0.0,
+DEB10910,,,0,,,0.0,0.0,
+DEB10920,BitburgStausee,Prüm,1,1972.0,1972.0,0.39,1.95,Flood control
+DEB10930,,,0,,,0.0,0.0,
+DEB10940,BitburgStausee,Prüm,1,1972.0,1972.0,0.39,1.95,Flood control
+DEB10950,,,0,,,0.0,0.0,
+DEB10960,,,0,,,0.0,0.0,
+DEB10970,,,0,,,0.0,0.0,
+DEB10980,,,0,,,0.0,0.0,
+DEB10990,,,0,,,0.0,0.0,
+DEB11000,,,0,,,0.0,0.0,
+DEB11010,,,0,,,0.0,0.0,
+DEB11020,Riveris Talsperre,Riveris,1,1958.0,1958.0,0.27,4.58,Water supply
+DEB11030,,,0,,,0.0,0.0,
+DEB11040,,,0,,,0.0,0.0,
+DEB11050,Kronenburger See Talsperre,Kyll,1,1975.0,1975.0,0.27,3.42,Flood control|Recreational use
+DEB11060,Kronenburger See Talsperre,Kyll,1,1975.0,1975.0,0.27,3.42,Flood control|Recreational use
+DEB11070,Kronenburger See Talsperre,Kyll,1,1975.0,1975.0,0.27,3.42,Flood control|Recreational use
+DEB11080,Kronenburger See Talsperre,Kyll,1,1975.0,1975.0,0.27,3.42,Flood control|Recreational use
+DEB11090,,,0,,,0.0,0.0,
+DEB11100,,,0,,,0.0,0.0,
+DEB11110,,,0,,,0.0,0.0,
+DEB11120,,,0,,,0.0,0.0,
+DEB11130,,,0,,,0.0,0.0,
+DEB11140,,,0,,,0.0,0.0,
+DEB11150,,,0,,,0.0,0.0,
+DEB11160,,,0,,,0.0,0.0,
+DEB11170,,,0,,,0.0,0.0,
+DEB11180,,,0,,,0.0,0.0,
+DEB11190,,,0,,,0.0,0.0,
+DEB11200,,,0,,,0.0,0.0,
+DEB11210,,,0,,,0.0,0.0,
+DEB11220,,,0,,,0.0,0.0,
+DEB11250,,,0,,,0.0,0.0,
+DEB11260,,,0,,,0.0,0.0,
+DEB11270,,,0,,,0.0,0.0,
+DEB11280,,,0,,,0.0,0.0,
+DEB11300,,,0,,,0.0,0.0,
+DEB11320,,,0,,,0.0,0.0,
+DEB11330,,,0,,,0.0,0.0,
+DEB11340,,,0,,,0.0,0.0,
+DEB11350,,,0,,,0.0,0.0,
+DEB11360,,,0,,,0.0,0.0,
+DEB11370,Weilerbach Talsperre,Weilerbach (Mühlenbach),1,1975.0,1975.0,0.12,1.48,Recreational use
+DEC10000,,,0,,,0.0,0.0,
+DEC10080,,,0,,,0.0,0.0,
+DEC10100,,,0,,,0.0,0.0,
+DEC10110,,,0,,,0.0,0.0,
+DEC10120,,,0,,,0.0,0.0,
+DEC10130,Losheimer StauseeTalsperre|Primstalsperre,Losheimer Bach|Prims,2,1974.0,1981.0,1.27,21.4,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DEC10140,,,0,,,0.0,0.0,
+DEC10150,,,0,,,0.0,0.0,
+DEC10160,,,0,,,0.0,0.0,
+DEC10170,,,0,,,0.0,0.0,
+DEC10180,Primstalsperre,Prims,1,1981.0,1981.0,0.96,19.85,Water supply|Industrial and agricultural water supply|Flood control|Transport|Energy production
+DEC10200,Losheimer StauseeTalsperre|Primstalsperre,Losheimer Bach|Prims,2,1974.0,1981.0,1.27,21.4,Industrial and agricultural water supply|Energy production|Water supply|Transport|Flood control|Recreational use
+DEC10210,,,0,,,0.0,0.0,
+DEC10230,,,0,,,0.0,0.0,
+DEC10240,,,0,,,0.0,0.0,
+DEC10260,,,0,,,0.0,0.0,
+DEC10270,,,0,,,0.0,0.0,
+DEC10280,Losheimer StauseeTalsperre,Losheimer Bach,1,1974.0,1974.0,0.31,1.55,Recreational use
+DEC10290,,,0,,,0.0,0.0,
+DEC10300,,,0,,,0.0,0.0,
+DEC10310,,,0,,,0.0,0.0,
+DEC10320,,,0,,,0.0,0.0,
+DEC10330,,,0,,,0.0,0.0,
+DEC10340,,,0,,,0.0,0.0,
+DEC10350,,,0,,,0.0,0.0,
+DEC10360,,,0,,,0.0,0.0,
+DEC10370,,,0,,,0.0,0.0,
+DEC10380,,,0,,,0.0,0.0,
+DEC10390,,,0,,,0.0,0.0,
+DEC10400,Bostalsee Talsperre,Bos (Nahe),1,1975.0,1975.0,1.2,8.0,Recreational use
+DEC10410,,,0,,,0.0,0.0,
+DEC10420,,,0,,,0.0,0.0,
+DEC10430,,,0,,,0.0,0.0,
+DEC10440,Losheimer StauseeTalsperre,Losheimer Bach,1,1974.0,1974.0,0.31,1.55,Recreational use
+DEC10450,,,0,,,0.0,0.0,
+DEC10460,Primstalsperre,Prims,1,1981.0,1981.0,0.96,19.85,Water supply|Industrial and agricultural water supply|Flood control|Transport|Energy production
+DED10020,Müncherteich,Binnengraben,1,,,0.12,0.12,
+DED10050,EinsiedelTalsperre|Zwönitz,Niederer Halsbach|Stadtguttalbach,2,1894.0,1984.0,0.07,0.36,Water supply|Nature protection
+DED10070,Cranzahl Talsperre,Lampertsbach. Moritzbach,1,1952.0,1952.0,0.28,3.1,Water supply
+DED10110,CarlsfeldTalsperre|Cranzahl Talsperre|Dittmannsdorfer Teich Talsperre|Dörnthaler Teich Talsperre|EibenstockTalsperre|EinsiedelTalsperre|EubaTalsperre|Forchheim Vorsperre|Königsfeld Talsperre|KriebsteinTalsperre|Lichtenberg Talsperre|Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre|Muldenberg Talsperre|Neunzehnhain I Talsperre|Neunzehnhain II Talsperre|Mittlerer Großhartmannsdorfer Teich|ObererGroßhartmannsdorfer Teich|UntererGroßhartmannsdorfer Teich Talsperre|Stausee Oberwald|Vorbecken-Rähmerbach Vorsperre|Rauschenbach Talsperre|Saidenbach Talsperre|Schönheiderhammer Vorsperre|Sosa Talsperre|Stollberg Talsperre|Beuthenteich|Dammühlenteich Frauwalde|Doktorteich|Drei Teiche|Filzteich Schneeberg|Greifenbachstauweiher Geyer|Häuschenteich|Zeisigteich|Kirchenteich|Heiliger Teich|Langer Rodaer See|Mühlteich Bertelsdorf|Oberer Pochwerksteich|Erzengler Teich|Konstantinteich|Obersaidaer Teich|Altendorf|Vogtlandsee|Zinsbachstauweiher (Großer Hirschteich)|Stausee Schönheide|Vorbecken Weißbach|Rohrbach|Geidenbach|Klingerbach|Amselbach|Wolfersgrün|Stausee Glauchau|St. Egidien|Zwönitz|Oberrabenstein|Schwarzbach|Möseln|Dittersbach|Dittersbach I|Burkersdorf|Unterer Pochwerksteic|Amselgrundbach / Döbeln|Warmbad|Rossau|Dürrweitzschen|Schönbach|Kössern|Haselbach III|Saidenbach III|Saidenbach I|Roitzsch (Klein- speicher Rietzschke)|Voigtshain,Geidenbach|Flöha|Große Mittweida|Weißbach|Waldbach|Zinsbach|Zschorlaubach|Forellenbach|Wilzsch|Talsperrenbach|Saidenbach|Landhainbach|Amselgrundbach|Kuhschnappelbach|ohne natürlichen Zufluss|Wiltzschbach|Lampertsbach. Moritzbach|Oberer Querenbach|Niederer Halsbach|Mühlbach|Haselbach|Roter Fluß|Zschopau|Kuhbach / Striegis|Stadtguttalbach|Weißbach (Erlsbach)|Lautenbach (Flöha)|Rote Mulde. Weiße Mulde|Pfinzentlastungskanal|Münzbach|Leitenbach|Schwarzbach|Amselbach|Lossabach|Rohrbach|Zwickauer Mulde|Rähmerbach|Thümmlitzbach|Bielabach|Hilmersdorfer Bach / Drei-Rosen-Bach|Mülsenbach|Fritzschenbach|Unterer Querenbach|Crinitzer Wasser|Dittersbacher Dorfbach|Finkelbächel|Erlbach (Langenberger Bach)|Großhartmannsdorfer Bach|Haselbach (Saidenbach)|Modau|Silberbach|Gimmlitz|Kleine Bockau|Rietschke|Beuthenbach|Greifenbach / Rotes Wasser|Klingerbach,73,,,,,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DED10170,Lichtenberg Talsperre|Mittlerer Großhartmannsdorfer Teich|ObererGroßhartmannsdorfer Teich|UntererGroßhartmannsdorfer Teich Talsperre|Dittersbach|Dittersbach I|Burkersdorf,Dittersbacher Dorfbach|Pfinzentlastungskanal|Landhainbach|Gimmlitz|Kuhbach / Striegis,7,1570.0,1975.0,,,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Recreational use|Energy production
+DED10220,,,0,,,0.0,0.0,
+DED10240,Quitzdorf Talsperre|Reichendorf,Diehsaer Wasser|Schwarzer Schöps,2,1970.0,1972.0,8.15,22.43,Industrial and agricultural water supply|Recreational use|Flood control
+DED10260,Zwönitz,Niederer Halsbach,1,1984.0,1984.0,0.03,0.06,Nature protection
+DED10290,,,0,,,0.0,0.0,
+DED10300,Borna Talsperre|Koberbach Talsperre|Regis-Serbitz Hochwasserrückhaltebecken|Schömbach Talsperre|Windischleuba  Talsperre|Großer Teich Eschefeld|Hegeteich Ossa|Seebischteich Geithain / Eschefeld|Crimmitschau|Stausee Rötha|Witznitz|Tautenhain|Lobstädt|Vorspree Koberbach,Koberbach|Sahnbach|Bach vom Großen Teich Eschefeld|Kleine Pleiße|Bei- leitung der Mulde|Namenloser Graben|Grenzgraben|Binnengraben|Pleiße|Eula|Wyhra,14,,,,147.17,Industrial and agricultural water supply|Water supply|Transport|Fishing|Flood control|Recreational use
+DED10320,Oberer Pochwerksteich|Unterer Pochwerksteic,Kuhbach / Striegis|Großhartmannsdorfer Bach,2,1524.0,1570.0,,1.72,Nature protection|Industrial and agricultural water supply|Recreational use
+DED10340,EinsiedelTalsperre|Stollberg Talsperre|Beuthenteich|Heiliger Teich|Altendorf|Zwönitz|Oberrabenstein,Unterer Querenbach|Oberer Querenbach|Beuthenbach|Niederer Halsbach|Stadtguttalbach|Forellenbach|Modau,7,1894.0,1994.0,0.44,2.07,Water supply|Nature protection|Fishing|Flood control
+DED10350,CarlsfeldTalsperre|EibenstockTalsperre|EinsiedelTalsperre|Königsfeld Talsperre|Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre|Muldenberg Talsperre|Stausee Oberwald|Vorbecken-Rähmerbach Vorsperre|Schönheiderhammer Vorsperre|Sosa Talsperre|Stollberg Talsperre|Beuthenteich|Filzteich Schneeberg|Heiliger Teich|Altendorf|Vogtlandsee|Zinsbachstauweiher (Großer Hirschteich)|Stausee Schönheide|Vorbecken Weißbach|Rohrbach|Geidenbach|Klingerbach|Amselbach|Wolfersgrün|Stausee Glauchau|St. Egidien|Zwönitz|Oberrabenstein|Schwarzbach|Möseln,Geidenbach|Große Mittweida|Weißbach|Zinsbach|Zschorlaubach|Forellenbach|Wilzsch|Kuhschnappelbach|Niederer Halsbach|Oberer Querenbach|Roter Fluß|Stadtguttalbach|Weißbach (Erlsbach)|Rote Mulde. Weiße Mulde|Schwarzbach|Amselbach|Rohrbach|Zwickauer Mulde|Rähmerbach|Mülsenbach|Unterer Querenbach|Crinitzer Wasser|Erlbach (Langenberger Bach)|Modau|Silberbach|Kleine Bockau|Beuthenbach|Klingerbach,31,1485.0,1994.0,,112.44,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DED10400,Altenberg|Großer Galgenteich,Neugraben|Rote Weißeritz|Quer- graben|Quellgebiet Rote Weißeri,2,1553.0,1993.0,0.43,1.58,Water supply
+DED10430,Glashüttehochwasserruckhaltebecken|Lauenstein Hochwasserruckhaltbecken|Hüttenteich,Münzbach|Brießnitzbach|Müglitz,3,1560.0,2013.0,0.65,6.73,Flood control|Fishing|Industrial and agricultural water supply
+DED10480,Langenwolmsdorf|Lauterbach,Langenwolms- dorfer Bach|Letschwasser,2,,,0.03,0.04,Recreational use
+DED10490,Dröda Talsperre|Neuensalz Vorsperre|Pirk Talsperre|Pöhl Talsperre|Thossfell Vorsperre|Werda Talsperre|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen|Werda Vorspree,Berglaser Lohbach|Trieb|Weiße Elster|Geigenbach|Schafbach|Rabenbach|Feilebach,13,1909.0,1971.0,8.38,96.22,Water supply|Flood control|Industrial and agricultural water supply|Fishing|Recreational use|Energy production
+DED10510,Erzengler Teich|Konstantinteich,Münzbach|ohne natürlichen Zufluss,2,1567.0,1580.0,0.1,0.16,Industrial and agricultural water supply|Fishing|Flood control|Recreational use
+DED10520,Altenberg|Klingenberg Talsperre|LehnmühleTalsperre|MalterTalsperre|Großer Galgenteich|Zauckerode I|Zauckerode II|Seerenteich|Vorspree Klingenberg|Vorspree Malter|Niederhermsdorf|Am Pfaffengrund-  Freital,Quellgebiet Rote Weißeri|Rote Weißeritz|Trockental|Seerenbach|Neugraben|Wiederitz|Quänebach|Wilde Weißeritz|Oberhermsdorfer Bach|Quer- graben,12,1553.0,1993.0,3.96,49.1,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Energy production
+DED10530,,,0,,,0.0,0.0,
+DED10570,CarlsfeldTalsperre|Cranzahl Talsperre|Dittmannsdorfer Teich Talsperre|Dörnthaler Teich Talsperre|EibenstockTalsperre|EinsiedelTalsperre|EubaTalsperre|Forchheim Vorsperre|Königsfeld Talsperre|KriebsteinTalsperre|Lichtenberg Talsperre|Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre|Muldenberg Talsperre|Neunzehnhain I Talsperre|Neunzehnhain II Talsperre|Mittlerer Großhartmannsdorfer Teich|ObererGroßhartmannsdorfer Teich|UntererGroßhartmannsdorfer Teich Talsperre|Stausee Oberwald|Vorbecken-Rähmerbach Vorsperre|Rauschenbach Talsperre|Saidenbach Talsperre|Schönheiderhammer Vorsperre|Sosa Talsperre|Stollberg Talsperre|Beuthenteich|Filzteich Schneeberg|Greifenbachstauweiher Geyer|Heiliger Teich|Mühlteich Bertelsdorf|Oberer Pochwerksteich|Erzengler Teich|Konstantinteich|Obersaidaer Teich|Altendorf|Vogtlandsee|Zinsbachstauweiher (Großer Hirschteich)|Stausee Schönheide|Vorbecken Weißbach|Rohrbach|Geidenbach|Klingerbach|Amselbach|Wolfersgrün|Stausee Glauchau|St. Egidien|Zwönitz|Oberrabenstein|Schwarzbach|Möseln|Dittersbach|Dittersbach I|Burkersdorf|Unterer Pochwerksteic|Amselgrundbach / Döbeln|Warmbad|Rossau|Dürrweitzschen|Schönbach|Kössern|Haselbach III|Saidenbach III|Saidenbach I,Geidenbach|Flöha|Große Mittweida|Weißbach|Waldbach|Zinsbach|Zschorlaubach|Forellenbach|Wilzsch|Talsperrenbach|Saidenbach|Landhainbach|Amselgrundbach|Kuhschnappelbach|ohne natürlichen Zufluss|Lampertsbach. Moritzbach|Oberer Querenbach|Niederer Halsbach|Haselbach|Roter Fluß|Zschopau|Kuhbach / Striegis|Stadtguttalbach|Weißbach (Erlsbach)|Lautenbach (Flöha)|Rote Mulde. Weiße Mulde|Pfinzentlastungskanal|Münzbach|Leitenbach|Schwarzbach|Amselbach|Rohrbach|Thümmlitzbach|Zwickauer Mulde|Rähmerbach|Bielabach|Hilmersdorfer Bach / Drei-Rosen-Bach|Mülsenbach|Fritzschenbach|Unterer Querenbach|Crinitzer Wasser|Dittersbacher Dorfbach|Großhartmannsdorfer Bach|Erlbach (Langenberger Bach)|Haselbach (Saidenbach)|Modau|Silberbach|Gimmlitz|Kleine Bockau|Beuthenbach|Greifenbach / Rotes Wasser|Klingerbach,64,,,,,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DED10600,,,0,,,0.0,0.0,
+DED10620,Buschmühle|Wallroda,Niederauer Dorfbach|Steinbach,2,1750.0,1989.0,0.38,0.86,Fishing|Industrial and agricultural water supply|Recreational use|Energy production
+DED10640,,,0,,,0.0,0.0,
+DED10690,,,0,,,0.0,0.0,
+DED10700,EinsiedelTalsperre|Stollberg Talsperre|Beuthenteich|Heiliger Teich|Altendorf|Zwönitz|Oberrabenstein,Unterer Querenbach|Oberer Querenbach|Beuthenbach|Niederer Halsbach|Stadtguttalbach|Forellenbach|Modau,7,1894.0,1994.0,0.44,2.07,Water supply|Nature protection|Fishing|Flood control
+DED10760,Altenberg|MalterTalsperre|Großer Galgenteich|Vorspree Malter,Quellgebiet Rote Weißeri|Quer- graben|Rote Weißeritz|Neugraben,4,1553.0,1993.0,1.33,10.5,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Energy production
+DED10780,Klingenberg Talsperre|LehnmühleTalsperre|Seerenteich|Vorspree Klingenberg,Seerenbach|Wilde Weißeritz,4,1897.0,1954.0,2.55,38.36,Water supply|Flood control|Nature protection|Recreational use|Energy production
+DED10790,Mühlteich Bertelsdorf,Münzbach,1,1600.0,1600.0,,0.05,Industrial and agricultural water supply
+DED10800,,,0,,,0.0,0.0,
+DED10830,Stollberg Talsperre|Beuthenteich|Heiliger Teich,Unterer Querenbach|Oberer Querenbach|Beuthenbach,3,1933.0,1954.0,0.21,1.23,Water supply
+DED10860,,,0,,,0.0,0.0,
+DED10890,,,0,,,0.0,0.0,
+DED10920,Stollberg Talsperre|Beuthenteich|Heiliger Teich,Unterer Querenbach|Oberer Querenbach|Beuthenbach,3,1933.0,1954.0,0.21,1.23,Water supply
+DED10970,,,0,,,0.0,0.0,
+DED11010,,,0,,,0.0,0.0,
+DED11040,Auma/Eisenhammer Talsperre|Dröda Talsperre|Falkenstein Talsperre|Hohenleuben talsperre|Neuensalz Vorsperre|Pirk Talsperre|Pöhl Talsperre|Thossfell Vorsperre|Weida Talsperre|Werda Talsperre|Zeulenrodaer Talsperre|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen|Werda Vorspree|Netzschkau,Berglaser Lohbach|Leuba|Trieb|Auma|Weiße Göltzsch|Weida (Weiße Elster)|Weiße Elster|Geigenbach|Stoppbach|Schafbach|Rabenbach|Feilebach,19,1909.0,1982.0,26.43,134.36,Water supply|Industrial and agricultural water supply|Flood control|Fishing|Recreational use|Energy production
+DED11050,Nauleis Talsperre|Radeburg II Talsperre|Brettmühlenteich Dobra|Buschmühle|Dammühlenteich Schönfeld|Dippelsdorfer Teich|Frauenteich Moritzburg|Mittelteich Moritzburg|Neuteich Kalkreuth|Niederer Großteich Bärnsdorf|Niederer Waldteich Volkersdorf|Oberer Großteich Moritzburg|Oberer Waldteich Volkersdorf|Wallroda|Radeburg I,Niederauer Dorfbach|Kettenbach|Springbach|Steinbach|Dobrabach|Lößnitzbach|Große Röder|Jähnertbach|Promnitz|Hopfenbach,15,,,7.22,15.3,Industrial and agricultural water supply|Energy production|Water supply|Fishing|Transport|Nature protection|Flood control|Recreational use
+DED11070,,,0,,,0.0,0.0,
+DED11080,Dammühlenteich Frauwalde|Voigtshain,Lossabach,2,,,0.19,0.29,Industrial and agricultural water supply|Fishing|Recreational use
+DED11090,Calbitz,Bach vom Schlangenberg,1,1986.0,1986.0,0.12,0.2,Water supply
+DED11100,,,0,,,0.0,0.0,
+DED11120,,,0,,,0.0,0.0,
+DED11150,Reinhardtsgrimma Hochwasserrückhaltebecken,Lockwitzbach,1,1969.0,1969.0,0.07,0.38,Flood control
+DED11190,,,0,,,0.0,0.0,
+DED11250,CarlsfeldTalsperre|Cranzahl Talsperre|Dittmannsdorfer Teich Talsperre|Dörnthaler Teich Talsperre|EibenstockTalsperre|EinsiedelTalsperre|EubaTalsperre|Forchheim Vorsperre|Königsfeld Talsperre|KriebsteinTalsperre|Lichtenberg Talsperre|Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre|Muldenberg Talsperre|Neunzehnhain I Talsperre|Neunzehnhain II Talsperre|Mittlerer Großhartmannsdorfer Teich|ObererGroßhartmannsdorfer Teich|UntererGroßhartmannsdorfer Teich Talsperre|Stausee Oberwald|Vorbecken-Rähmerbach Vorsperre|Rauschenbach Talsperre|Saidenbach Talsperre|Schönheiderhammer Vorsperre|Sosa Talsperre|Stollberg Talsperre|Beuthenteich|Filzteich Schneeberg|Greifenbachstauweiher Geyer|Heiliger Teich|Mühlteich Bertelsdorf|Oberer Pochwerksteich|Erzengler Teich|Konstantinteich|Obersaidaer Teich|Altendorf|Vogtlandsee|Zinsbachstauweiher (Großer Hirschteich)|Stausee Schönheide|Vorbecken Weißbach|Rohrbach|Geidenbach|Klingerbach|Amselbach|Wolfersgrün|Stausee Glauchau|St. Egidien|Zwönitz|Oberrabenstein|Schwarzbach|Möseln|Dittersbach|Dittersbach I|Burkersdorf|Unterer Pochwerksteic|Amselgrundbach / Döbeln|Warmbad|Rossau|Dürrweitzschen|Schönbach|Haselbach III|Saidenbach III|Saidenbach I,Geidenbach|Flöha|Große Mittweida|Weißbach|Waldbach|Zinsbach|Zschorlaubach|Forellenbach|Wilzsch|Talsperrenbach|Saidenbach|Landhainbach|Amselgrundbach|Kuhschnappelbach|ohne natürlichen Zufluss|Lampertsbach. Moritzbach|Oberer Querenbach|Niederer Halsbach|Haselbach|Roter Fluß|Zschopau|Kuhbach / Striegis|Stadtguttalbach|Weißbach (Erlsbach)|Lautenbach (Flöha)|Rote Mulde. Weiße Mulde|Pfinzentlastungskanal|Münzbach|Leitenbach|Schwarzbach|Amselbach|Rohrbach|Zwickauer Mulde|Rähmerbach|Bielabach|Hilmersdorfer Bach / Drei-Rosen-Bach|Mülsenbach|Fritzschenbach|Unterer Querenbach|Crinitzer Wasser|Dittersbacher Dorfbach|Großhartmannsdorfer Bach|Erlbach (Langenberger Bach)|Haselbach (Saidenbach)|Modau|Silberbach|Gimmlitz|Kleine Bockau|Beuthenbach|Greifenbach / Rotes Wasser|Klingerbach,63,,,,,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DED11280,Müncherteich,Binnengraben,1,,,0.12,0.12,
+DED11330,LiebstadtHochwasserruckhaltebecken,Seidewitz,1,1967.0,1967.0,0.13,1.08,Industrial and agricultural water supply|Flood control
+DED11350,Bautzen|Rachlau|Oehna|Sohland,Spree|Pielitzer Wasser,4,1939.0,1976.0,5.97,45.66,Industrial and agricultural water supply|Fishing|Flood control|Recreational use
+DED11370,,,0,,,0.0,0.0,
+DED11390,Lichtenberg Talsperre|Mittlerer Großhartmannsdorfer Teich|ObererGroßhartmannsdorfer Teich|UntererGroßhartmannsdorfer Teich Talsperre|Oberer Pochwerksteich|Erzengler Teich|Konstantinteich|Dittersbach|Dittersbach I|Burkersdorf|Unterer Pochwerksteic,Dittersbacher Dorfbach|Pfinzentlastungskanal|Münzbach|Landhainbach|Großhartmannsdorfer Bach|ohne natürlichen Zufluss|Gimmlitz|Kuhbach / Striegis,11,1524.0,1975.0,,,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Energy production
+DED11410,Neumühlenteich Schildau,Grundteichbach,1,,,0.3,0.45,Water supply
+DED11420,Döllnitzsee Talsperre|Horstsee(VS der TS Döllnitzsee)|Speicher Göttwitzsee,Döllnitz|Saubach,3,,,,4.49,Fishing|Industrial and agricultural water supply|Recreational use|Flood control
+DED11450,,,0,,,0.0,0.0,
+DED11460,Falkenstein Talsperre,Weiße Göltzsch,1,1975.0,1975.0,0.13,1.2,Industrial and agricultural water supply|Recreational use|Energy production
+DED11480,Döllnitzsee Talsperre|Horstsee(VS der TS Döllnitzsee)|Speicher Göttwitzsee,Döllnitz|Saubach,3,,,,4.49,Fishing|Industrial and agricultural water supply|Recreational use|Flood control
+DED11490,Langer Rodaer See,Wiltzschbach,1,,,0.19,0.19,Water supply
+DED11510,Doktorteich|Drei Teiche|Häuschenteich|Zeisigteich|Kirchenteich,Finkelbächel|Mühlbach,5,,,0.76,1.34,Water supply
+DED11540,Koberbach Talsperre|Vorspree Koberbach,Koberbach,2,1929.0,1972.0,0.49,2.69,Industrial and agricultural water supply|Recreational use|Flood control
+DED11590,,,0,,,0.0,0.0,
+DED11610,Goeda HRB|Karlsdorf|Nebelschütz|Schmölln|Knappenrode,Langes Wasser|Hoyerswerdaer Schwarzwasser|Schwarzwasser|Jauer,5,1953.0,1990.0,3.82,7.54,Industrial and agricultural water supply|Recreational use|Flood control
+DED11620,,,0,,,0.0,0.0,
+DED11640,,,0,,,0.0,0.0,
+DED11660,,,0,,,0.0,0.0,
+DED11690,,,0,,,0.0,0.0,
+DED11700,Lichtenberg Talsperre|Mittlerer Großhartmannsdorfer Teich|ObererGroßhartmannsdorfer Teich|UntererGroßhartmannsdorfer Teich Talsperre|Erzengler Teich|Konstantinteich|Dittersbach|Dittersbach I|Burkersdorf,Dittersbacher Dorfbach|Pfinzentlastungskanal|Münzbach|Landhainbach|ohne natürlichen Zufluss|Gimmlitz|Kuhbach / Striegis,9,1567.0,1975.0,,,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Energy production
+DED11720,Oberer Pochwerksteich|Unterer Pochwerksteic,Kuhbach / Striegis|Großhartmannsdorfer Bach,2,1524.0,1570.0,,1.72,Nature protection|Industrial and agricultural water supply|Recreational use
+DED11790,Noschkowitz HRB|Baderitz / Zschaitz|Baderitz / Lüttewitz|Mochau,Rittmitzer Bach|Jahna|Schweimnitzer Bach,4,1949.0,1987.0,0.32,0.84,Fishing|Recreational use|Flood control
+DED11810,,,0,,,0.0,0.0,
+DED11820,Goeda HRB,Langes Wasser,1,1962.0,1962.0,0.3,0.42,Industrial and agricultural water supply|Flood control
+DED11840,,,0,,,0.0,0.0,
+DED11960,Goeda HRB|Karlsdorf|Schmölln,Langes Wasser|Hoyerswerdaer Schwarzwasser,3,1958.0,1962.0,0.53,0.89,Industrial and agricultural water supply|Flood control
+DED11980,Buschmühle|Wallroda,Niederauer Dorfbach|Steinbach,2,1750.0,1989.0,0.38,0.86,Fishing|Industrial and agricultural water supply|Recreational use|Energy production
+DED11990,Dippelsdorfer Teich|Frauenteich Moritzburg|Mittelteich Moritzburg|Niederer Großteich Bärnsdorf|Niederer Waldteich Volkersdorf|Oberer Großteich Moritzburg|Oberer Waldteich Volkersdorf,Jähnertbach|Promnitz|Lößnitzbach,7,1528.0,1550.0,2.37,2.63,Nature protection|Fishing|Recreational use
+DED12000,Muldenberg Talsperre|Vogtlandsee,Roter Fluß|Rote Mulde. Weiße Mulde,2,1925.0,1937.0,0.87,5.9,Flood control|Water supply|Recreational use
+DED12030,,,0,,,0.0,0.0,
+DED12060,Quitzdorf Talsperre|Reichendorf,Diehsaer Wasser|Schwarzer Schöps,2,1970.0,1972.0,8.15,22.43,Industrial and agricultural water supply|Flood control|Recreational use
+DED12100,Rennersdorf Hochwasserrückhaltebecken,Petersbach (Pließnitz),1,2008.0,2008.0,0.44,4.63,Flood control
+DED12110,,,0,,,0.0,0.0,
+DED12180,Falkenstein Talsperre,Weiße Göltzsch,1,1975.0,1975.0,0.13,1.2,Industrial and agricultural water supply|Recreational use|Energy production
+DED12240,,,0,,,0.0,0.0,
+DED12270,,,0,,,0.0,0.0,
+DED12280,,,0,,,0.0,0.0,
+DED12320,,,0,,,0.0,0.0,
+DED12340,,,0,,,0.0,0.0,
+DED12370,Noschkowitz HRB|Staucha Speicher|Baderitz / Zschaitz|Baderitz / Lüttewitz|Zschochau|Mochau|Striegnitz II (Roitzsch II),Rittmitzer Bach|Jahna|Schweimnitzer Bach|Mehltheuerbach (aus Quelle)|Stauchaer Bach|Birmenitzer Dorfbach,7,1949.0,1990.0,0.44,1.17,Fishing|Industrial and agricultural water supply|Recreational use|Flood control
+DED12410,Bautzen|Quitzdorf Talsperre|Bärwalde|Dreiweibern|Lohsa I|Lohsa II|Burghammer|Reichendorf|Rachlau|Oehna|Sohland,Schwarzer Schöps|Pielitzer Wasser|Kleine Spree|Diehsaer Wasser|Spree,11,,,44.47,157.89,Industrial and agricultural water supply|Flood control|Fishing|Recreational use|Transport
+DED12420,Bautzen|Quitzdorf Talsperre|Bärwalde|Reichendorf|Rachlau|Oehna|Sohland,Diehsaer Wasser|Spree|Pielitzer Wasser|Schwarzer Schöps,7,1939.0,2008.0,24.29,89.09,Industrial and agricultural water supply|Flood control|Fishing|Recreational use|Transport
+DED12430,St. Egidien,Kuhschnappelbach,1,1962.0,1962.0,0.03,0.11,Industrial and agricultural water supply
+DED12440,,,0,,,0.0,0.0,
+DED12450,Dröda Talsperre|Pirk Talsperre|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen,Berglaser Lohbach|Weiße Elster|Feilebach|Schafbach,8,1937.0,1971.0,3.49,27.52,Water supply|Flood control|Industrial and agricultural water supply|Fishing|Recreational use|Energy production
+DED12470,Schömbach Talsperre|Hegeteich Ossa,Grenzgraben|Wyhra,2,,,1.82,7.82,Water supply|Transport|Industrial and agricultural water supply|Flood control
+DED12490,,,0,,,0.0,0.0,
+DED12500,,,0,,,0.0,0.0,
+DED12510,,,0,,,0.0,0.0,
+DED12520,Rennersdorf Hochwasserrückhaltebecken|Bernstadt,Petersbach (Pließnitz)|Sandflössel,2,1972.0,2008.0,0.45,4.67,Flood control
+DED12570,Nebelschütz,Jauer,1,1990.0,1990.0,0.33,0.27,Recreational use
+DED12580,Stausee Oberwald,Erlbach (Langenberger Bach),1,1982.0,1982.0,0.12,0.53,Recreational use
+DED12590,CarlsfeldTalsperre|EibenstockTalsperre|EinsiedelTalsperre|Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre|Muldenberg Talsperre|Stausee Oberwald|Vorbecken-Rähmerbach Vorsperre|Schönheiderhammer Vorsperre|Sosa Talsperre|Stollberg Talsperre|Beuthenteich|Filzteich Schneeberg|Heiliger Teich|Altendorf|Vogtlandsee|Zinsbachstauweiher (Großer Hirschteich)|Stausee Schönheide|Vorbecken Weißbach|Rohrbach|Geidenbach|Klingerbach|Amselbach|Wolfersgrün|Stausee Glauchau|St. Egidien|Zwönitz|Oberrabenstein,Geidenbach|Große Mittweida|Weißbach|Zinsbach|Zschorlaubach|Forellenbach|Wilzsch|Kuhschnappelbach|Niederer Halsbach|Oberer Querenbach|Roter Fluß|Stadtguttalbach|Rote Mulde. Weiße Mulde|Amselbach|Rohrbach|Zwickauer Mulde|Rähmerbach|Mülsenbach|Unterer Querenbach|Crinitzer Wasser|Erlbach (Langenberger Bach)|Modau|Silberbach|Kleine Bockau|Beuthenbach|Klingerbach,28,1485.0,1994.0,,111.49,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DED12610,,,0,,,0.0,0.0,
+DED12630,Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre,Große Mittweida,2,1977.0,1979.0,0.95,14.58,Flood control|Energy production
+DED12650,Wolfersgrün,Crinitzer Wasser,1,1954.0,1954.0,0.08,0.42,Industrial and agricultural water supply|Flood control
+DED12660,,,0,,,0.0,0.0,
+DED12680,,,0,,,0.0,0.0,
+DED12690,CarlsfeldTalsperre|EibenstockTalsperre|Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre|Muldenberg Talsperre|Stausee Oberwald|Vorbecken-Rähmerbach Vorsperre|Schönheiderhammer Vorsperre|Sosa Talsperre|Filzteich Schneeberg|Vogtlandsee|Zinsbachstauweiher (Großer Hirschteich)|Stausee Schönheide|Vorbecken Weißbach|Rohrbach|Geidenbach|Klingerbach|Amselbach|Wolfersgrün|Stausee Glauchau|St. Egidien,Geidenbach|Große Mittweida|Weißbach|Zinsbach|Zschorlaubach|Wilzsch|Kuhschnappelbach|Roter Fluß|Rote Mulde. Weiße Mulde|Amselbach|Rohrbach|Zwickauer Mulde|Rähmerbach|Mülsenbach|Crinitzer Wasser|Erlbach (Langenberger Bach)|Silberbach|Kleine Bockau|Klingerbach,21,1485.0,1984.0,,109.42,Water supply|Flood control|Industrial and agricultural water supply|Fishing|Recreational use|Transport|Energy production
+DED12710,Goeda HRB|Karlsdorf|Schmölln,Langes Wasser|Hoyerswerdaer Schwarzwasser,3,1958.0,1962.0,0.53,0.89,Industrial and agricultural water supply|Flood control
+DED12780,Auma/Eisenhammer Talsperre|Dröda Talsperre|Falkenstein Talsperre|Hohenleuben talsperre|Neuensalz Vorsperre|Pirk Talsperre|Pöhl Talsperre|Thossfell Vorsperre|Weida Talsperre|Werda Talsperre|Zeulenrodaer Talsperre|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen|Werda Vorspree|Netzschkau,Berglaser Lohbach|Leuba|Trieb|Auma|Weiße Göltzsch|Weida (Weiße Elster)|Weiße Elster|Geigenbach|Stoppbach|Schafbach|Rabenbach|Feilebach,19,1909.0,1982.0,26.43,134.36,Water supply|Industrial and agricultural water supply|Flood control|Fishing|Recreational use|Energy production
+DED12790,CarlsfeldTalsperre|EibenstockTalsperre|Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre|Muldenberg Talsperre|Vorbecken-Rähmerbach Vorsperre|Schönheiderhammer Vorsperre|Sosa Talsperre|Filzteich Schneeberg|Vogtlandsee|Zinsbachstauweiher (Großer Hirschteich)|Stausee Schönheide|Vorbecken Weißbach|Rohrbach|Geidenbach|Klingerbach|Amselbach|Wolfersgrün,Crinitzer Wasser|Geidenbach|Große Mittweida|Amselbach|Silberbach|Rohrbach|Zwickauer Mulde|Rähmerbach|Kleine Bockau|Roter Fluß|Zinsbach|Weißbach|Zschorlaubach|Wilzsch|Klingerbach|Rote Mulde. Weiße Mulde,18,1485.0,1984.0,,108.08,Water supply|Flood control|Industrial and agricultural water supply|Fishing|Recreational use|Transport|Energy production
+DED12830,Lohsa I,Kleine Spree,1,1972.0,1972.0,3.42,5.8,Industrial and agricultural water supply|Fishing|Flood control
+DED12840,Quitzdorf Talsperre|Reichendorf,Diehsaer Wasser|Schwarzer Schöps,2,1970.0,1972.0,8.15,22.43,Industrial and agricultural water supply|Flood control|Recreational use
+DED12900,Markersbach Oberbecken Pumpspeicherbecken|Markersbach Unterbecken Talsperre,Große Mittweida,2,1977.0,1979.0,0.95,14.58,Flood control|Energy production
+DED12910,,,0,,,0.0,0.0,
+DED12920,CarlsfeldTalsperre|EibenstockTalsperre|Muldenberg Talsperre|Vorbecken-Rähmerbach Vorsperre|Schönheiderhammer Vorsperre|Vogtlandsee|Zinsbachstauweiher (Großer Hirschteich)|Stausee Schönheide|Vorbecken Weißbach|Rohrbach|Geidenbach,Geidenbach|Silberbach|Rohrbach|Zwickauer Mulde|Rähmerbach|Weißbach|Roter Fluß|Zinsbach|Wilzsch|Rote Mulde. Weiße Mulde,11,1925.0,1984.0,,86.72,Water supply|Flood control|Recreational use|Transport|Energy production
+DED12930,Borna Talsperre|Koberbach Talsperre|Regis-Serbitz Hochwasserrückhaltebecken|Windischleuba  Talsperre|Seebischteich Geithain / Eschefeld|Crimmitschau|Vorspree Koberbach,Koberbach|Binnengraben|Sahnbach|Pleiße,7,,,9.8,110.26,Industrial and agricultural water supply|Flood control|Recreational use
+DEE10010,,,0,,,0.0,0.0,
+DEE10030,,,0,,,0.0,0.0,
+DEE10060,,,0,,,0.0,0.0,
+DEE10070,,,0,,,0.0,0.0,
+DEE10080,Nauleis Talsperre|Radeburg II Talsperre|Brettmühlenteich Dobra|Buschmühle|Dammühlenteich Schönfeld|Dippelsdorfer Teich|Frauenteich Moritzburg|Mittelteich Moritzburg|Neuteich Kalkreuth|Niederer Großteich Bärnsdorf|Niederer Waldteich Volkersdorf|Oberer Großteich Moritzburg|Oberer Waldteich Volkersdorf|Wallroda|Radeburg I,Dobrabach|Jähnertbach|Steinbach|Lößnitzbach|Hopfenbach|Große Röder|Promnitz|Springbach|Kettenbach|Niederauer Dorfbach,15,,,7.22,15.3,Water supply|Flood control|Nature protection|Industrial and agricultural water supply|Fishing|Recreational use|Transport|Energy production
+DEE10090,,,0,,,0.0,0.0,
+DEE10100,,,0,,,0.0,0.0,
+DEE10130,Bleilochtalsperre|BurgkhammerTalsperre|Deesbach Vorsperre|Leibis-LichteTalsperre|Eichicht Talsperre|Förmitztalsperre|Farmdenkopf Becken Pumpspeicherbecken|Goldisthal Oberes Schwarzatal Talsperre|Gräftiegelsperre Vorsperre|Hohenfelden Talsperre|Hohenwarte Talsperre|Hohenwarte II OberbeckenPumpspeicherbecken|Lössau Talsperre|Scheibe-Alsbach Talsperre|Triptis Talsperre|Untreusee Ölsnitztalsperre|Wisenta Talsperre,Saale|Förmitz|Krummbach (Ilm)|Schwarza (Saale)|Wisenta|Lichte|Lamnitz- Beileitung|Orla|Untreubach,17,1920.0,2005.0,24.34,,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Transport|Energy production
+DEE10140,Angelrodaer|Birkungen|Bleilochtalsperre|BurgkhammerTalsperre|DachwigTalsperre|Deesbach Vorsperre|Leibis-LichteTalsperre|Eichicht Talsperre|Förmitztalsperre|Frohndorftalsperre|Farmdenkopf Becken Pumpspeicherbecken|Goldisthal Oberes Schwarzatal Talsperre|Gräftiegelsperre Vorsperre|Grossbrembach Talsperre|Heyda Talsperre|Hohenfelden Talsperre|Hohenwarte Talsperre|Hohenwarte II OberbeckenPumpspeicherbecken|HopfgartenTalsperre|Iberg Hochwasserruckhaltebecken|Kelbra Talsperre|Lössau Talsperre|Luhne-Lengefeld Hochwasserrückhaltebecken|Lütsche Talsperre|Neustadt Talsperre|Ohra Talsperre|Scheibe-Alsbach Talsperre|Schmalwasser Talsperre|Seebach Talsperre|Straußfurt Hochwasserrückhaltebecken|Tambach-Dietharz Talsperre|Triptis Talsperre|Untreusee Ölsnitztalsperre|Vieselbach Talsperre|Vippachedelhausen Talsperre|Wechmar Talsperre|Wisenta Talsperre|Speicher Schmon|Speicher Wettelrode,Saale|Schmallgraben|Krebsbach (Thyra)|Wisenta|Speicher Schmon|Lichte|Orla|Wipfra|Jordan (Gera)|Krummbach (Ilm)|Schwarza (Saale)|Helme|Apfelstädt|Wolfsbach (Vippach)|Singelbach|Ohne (Wipper)|Scherkonde|Schmalwasser|Unstrut|Vieselbach|Gramme|Zahme Gera|Förmitz|Lütsche|Ohra|Schönbach|Luhne|Lamnitz- Beileitung|Untreubach,39,1728.0,2010.0,55.31,,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DEE10150,Angelrodaer|Birkungen|Bleilochtalsperre|BurgkhammerTalsperre|DachwigTalsperre|Deesbach Vorsperre|Leibis-LichteTalsperre|Eichicht Talsperre|Förmitztalsperre|Frohndorftalsperre|Farmdenkopf Becken Pumpspeicherbecken|Goldisthal Oberes Schwarzatal Talsperre|Gräftiegelsperre Vorsperre|Grossbrembach Talsperre|Heyda Talsperre|Hohenfelden Talsperre|Hohenwarte Talsperre|Hohenwarte II OberbeckenPumpspeicherbecken|HopfgartenTalsperre|Iberg Hochwasserruckhaltebecken|Kelbra Talsperre|Lössau Talsperre|Luhne-Lengefeld Hochwasserrückhaltebecken|Lütsche Talsperre|Neustadt Talsperre|Ohra Talsperre|Scheibe-Alsbach Talsperre|Schmalwasser Talsperre|Seebach Talsperre|Straußfurt Hochwasserrückhaltebecken|Tambach-Dietharz Talsperre|Triptis Talsperre|Untreusee Ölsnitztalsperre|Vieselbach Talsperre|Vippachedelhausen Talsperre|Wechmar Talsperre|Wisenta Talsperre|Speicher Schmon|Speicher Wettelrode,Saale|Schmallgraben|Krebsbach (Thyra)|Wisenta|Speicher Schmon|Lichte|Orla|Wipfra|Jordan (Gera)|Krummbach (Ilm)|Schwarza (Saale)|Helme|Apfelstädt|Wolfsbach (Vippach)|Singelbach|Ohne (Wipper)|Scherkonde|Schmalwasser|Unstrut|Vieselbach|Gramme|Zahme Gera|Förmitz|Lütsche|Ohra|Schönbach|Luhne|Lamnitz- Beileitung|Untreubach,39,1728.0,2010.0,55.31,,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DEE10160,Angelrodaer|Birkungen|DachwigTalsperre|Frohndorftalsperre|Grossbrembach Talsperre|Heyda Talsperre|HopfgartenTalsperre|Iberg Hochwasserruckhaltebecken|Kelbra Talsperre|Luhne-Lengefeld Hochwasserrückhaltebecken|Lütsche Talsperre|Neustadt Talsperre|Ohra Talsperre|Schmalwasser Talsperre|Seebach Talsperre|Straußfurt Hochwasserrückhaltebecken|Tambach-Dietharz Talsperre|Vieselbach Talsperre|Vippachedelhausen Talsperre|Wechmar Talsperre|Speicher Wettelrode,Jordan (Gera)|Wipfra|Ohne (Wipper)|Lütsche|Schmallgraben|Scherkonde|Luhne|Schönbach|Schmalwasser|Vieselbach|Krebsbach (Thyra)|Helme|Gramme|Singelbach|Wolfsbach (Vippach)|Apfelstädt|Unstrut|Zahme Gera|Ohra,21,1728.0,2010.0,30.95,120.43,Industrial and agricultural water supply|Energy production|Water supply|Fishing|Transport|Nature protection|Flood control|Recreational use
+DEE10170,Angelrodaer|Birkungen|DachwigTalsperre|Frohndorftalsperre|Grossbrembach Talsperre|Heyda Talsperre|HopfgartenTalsperre|Iberg Hochwasserruckhaltebecken|Kelbra Talsperre|Luhne-Lengefeld Hochwasserrückhaltebecken|Lütsche Talsperre|Neustadt Talsperre|Ohra Talsperre|Schmalwasser Talsperre|Seebach Talsperre|Straußfurt Hochwasserrückhaltebecken|Tambach-Dietharz Talsperre|Vieselbach Talsperre|Vippachedelhausen Talsperre|Wechmar Talsperre|Speicher Schmon|Speicher Wettelrode,Jordan (Gera)|Wipfra|Ohne (Wipper)|Lütsche|Schmallgraben|Scherkonde|Luhne|Schönbach|Schmalwasser|Vieselbach|Krebsbach (Thyra)|Helme|Gramme|Singelbach|Wolfsbach (Vippach)|Speicher Schmon|Apfelstädt|Unstrut|Zahme Gera|Ohra,22,1728.0,2010.0,30.97,120.49,Industrial and agricultural water supply|Energy production|Water supply|Fishing|Transport|Nature protection|Flood control|Recreational use
+DEE10200,Iberg Hochwasserruckhaltebecken|Kelbra Talsperre|Neustadt Talsperre,Krebsbach (Thyra)|Helme,3,1905.0,1966.0,14.47,38.05,Water supply|Industrial and agricultural water supply|Recreational use|Flood control
+DEE10210,,,0,,,0.0,0.0,
+DEE10220,Iberg Hochwasserruckhaltebecken|Neustadt Talsperre,Krebsbach (Thyra),2,1905.0,1952.0,0.17,2.45,Industrial and agricultural water supply|Water supply|Flood control
+DEE10240,Speicher Wettelrode,Schönbach,1,1728.0,1728.0,0.02,0.18,Transport|Fishing|Recreational use|Flood control
+DEE10250,,,0,,,0.0,0.0,
+DEE10260,,,0,,,0.0,0.0,
+DEE10270,,,0,,,0.0,0.0,
+DEE10280,,,0,,,0.0,0.0,
+DEE10290,,,0,,,0.0,0.0,
+DEE10300,,,0,,,0.0,0.0,
+DEE10310,,,0,,,0.0,0.0,
+DEE10320,Auma/Eisenhammer Talsperre|Dröda Talsperre|Falkenstein Talsperre|Hohenleuben talsperre|Neuensalz Vorsperre|Pirk Talsperre|Pöhl Talsperre|Thossfell Vorsperre|Weida Talsperre|Werda Talsperre|Zeulenrodaer Talsperre|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen|Werda Vorspree|Netzschkau,Berglaser Lohbach|Leuba|Trieb|Auma|Weiße Göltzsch|Weida (Weiße Elster)|Weiße Elster|Geigenbach|Stoppbach|Schafbach|Rabenbach|Feilebach,19,1909.0,1982.0,26.43,134.36,Water supply|Industrial and agricultural water supply|Flood control|Fishing|Recreational use|Energy production
+DEE10330,Auma/Eisenhammer Talsperre|Borna Talsperre|Dröda Talsperre|Falkenstein Talsperre|Koberbach Talsperre|Hohenleuben talsperre|Neuensalz Vorsperre|Pirk Talsperre|Pöhl Talsperre|Regis-Serbitz Hochwasserrückhaltebecken|Schömbach Talsperre|Stöhna Hochwasserrückhaltebecken|Thossfell Vorsperre|Weida Talsperre|Werda Talsperre|Windischleuba  Talsperre|Zeulenrodaer Talsperre|Elsterstausee Bösdorf|Großer Teich Eschefeld|Hegeteich Ossa|Müncherteich|Seebischteich Geithain / Eschefeld|Crimmitschau|Stauteich Lößnig-Dölitz|Stausee Rötha|Witznitz|Tautenhain|Lobstädt|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen|Werda Vorspree|Netzschkau|Vorspree Koberbach,Kleine Pleiße|Wyhra|Koberbach|Sahnbach|Weiße Göltzsch|Weiße Elster|Stoppbach|Berglaser Lohbach|Eula|Trieb|Feilebach|Grenzgraben|Weida (Weiße Elster)|Namenloser Graben|Geigenbach|Schafbach|Bach vom Großen Teich Eschefeld|Rabenbach|Leuba|Pleiße|Auma|Bei- leitung der Mulde|Binnengraben,37,,,,294.25,Water supply|Industrial and agricultural water supply|Flood control|Fishing|Recreational use|Transport|Energy production
+DEE10350,,,0,,,0.0,0.0,
+DEE10360,,,0,,,0.0,0.0,
+DEE10370,,,0,,,0.0,0.0,
+DEE10380,,,0,,,0.0,0.0,
+DEE10390,,,0,,,0.0,0.0,
+DEE10400,,,0,,,0.0,0.0,
+DEE10410,,,0,,,0.0,0.0,
+DEE10430,Wippra Talsperre|Kunstteich Neudorf,no name|Wipper (Saale),2,1800.0,1952.0,0.32,2.1,Energy production|Fishing|Transport|Flood control|Recreational use
+DEE10440,Wippra Talsperre|Kunstteich Neudorf,no name|Wipper (Saale),2,1800.0,1952.0,0.32,2.1,Energy production|Fishing|Transport|Flood control|Recreational use
+DEE10450,Wippra Talsperre|Kunstteich Neudorf,no name|Wipper (Saale),2,1800.0,1952.0,0.32,2.1,Energy production|Fishing|Transport|Flood control|Recreational use
+DEE10460,,,0,,,0.0,0.0,
+DEE10470,,,0,,,0.0,0.0,
+DEE10480,,,0,,,0.0,0.0,
+DEE10520,Königshütte Talsperre|Kalte Bode Hochwasserschutzbecken,Kalte Bode|Bode,2,1956.0,1957.0,0.83,6.12,Water supply|Flood control|Transport|Energy production
+DEE10530,Hassel Vorspree|Königshütte Talsperre|Kalte Bode Hochwasserschutzbecken|Rappbode Vorsperre|Rappbode Talsperre|Wendefurth Talsperre,Rappbode|Kalte Bode|Bode|Hassel,6,1956.0,1969.0,5.55,124.44,Water supply|Flood control|Transport|Energy production
+DEE10540,Hassel Vorspree|Königshütte Talsperre|Kalte Bode Hochwasserschutzbecken|Rappbode Vorsperre|Rappbode Talsperre|Wendefurth Talsperre|Wendefurth Puumpspeicher,Rappbode|Kalte Bode|Bode|Hassel,7,1956.0,1969.0,6.33,131.64,Energy production|Water supply|Transport|Flood control|Recreational use
+DEE10550,Großer SiebersteinteichTalsperre|Hassel Vorspree|Königshütte Talsperre|Kalte Bode Hochwasserschutzbecken|Rappbode Vorsperre|Rappbode Talsperre|Wendefurth Talsperre|Wendefurth Puumpspeicher|Kleiner Siebersteinsteich|Neuer Teich (Gernrode),Hagentalbach|Kalte Bode|Hassel|Bode|Rappbode|Siebersteinsbach,10,1700.0,1969.0,6.4,131.94,Energy production|Water supply|Transport|Fishing|Flood control|Recreational use
+DEE10560,Kunstteich Ballenstedt|Birnbaumteich|FrankenteichTalsperre|Großer SiebersteinteichTalsperre|Hassel Vorspree|Kiliansteich Talsperre|Kiliansteich Vorsperre|Königshütte Talsperre|Kalte Bode Hochwasserschutzbecken|Rappbode Vorsperre|Rappbode Talsperre|Teufelsteich Talsperre|Wendefurth Talsperre|Wendefurth Puumpspeicher|Kleiner Siebersteinsteich|Neuer Teich (Gernrode)|Mühlenteich (Günthersberge)|Fürstenteich|Erichsburger Teich|Bremer Teich|Bergrat-Müller-Teich,Birnbaumgraben|Hagentalbach|Selke|Kalte Bode|Büschengraben|Hassel|Friedenstalbach|Teufelsgrundbach|Bode|Rappbode|Graben|Sauerbach (Selke)|Rödelbachgraben (Selke)|Siebersteinsbach,21,1610.0,1994.0,,134.91,Energy production|Water supply|Transport|Fishing|Flood control|Recreational use
+DEE10570,Kunstteich Ballenstedt|Birnbaumteich|FrankenteichTalsperre|Großer SiebersteinteichTalsperre|Hassel Vorspree|Kiliansteich Talsperre|Kiliansteich Vorsperre|Königshütte Talsperre|Kalte Bode Hochwasserschutzbecken|Rappbode Vorsperre|Rappbode Talsperre|Teufelsteich Talsperre|Wendefurth Talsperre|Wendefurth Puumpspeicher|Zillierbach Talsperre|Kleiner Siebersteinsteich|Neuer Teich (Gernrode)|Mühlenteich (Günthersberge)|Fürstenteich|Erichsburger Teich|Bremer Teich|Bergrat-Müller-Teich,Birnbaumgraben|Hagentalbach|Selke|Kalte Bode|Büschengraben|Hassel|Friedenstalbach|Teufelsgrundbach|Bode|Rappbode|Zillierbach|Graben|Sauerbach (Selke)|Rödelbachgraben (Selke)|Siebersteinsbach,22,1610.0,1994.0,,137.74,Energy production|Water supply|Transport|Fishing|Flood control|Recreational use
+DEE10580,Kunstteich Ballenstedt|Birnbaumteich|FrankenteichTalsperre|Großer SiebersteinteichTalsperre|Hassel Vorspree|Kiliansteich Talsperre|Kiliansteich Vorsperre|Königshütte Talsperre|Kalte Bode Hochwasserschutzbecken|Rappbode Vorsperre|Rappbode Talsperre|Teufelsteich Talsperre|Wendefurth Talsperre|Wendefurth Puumpspeicher|Zillierbach Talsperre|Kleiner Siebersteinsteich|Neuer Teich (Gernrode)|Mühlenteich (Günthersberge)|Fürstenteich|Erichsburger Teich|Bremer Teich|Bergrat-Müller-Teich,Birnbaumgraben|Hagentalbach|Selke|Kalte Bode|Büschengraben|Hassel|Friedenstalbach|Teufelsgrundbach|Bode|Rappbode|Zillierbach|Graben|Sauerbach (Selke)|Rödelbachgraben (Selke)|Siebersteinsbach,22,1610.0,1994.0,,137.74,Energy production|Water supply|Transport|Fishing|Flood control|Recreational use
+DEE10590,,,0,,,0.0,0.0,
+DEE10600,,,0,,,0.0,0.0,
+DEE10610,,,0,,,0.0,0.0,
+DEE10620,Kalte Bode Hochwasserschutzbecken,Kalte Bode,1,1957.0,1957.0,0.54,4.92,Flood control
+DEE10630,,,0,,,0.0,0.0,
+DEE10640,,,0,,,0.0,0.0,
+DEE10660,Mühlenteich (Günthersberge),Selke,1,1752.0,1752.0,0.06,0.02,Transport|Fishing|Recreational use|Flood control
+DEE10670,Birnbaumteich|FrankenteichTalsperre|Kiliansteich Talsperre|Kiliansteich Vorsperre|Teufelsteich Talsperre|Mühlenteich (Günthersberge)|Fürstenteich,Birnbaumgraben|Selke|Büschengraben|Teufelsgrundbach|Rödelbachgraben (Selke),7,1610.0,1994.0,,2.61,Water supply|Transport|Fishing|Flood control|Recreational use
+DEE10680,Birnbaumteich|FrankenteichTalsperre|Kiliansteich Talsperre|Kiliansteich Vorsperre|Teufelsteich Talsperre|Mühlenteich (Günthersberge)|Fürstenteich|Erichsburger Teich|Bremer Teich|Bergrat-Müller-Teich,Birnbaumgraben|Selke|Friedenstalbach|Büschengraben|Teufelsgrundbach|Graben|Rödelbachgraben (Selke),10,1610.0,1994.0,,2.81,Water supply|Transport|Fishing|Flood control|Recreational use
+DEE10690,Kunstteich Ballenstedt|Birnbaumteich|FrankenteichTalsperre|Kiliansteich Talsperre|Kiliansteich Vorsperre|Teufelsteich Talsperre|Mühlenteich (Günthersberge)|Fürstenteich|Erichsburger Teich|Bremer Teich|Bergrat-Müller-Teich,Birnbaumgraben|Selke|Friedenstalbach|Büschengraben|Teufelsgrundbach|Graben|Sauerbach (Selke)|Rödelbachgraben (Selke),11,1610.0,1994.0,,2.97,Water supply|Transport|Fishing|Flood control|Recreational use
+DEE10700,,,0,,,0.0,0.0,
+DEE10710,,,0,,,0.0,0.0,
+DEE10720,,,0,,,0.0,0.0,
+DEE10730,Zillierbach Talsperre,Zillierbach,1,1936.0,1936.0,0.23,2.83,Water supply|Flood control
+DEE10740,Zillierbach Talsperre,Zillierbach,1,1936.0,1936.0,0.23,2.83,Water supply|Flood control
+DEE10750,,,0,,,0.0,0.0,
+DEE10810,,,0,,,0.0,0.0,
+DEE10830,,,0,,,0.0,0.0,
+DEE10850,,,0,,,0.0,0.0,
+DEE10900,,,0,,,0.0,0.0,
+DEE10910,,,0,,,0.0,0.0,
+DEE10970,,,0,,,0.0,0.0,
+DEE10980,,,0,,,0.0,0.0,
+DEE10990,,,0,,,0.0,0.0,
+DEE11000,,,0,,,0.0,0.0,
+DEE11020,,,0,,,0.0,0.0,
+DEE11030,,,0,,,0.0,0.0,
+DEE11060,,,0,,,0.0,0.0,
+DEE11070,,,0,,,0.0,0.0,
+DEE11080,,,0,,,0.0,0.0,
+DEE11090,,,0,,,0.0,0.0,
+DEE11100,,,0,,,0.0,0.0,
+DEE11120,,,0,,,0.0,0.0,
+DEE11130,,,0,,,0.0,0.0,
+DEE11150,,,0,,,0.0,0.0,
+DEE11160,,,0,,,0.0,0.0,
+DEE11170,,,0,,,0.0,0.0,
+DEE11180,,,0,,,0.0,0.0,
+DEE11210,,,0,,,0.0,0.0,
+DEE11230,,,0,,,0.0,0.0,
+DEE11240,,,0,,,0.0,0.0,
+DEE11270,,,0,,,0.0,0.0,
+DEF10240,,,0,,,0.0,0.0,
+DEF10600,,,0,,,0.0,0.0,
+DEF10670,,,0,,,0.0,0.0,
+DEF10710,,,0,,,0.0,0.0,
+DEF10930,,,0,,,0.0,0.0,
+DEF11240,,,0,,,0.0,0.0,
+DEF11730,,,0,,,0.0,0.0,
+DEF11770,,,0,,,0.0,0.0,
+DEF12090,,,0,,,0.0,0.0,
+DEF12960,,,0,,,0.0,0.0,
+DEF13390,,,0,,,0.0,0.0,
+DEF13410,,,0,,,0.0,0.0,
+DEF13450,,,0,,,0.0,0.0,
+DEF13560,,,0,,,0.0,0.0,
+DEF13580,,,0,,,0.0,0.0,
+DEF13590,,,0,,,0.0,0.0,
+DEF13680,,,0,,,0.0,0.0,
+DEF13710,,,0,,,0.0,0.0,
+DEF14050,,,0,,,0.0,0.0,
+DEF14170,,,0,,,0.0,0.0,
+DEF14350,,,0,,,0.0,0.0,
+DEF14440,,,0,,,0.0,0.0,
+DEF14580,,,0,,,0.0,0.0,
+DEF14840,,,0,,,0.0,0.0,
+DEF14890,,,0,,,0.0,0.0,
+DEF14940,,,0,,,0.0,0.0,
+DEF14990,,,0,,,0.0,0.0,
+DEF15060,,,0,,,0.0,0.0,
+DEF15070,,,0,,,0.0,0.0,
+DEG10000,Luhne-Lengefeld Hochwasserrückhaltebecken,Luhne,1,1955.0,1955.0,0.16,1.07,Flood control
+DEG10010,,,0,,,0.0,0.0,
+DEG10020,Angelrodaer|Lütsche Talsperre,Lütsche|Zahme Gera,2,1938.0,2010.0,0.49,1.43,Energy production|Recreational use|Flood control
+DEG10030,Dröda Talsperre|Falkenstein Talsperre|Neuensalz Vorsperre|Pirk Talsperre|Pöhl Talsperre|Thossfell Vorsperre|Werda Talsperre|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen|Werda Vorspree|Netzschkau,Berglaser Lohbach|Trieb|Weiße Göltzsch|Weiße Elster|Geigenbach|Stoppbach|Schafbach|Rabenbach|Feilebach,15,1909.0,1975.0,8.53,97.48,Water supply|Flood control|Industrial and agricultural water supply|Fishing|Recreational use|Energy production
+DEG10040,Förmitztalsperre|Untreusee Ölsnitztalsperre,Lamnitz- Beileitung|Förmitz|Untreubach,2,1978.0,1979.0,1.61,15.76,Flood control|Energy production|Transport|Recreational use
+DEG10050,,,0,,,0.0,0.0,
+DEG10060,Erletor Talsperre|Grimmelshausen Hochwasserrückhaltebecken|Ratscher talsperre|Schönbrunn talsperre,Schleuse|Finstere Erle|Schleuse bzw. Böse Schleuse|Werra,4,1968.0,1990.0,2.82,30.43,Water supply|Flood control
+DEG10070,Bleilochtalsperre|BurgkhammerTalsperre|Deesbach Vorsperre|Leibis-LichteTalsperre|Eichicht Talsperre|Förmitztalsperre|Farmdenkopf Becken Pumpspeicherbecken|Goldisthal Oberes Schwarzatal Talsperre|Gräftiegelsperre Vorsperre|Hohenwarte Talsperre|Hohenwarte II OberbeckenPumpspeicherbecken|Lössau Talsperre|Scheibe-Alsbach Talsperre|Triptis Talsperre|Untreusee Ölsnitztalsperre|Wisenta Talsperre,Saale|Förmitz|Schwarza (Saale)|Wisenta|Lichte|Lamnitz- Beileitung|Orla|Untreubach,16,1920.0,2005.0,23.9,501.57,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Transport|Energy production
+DEG10080,,,0,,,0.0,0.0,
+DEG10090,Heyda Talsperre,Wipfra,1,1988.0,1988.0,0.95,4.95,Industrial and agricultural water supply
+DEG10100,,,0,,,0.0,0.0,
+DEG10110,,,0,,,0.0,0.0,
+DEG10120,Auma/Eisenhammer Talsperre,Auma,1,1936.0,1936.0,0.13,0.57,Industrial and agricultural water supply|Recreational use|Flood control
+DEG10130,,,0,,,0.0,0.0,
+DEG10140,,,0,,,0.0,0.0,
+DEG10150,Angelrodaer|Heyda Talsperre|Lütsche Talsperre|Ohra Talsperre|Schmalwasser Talsperre|Tambach-Dietharz Talsperre|Wechmar Talsperre,Wipfra|Apfelstädt|Lütsche|Schmalwasser|Schmallgraben|Zahme Gera|Ohra,7,1905.0,2010.0,3.6,46.78,Industrial and agricultural water supply|Energy production|Water supply|Nature protection|Flood control|Recreational use
+DEG10160,Erletor Talsperre|Grimmelshausen Hochwasserrückhaltebecken|Ratscher talsperre|Schönbrunn talsperre,Schleuse|Finstere Erle|Schleuse bzw. Böse Schleuse|Werra,4,1968.0,1990.0,2.82,30.43,Water supply|Flood control
+DEG10170,Triptis Talsperre,Orla,1,1980.0,1980.0,0.14,0.48,Transport|Industrial and agricultural water supply|Recreational use|Flood control
+DEG10180,,,0,,,0.0,0.0,
+DEG10190,,,0,,,0.0,0.0,
+DEG10200,Schmalwasser Talsperre|Tambach-Dietharz Talsperre,Apfelstädt|Schmalwasser,2,1905.0,1993.0,0.91,21.32,Water supply|Flood control
+DEG10210,Auma/Eisenhammer Talsperre|Dröda Talsperre|Falkenstein Talsperre|Hohenleuben talsperre|Neuensalz Vorsperre|Pirk Talsperre|Pöhl Talsperre|Thossfell Vorsperre|Weida Talsperre|Werda Talsperre|Zeulenrodaer Talsperre|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen|Werda Vorspree|Netzschkau,Berglaser Lohbach|Leuba|Trieb|Auma|Weiße Göltzsch|Weida (Weiße Elster)|Weiße Elster|Geigenbach|Stoppbach|Schafbach|Rabenbach|Feilebach,19,1909.0,1982.0,26.43,134.36,Water supply|Industrial and agricultural water supply|Flood control|Fishing|Recreational use|Energy production
+DEG10220,,,0,,,0.0,0.0,
+DEG10230,Erletor Talsperre|Grimmelshausen Hochwasserrückhaltebecken|Ratscher talsperre|Schönbrunn talsperre,Schleuse|Finstere Erle|Schleuse bzw. Böse Schleuse|Werra,4,1968.0,1990.0,2.82,30.43,Water supply|Flood control
+DEG10240,Koberbach Talsperre|Crimmitschau|Vorspree Koberbach,Koberbach|Sahnbach,3,1929.0,1981.0,0.51,2.74,Industrial and agricultural water supply|Recreational use|Flood control
+DEG10250,,,0,,,0.0,0.0,
+DEG10260,Dröda Talsperre|Falkenstein Talsperre|Neuensalz Vorsperre|Pirk Talsperre|Pöhl Talsperre|Thossfell Vorsperre|Werda Talsperre|Dobeneck|Oelsnitz|Hammermühle|Ramoldsreuth|Berglas|Bobenneukirchen|Werda Vorspree|Netzschkau,Berglaser Lohbach|Trieb|Weiße Göltzsch|Weiße Elster|Geigenbach|Stoppbach|Schafbach|Rabenbach|Feilebach,15,1909.0,1975.0,8.53,97.48,Water supply|Flood control|Industrial and agricultural water supply|Fishing|Recreational use|Energy production
+DEG10270,,,0,,,0.0,0.0,
+DEG10280,Birkungen,Ohne (Wipper),1,1985.0,1985.0,0.35,1.2,Transport|Industrial and agricultural water supply
+DEG10290,,,0,,,0.0,0.0,
+DEG10300,,,0,,,0.0,0.0,
+DEG10310,,,0,,,0.0,0.0,
+DEG10320,Ohra Talsperre|Schmalwasser Talsperre|Tambach-Dietharz Talsperre|Wechmar Talsperre,Apfelstädt|Schmallgraben|Schmalwasser|Ohra,4,1905.0,1993.0,2.16,40.4,Water supply|Nature protection|Industrial and agricultural water supply|Flood control
+DEG10330,Farmdenkopf Becken Pumpspeicherbecken|Goldisthal Oberes Schwarzatal Talsperre|Gräftiegelsperre Vorsperre|Scheibe-Alsbach Talsperre,Schwarza (Saale),4,1944.0,2003.0,1.65,33.65,Water supply|Transport|Energy production
+DEG10340,Bleilochtalsperre|BurgkhammerTalsperre|Eichicht Talsperre|Förmitztalsperre|Hohenwarte Talsperre|Hohenwarte II OberbeckenPumpspeicherbecken|Lössau Talsperre|Untreusee Ölsnitztalsperre|Wisenta Talsperre,Saale|Förmitz|Wisenta|Lamnitz- Beileitung|Untreubach,9,1920.0,1984.0,20.72,425.35,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Transport|Energy production
+DEG10350,,,0,,,0.0,0.0,
+DEG10360,,,0,,,0.0,0.0,
+DEG10370,Erletor Talsperre|Grimmelshausen Hochwasserrückhaltebecken|Ratscher talsperre|Schönbrunn talsperre,Schleuse|Finstere Erle|Schleuse bzw. Böse Schleuse|Werra,4,1968.0,1990.0,2.82,30.43,Water supply|Flood control
+DEG10380,Hohenfelden Talsperre,Krummbach (Ilm),1,1966.0,1966.0,0.44,,Recreational use
+DEG10390,,,0,,,0.0,0.0,
+DEG10400,Lössau Talsperre,Wisenta,1,1984.0,1984.0,0.36,1.24,Water supply|Flood control
+DEG10410,,,0,,,0.0,0.0,
+DEG10420,Luhne-Lengefeld Hochwasserrückhaltebecken|Seebach Talsperre,Luhne|Singelbach,2,1955.0,1976.0,1.21,6.02,Industrial and agricultural water supply|Flood control
+DEG10430,Hohenfelden Talsperre,Krummbach (Ilm),1,1966.0,1966.0,0.44,,Recreational use
+DEG10440,,,0,,,0.0,0.0,
+DEG10450,Angelrodaer|Birkungen|DachwigTalsperre|Frohndorftalsperre|Grossbrembach Talsperre|Heyda Talsperre|HopfgartenTalsperre|Luhne-Lengefeld Hochwasserrückhaltebecken|Lütsche Talsperre|Ohra Talsperre|Schmalwasser Talsperre|Seebach Talsperre|Straußfurt Hochwasserrückhaltebecken|Tambach-Dietharz Talsperre|Vieselbach Talsperre|Vippachedelhausen Talsperre|Wechmar Talsperre,Wolfsbach (Vippach)|Jordan (Gera)|Wipfra|Ohne (Wipper)|Lütsche|Schmalwasser|Scherkonde|Apfelstädt|Schmallgraben|Unstrut|Zahme Gera|Luhne|Ohra|Gramme|Vieselbach|Singelbach,17,1905.0,2010.0,16.46,82.19,Industrial and agricultural water supply|Energy production|Water supply|Fishing|Transport|Nature protection|Flood control|Recreational use
+DEG10460,,,0,,,0.0,0.0,
+DEG10470,Erletor Talsperre|Ratscher talsperre|Schönbrunn talsperre,Schleuse|Finstere Erle|Schleuse bzw. Böse Schleuse,3,1968.0,1983.0,1.97,28.58,Water supply|Flood control
+DEG10480,Bleilochtalsperre|BurgkhammerTalsperre|Deesbach Vorsperre|Leibis-LichteTalsperre|Eichicht Talsperre|Förmitztalsperre|Farmdenkopf Becken Pumpspeicherbecken|Goldisthal Oberes Schwarzatal Talsperre|Gräftiegelsperre Vorsperre|Hohenwarte Talsperre|Hohenwarte II OberbeckenPumpspeicherbecken|Lössau Talsperre|Scheibe-Alsbach Talsperre|Triptis Talsperre|Untreusee Ölsnitztalsperre|Wisenta Talsperre,Saale|Förmitz|Schwarza (Saale)|Wisenta|Lichte|Lamnitz- Beileitung|Orla|Untreubach,16,1920.0,2005.0,23.9,501.57,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Transport|Energy production
+DEG10490,Bleilochtalsperre|BurgkhammerTalsperre|Deesbach Vorsperre|Leibis-LichteTalsperre|Eichicht Talsperre|Förmitztalsperre|Farmdenkopf Becken Pumpspeicherbecken|Goldisthal Oberes Schwarzatal Talsperre|Gräftiegelsperre Vorsperre|Hohenwarte Talsperre|Hohenwarte II OberbeckenPumpspeicherbecken|Lössau Talsperre|Scheibe-Alsbach Talsperre|Untreusee Ölsnitztalsperre|Wisenta Talsperre,Saale|Förmitz|Schwarza (Saale)|Wisenta|Lichte|Lamnitz- Beileitung|Untreubach,15,1920.0,2005.0,23.76,501.09,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Transport|Energy production
+DEG10500,Bleilochtalsperre|BurgkhammerTalsperre|Eichicht Talsperre|Förmitztalsperre|Hohenwarte Talsperre|Hohenwarte II OberbeckenPumpspeicherbecken|Lössau Talsperre|Untreusee Ölsnitztalsperre|Wisenta Talsperre,Saale|Förmitz|Wisenta|Lamnitz- Beileitung|Untreubach,9,1920.0,1984.0,20.72,425.35,Water supply|Industrial and agricultural water supply|Flood control|Recreational use|Transport|Energy production
+DEG10510,Erletor Talsperre,Finstere Erle,1,1968.0,1968.0,0.05,0.43,Water supply
+DEG10520,Deesbach Vorsperre|Leibis-LichteTalsperre|Farmdenkopf Becken Pumpspeicherbecken|Goldisthal Oberes Schwarzatal Talsperre|Gräftiegelsperre Vorsperre|Scheibe-Alsbach Talsperre,Schwarza (Saale)|Lichte,6,1944.0,2005.0,3.04,75.74,Water supply|Energy production|Transport|Flood control
+DEG10530,,,0,,,0.0,0.0,
+DEG10540,Angelrodaer|DachwigTalsperre|Heyda Talsperre|Luhne-Lengefeld Hochwasserrückhaltebecken|Lütsche Talsperre|Ohra Talsperre|Schmalwasser Talsperre|Seebach Talsperre|Straußfurt Hochwasserrückhaltebecken|Tambach-Dietharz Talsperre|Wechmar Talsperre,Jordan (Gera)|Wipfra|Apfelstädt|Lütsche|Schmalwasser|Schmallgraben|Unstrut|Zahme Gera|Luhne|Ohra|Singelbach,11,1905.0,2010.0,14.77,73.5,Industrial and agricultural water supply|Energy production|Water supply|Nature protection|Flood control|Recreational use
+DEG10550,,,0,,,0.0,0.0,
+DEG10560,,,0,,,0.0,0.0,
+DEG10580,,,0,,,0.0,0.0,
+DEG10590,Erletor Talsperre|Grimmelshausen Hochwasserrückhaltebecken|Ratscher talsperre|Schönbrunn talsperre,Schleuse|Finstere Erle|Schleuse bzw. Böse Schleuse|Werra,4,1968.0,1990.0,2.82,30.43,Water supply|Flood control
+DEG10600,,,0,,,0.0,0.0,
+DEG10610,Hohenleuben talsperre|Weida Talsperre|Zeulenrodaer Talsperre,Weida (Weiße Elster)|Leuba,3,1956.0,1982.0,17.77,36.31,Water supply|Industrial and agricultural water supply|Flood control
+DEG10620,Birkungen,Ohne (Wipper),1,1985.0,1985.0,0.35,1.2,Transport|Industrial and agricultural water supply
+DEG10630,,,0,,,0.0,0.0,
+DEG10640,,,0,,,0.0,0.0,
+DEG10650,,,0,,,0.0,0.0,
+DEG10660,,,0,,,0.0,0.0,
+DEG10670,,,0,,,0.0,0.0,
+DEG10680,Grimmelshausen Hochwasserrückhaltebecken,Werra,1,1990.0,1990.0,0.85,1.85,Flood control
+DEG10690,Schönbrunn talsperre,Schleuse bzw. Böse Schleuse,1,1979.0,1979.0,0.99,23.23,Flood control|Water supply
+DEG10700,Schönbrunn talsperre,Schleuse bzw. Böse Schleuse,1,1979.0,1979.0,0.99,23.23,Flood control|Water supply
+DEG10710,Ratscher talsperre|Schönbrunn talsperre,Schleuse|Schleuse bzw. Böse Schleuse,2,1979.0,1983.0,1.92,28.15,Flood control|Water supply
+DEG10720,,,0,,,0.0,0.0,
+DEG10730,,,0,,,0.0,0.0,
+DEG10740,,,0,,,0.0,0.0,
+DEG10750,,,0,,,0.0,0.0,
+DEG10760,Erletor Talsperre,Finstere Erle,1,1968.0,1968.0,0.05,0.43,Water supply
+DEG10770,,,0,,,0.0,0.0,
+DEG10780,,,0,,,0.0,0.0,
+DEG10790,,,0,,,0.0,0.0,
+DEG10800,,,0,,,0.0,0.0,
+DEG10810,,,0,,,0.0,0.0,
+DEG10820,,,0,,,0.0,0.0,
+DEG10830,,,0,,,0.0,0.0,
+DEG10840,,,0,,,0.0,0.0,
+DEG10850,,,0,,,0.0,0.0,
+DEG10860,,,0,,,0.0,0.0,
+DEG10870,,,0,,,0.0,0.0,
+DEG10880,,,0,,,0.0,0.0,
+DEG10890,,,0,,,0.0,0.0,
+DEG10900,,,0,,,0.0,0.0,
+DEG10910,,,0,,,0.0,0.0,
+DEG10920,Lössau Talsperre,Wisenta,1,1984.0,1984.0,0.36,1.24,Flood control|Water supply
+DEG10930,,,0,,,0.0,0.0,
+DEG10940,,,0,,,0.0,0.0,
+DEG10950,Scheibe-Alsbach Talsperre,Schwarza (Saale),1,1944.0,1944.0,0.21,2.06,Water supply
+DEG10960,,,0,,,0.0,0.0,
+DEG10970,Deesbach Vorsperre|Leibis-LichteTalsperre,Lichte,2,1989.0,2005.0,1.39,42.09,Flood control|Water supply
+DEG10980,,,0,,,0.0,0.0,
+DEG10990,,,0,,,0.0,0.0,
+DEG11010,,,0,,,0.0,0.0,
+DEG11020,,,0,,,0.0,0.0,
+DEG11030,,,0,,,0.0,0.0,
+DEG11040,,,0,,,0.0,0.0,
+DEG11050,Angelrodaer|Birkungen|DachwigTalsperre|Frohndorftalsperre|Grossbrembach Talsperre|Heyda Talsperre|HopfgartenTalsperre|Luhne-Lengefeld Hochwasserrückhaltebecken|Lütsche Talsperre|Ohra Talsperre|Schmalwasser Talsperre|Seebach Talsperre|Straußfurt Hochwasserrückhaltebecken|Tambach-Dietharz Talsperre|Vieselbach Talsperre|Vippachedelhausen Talsperre|Wechmar Talsperre,Wipfra|Schmallgraben|Scherkonde|Ohne (Wipper)|Schmalwasser|Jordan (Gera)|Unstrut|Lütsche|Ohra|Vieselbach|Gramme|Apfelstädt|Luhne|Wolfsbach (Vippach)|Singelbach|Zahme Gera,17,1905.0,2010.0,16.46,82.19,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DEG11060,Angelrodaer|Birkungen|DachwigTalsperre|Frohndorftalsperre|Grossbrembach Talsperre|Heyda Talsperre|HopfgartenTalsperre|Iberg Hochwasserruckhaltebecken|Kelbra Talsperre|Luhne-Lengefeld Hochwasserrückhaltebecken|Lütsche Talsperre|Neustadt Talsperre|Ohra Talsperre|Schmalwasser Talsperre|Seebach Talsperre|Straußfurt Hochwasserrückhaltebecken|Tambach-Dietharz Talsperre|Vieselbach Talsperre|Vippachedelhausen Talsperre|Wechmar Talsperre|Speicher Wettelrode,Schmallgraben|Krebsbach (Thyra)|Wipfra|Jordan (Gera)|Helme|Apfelstädt|Wolfsbach (Vippach)|Scherkonde|Ohne (Wipper)|Schmalwasser|Unstrut|Vieselbach|Gramme|Zahme Gera|Lütsche|Ohra|Schönbach|Luhne|Singelbach,21,1728.0,2010.0,30.95,120.43,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Fishing|Recreational use|Transport|Energy production
+DEG11070,Luhne-Lengefeld Hochwasserrückhaltebecken,Luhne,1,1955.0,1955.0,0.16,1.07,Flood control
+DEG11080,,,0,,,0.0,0.0,
+DEG11090,,,0,,,0.0,0.0,
+DEG11100,Seebach Talsperre,Singelbach,1,1976.0,1976.0,1.05,4.95,Industrial and agricultural water supply
+DEG11110,,,0,,,0.0,0.0,
+DEG11120,,,0,,,0.0,0.0,
+DEG11130,,,0,,,0.0,0.0,
+DEG11140,Angelrodaer|Heyda Talsperre|Lütsche Talsperre|Ohra Talsperre|Schmalwasser Talsperre|Tambach-Dietharz Talsperre|Wechmar Talsperre,Wipfra|Schmallgraben|Schmalwasser|Lütsche|Ohra|Apfelstädt|Zahme Gera,7,1905.0,2010.0,3.6,46.78,Water supply|Flood control|Industrial and agricultural water supply|Nature protection|Recreational use|Energy production
+DEG11150,,,0,,,0.0,0.0,
+DEG11170,Angelrodaer,Zahme Gera,1,2010.0,2010.0,0.35,0.35,Flood control
+DEG11180,Lütsche Talsperre,Lütsche,1,1938.0,1938.0,0.14,1.08,Energy production|Recreational use
+DEG11190,Heyda Talsperre,Wipfra,1,1988.0,1988.0,0.95,4.95,Industrial and agricultural water supply
+DEG11200,,,0,,,0.0,0.0,
+DEG11210,,,0,,,0.0,0.0,
+DEG11220,,,0,,,0.0,0.0,
+DEG11230,,,0,,,0.0,0.0,
+DEG11240,,,0,,,0.0,0.0,
+DEG11250,HopfgartenTalsperre|Vieselbach Talsperre|Vippachedelhausen Talsperre,Gramme|Vieselbach|Wolfsbach (Vippach),3,1971.0,1982.0,0.73,3.65,Industrial and agricultural water supply|Water supply|Flood control|Recreational use
+DEG11260,,,0,,,0.0,0.0,
+DEG11270,Frohndorftalsperre|Grossbrembach Talsperre,Scherkonde,2,1970.0,1973.0,0.61,3.84,Flood control|Fishing|Industrial and agricultural water supply
+DEG11280,,,0,,,0.0,0.0,
+DEG11290,Birkungen,Ohne (Wipper),1,1985.0,1985.0,0.35,1.2,Industrial and agricultural water supply|Transport
+DEG11300,Birkungen,Ohne (Wipper),1,1985.0,1985.0,0.35,1.2,Industrial and agricultural water supply|Transport
+DEG11310,Iberg Hochwasserruckhaltebecken|Kelbra Talsperre|Neustadt Talsperre|Speicher Wettelrode,Helme|Krebsbach (Thyra)|Schönbach,4,1728.0,1966.0,14.49,38.24,Water supply|Industrial and agricultural water supply|Flood control|Fishing|Recreational use|Transport
+DEG11320,,,0,,,0.0,0.0,
+DEG11330,Zeulenrodaer Talsperre,Weida (Weiße Elster),1,1974.0,1974.0,2.45,30.42,Flood control|Water supply
+DEG11340,Weida Talsperre|Zeulenrodaer Talsperre,Weida (Weiße Elster),2,1956.0,1974.0,17.2,31.35,Flood control|Water supply
+DEG11350,,,0,,,0.0,0.0,
+DEG11360,Hohenleuben talsperre,Leuba,1,1982.0,1982.0,0.57,4.96,Industrial and agricultural water supply
+DEG11380,,,0,,,0.0,0.0,
+DEG11390,,,0,,,0.0,0.0,
